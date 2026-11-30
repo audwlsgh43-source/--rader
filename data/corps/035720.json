@@ -5,6 +5,36 @@
  "corp_code": "00258801",
  "disclosures": [
   {
+   "rcept_no": "20261130800662",
+   "date": "2026-11-30",
+   "title": "주식소각결정",
+   "type": "buyback",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800662",
+   "seen": "16:31"
+  },
+  {
+   "rcept_no": "20261130001555",
+   "date": "2026-11-30",
+   "title": "특수관계인과의내부거래",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001555",
+   "seen": "16:31"
+  },
+  {
+   "rcept_no": "20261130001358",
+   "date": "2026-11-30",
+   "title": "주요사항보고서(자기주식처분결정)",
+   "type": "buyback",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130001358",
+   "seen": "16:31"
+  },
+  {
    "rcept_no": "20261127800597",
    "date": "2026-11-27",
    "title": "[기재정정]주식소각결정",
