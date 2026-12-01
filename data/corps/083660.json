@@ -5,6 +5,26 @@
  "corp_code": "00406037",
  "disclosures": [
   {
+   "rcept_no": "20261201900577",
+   "date": "2026-12-01",
+   "title": "주권매매거래정지              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+   "type": "ma",
+   "imp": "high",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900577",
+   "seen": "19:24"
+  },
+  {
+   "rcept_no": "20261201000002",
+   "date": "2026-12-01",
+   "title": "주요사항보고서(주권관련사채권양도결정)",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000002",
+   "seen": "19:24"
+  },
+  {
    "rcept_no": "20261130901259",
    "date": "2026-11-30",
    "title": "전환가액의조정              (제4회차)",

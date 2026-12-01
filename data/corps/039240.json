@@ -5,6 +5,26 @@
  "corp_code": "00206039",
  "disclosures": [
   {
+   "rcept_no": "20261201000279",
+   "date": "2026-12-01",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "type": "stake",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000279",
+   "seen": "19:24"
+  },
+  {
+   "rcept_no": "20261201000260",
+   "date": "2026-12-01",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000260",
+   "seen": "19:24"
+  },
+  {
    "rcept_no": "20261113001077",
    "date": "2026-11-13",
    "title": "임원ㆍ주요주주특정증권등거래계획보고서",

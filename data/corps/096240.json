@@ -5,6 +5,26 @@
  "corp_code": "00525882",
  "disclosures": [
   {
+   "rcept_no": "20261201000298",
+   "date": "2026-12-01",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "type": "stake",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000298",
+   "seen": "19:24"
+  },
+  {
+   "rcept_no": "20261201000287",
+   "date": "2026-12-01",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201000287",
+   "seen": "19:24"
+  },
+  {
    "rcept_no": "20261130901081",
    "date": "2026-11-30",
    "title": "주주명부폐쇄기간또는기준일설정",
