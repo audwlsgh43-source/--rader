@@ -1,9 +1,13 @@
 {
- "today": "2026-12-01",
- "updated_at": "2026-12-01 19:24",
+ "today": "2026-12-02",
+ "updated_at": "2026-12-02 00:25",
  "ai": true,
  "ai_error": "Anthropic API 키가 올바르지 않아요. 키를 새로 만들어 GitHub Secrets의 ANTHROPIC_API_KEY를 바꿔 주세요.",
  "days": [
+  {
+   "date": "2026-12-02",
+   "count": 1
+  },
   {
    "date": "2026-12-01",
    "count": 390
