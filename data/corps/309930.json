@@ -1,9 +1,29 @@
 {
- "name": "조이웍스앤코",
+ "name": "온길 넥스트",
  "code": "309930",
  "mkt": "코스닥",
  "corp_code": "01335453",
  "disclosures": [
+  {
+   "rcept_no": "20261202900635",
+   "date": "2026-12-02",
+   "title": "기타시장안내(관리종목지정우려종목)              (시가총액 200억원 미달)",
+   "type": "etc",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900635",
+   "seen": ""
+  },
+  {
+   "rcept_no": "20261202900634",
+   "date": "2026-12-02",
+   "title": "기타시장안내(관리종목지정우려종목)              (주가 1,000원 미달)",
+   "type": "etc",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202900634",
+   "seen": ""
+  },
   {
    "rcept_no": "20261109000094",
    "date": "2026-11-09",

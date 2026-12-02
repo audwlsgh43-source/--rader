@@ -1,0 +1,47 @@
+{
+ "date": "2026-12-03",
+ "updated_at": "2026-12-03 02:15",
+ "count": 2,
+ "items": [
+  {
+   "rcept_no": "20261202000450",
+   "date": "2026-12-03",
+   "corp": "엘앤에프",
+   "stock_code": "066970",
+   "corp_code": "00398701",
+   "mkt": "코스피",
+   "type": "etc",
+   "imp": "mid",
+   "title": "[기재정정]주요사항보고서(전환사채권발행결정)",
+   "flr": "엘앤에프",
+   "rm": "",
+   "seen": "02:15",
+   "ai": "",
+   "points": [],
+   "numbers": [],
+   "events": [],
+   "analyzed": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000450"
+  },
+  {
+   "rcept_no": "20261202000448",
+   "date": "2026-12-03",
+   "corp": "에스피소프트",
+   "stock_code": "443670",
+   "corp_code": "01381391",
+   "mkt": "코스닥",
+   "type": "buyback",
+   "imp": "mid",
+   "title": "주요사항보고서(자기주식취득결정)",
+   "flr": "에스피소프트",
+   "rm": "",
+   "seen": "02:15",
+   "ai": "",
+   "points": [],
+   "numbers": [],
+   "events": [],
+   "analyzed": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261202000448"
+  }
+ ]
+}
