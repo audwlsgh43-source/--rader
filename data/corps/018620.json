@@ -5,6 +5,46 @@
  "corp_code": "00103547",
  "disclosures": [
   {
+   "rcept_no": "20261203900705",
+   "date": "2026-12-03",
+   "title": "기타시장안내(관리종목지정우려종목)              (시가총액 200억원 미달)",
+   "type": "etc",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203900705",
+   "seen": ""
+  },
+  {
+   "rcept_no": "20261203000322",
+   "date": "2026-12-03",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000322",
+   "seen": ""
+  },
+  {
+   "rcept_no": "20261203000312",
+   "date": "2026-12-03",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "type": "stake",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000312",
+   "seen": ""
+  },
+  {
+   "rcept_no": "20261203000299",
+   "date": "2026-12-03",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "type": "stake",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261203000299",
+   "seen": ""
+  },
+  {
    "rcept_no": "20261126900490",
    "date": "2026-11-26",
    "title": "주주총회소집결의              (임시주주총회)",
