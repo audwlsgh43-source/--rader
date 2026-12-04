@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04 09:46",
+ "updated_at": "2026-12-04 14:42",
  "indices": [
   {
    "key": "ks11",
@@ -461,10 +461,10 @@
    "key": "KRW=X",
    "name": "원/달러",
    "kind": "fx",
-   "close": 1315.1801,
-   "chg": -10.3999,
-   "pct": -0.78,
-   "date": "12.04 09:46",
+   "close": 1318.98,
+   "chg": -6.6,
+   "pct": -0.5,
+   "date": "12.04 14:42",
    "spark": [
     1321.76,
     1324.77,
@@ -495,19 +495,18 @@
     1323.98,
     1327.48,
     1325.58,
-    1315.1801
+    1318.98
    ]
   },
   {
    "key": "DX-Y.NYB",
    "name": "달러인덱스",
    "kind": "fx",
-   "close": 105.051,
-   "chg": 0.211,
-   "pct": 0.2,
-   "date": "12.04 08:04",
+   "close": 105.075,
+   "chg": 0.035,
+   "pct": 0.03,
+   "date": "12.04 14:32",
    "spark": [
-    101.61,
     101.81,
     101.96,
     102.32,
@@ -536,7 +535,8 @@
     104.39,
     104.72,
     104.84,
-    105.051
+    105.04,
+    105.075
    ]
   },
   {
@@ -666,12 +666,11 @@
    "key": "CL=F",
    "name": "WTI 유가",
    "kind": "cmdty",
-   "close": 84.38,
-   "chg": -2.61,
-   "pct": -3.0,
-   "date": "12.04 09:36",
+   "close": 83.56,
+   "chg": -0.8,
+   "pct": -0.95,
+   "date": "12.04 14:32",
    "spark": [
-    99.47,
     103.27,
     101.76,
     99.9,
@@ -700,19 +699,19 @@
     82.4,
     86.41,
     86.99,
-    84.38
+    84.36,
+    83.56
    ]
   },
   {
    "key": "GC=F",
    "name": "금",
    "kind": "cmdty",
-   "close": 3761.8999,
-   "chg": 82.3999,
-   "pct": 2.24,
-   "date": "12.04 09:35",
+   "close": 3681.0,
+   "chg": -89.8999,
+   "pct": -2.38,
+   "date": "12.04 14:32",
    "spark": [
-    4060.3999,
     4007.8999,
     4038.3999,
     4074.6001,
@@ -741,17 +740,18 @@
     3665.8,
     3627.7,
     3679.5,
-    3761.8999
+    3770.8999,
+    3681.0
    ]
   },
   {
    "key": "BTC-USD",
    "name": "비트코인",
    "kind": "crypto",
-   "close": 52986.75,
-   "chg": -5881.2422,
-   "pct": -9.99,
-   "date": "12.04 09:46",
+   "close": 51714.4609,
+   "chg": -7153.5312,
+   "pct": -12.15,
+   "date": "12.04 14:42",
    "spark": [
     80405.2891,
     75942.125,
@@ -782,7 +782,7 @@
     59535.6602,
     59621.582,
     58867.9922,
-    52986.75
+    51714.4609
    ]
   }
  ],
@@ -911,8 +911,8 @@
    {
     "key": "^RUT",
     "name": "러셀2000",
-    "close": 2778.6965,
-    "chg": -2.5435,
+    "close": 2778.7,
+    "chg": -2.54,
     "pct": -0.09,
     "date": "12.04 06:30",
     "spark": [
@@ -945,14 +945,14 @@
      2751.26,
      2766.0601,
      2781.24,
-     2778.6965
+     2778.7
     ]
    },
    {
     "key": "^SOX",
     "name": "필라델피아 반도체",
-    "close": 10002.2939,
-    "chg": 375.4941,
+    "close": 10002.29,
+    "chg": 375.4902,
     "pct": 3.9,
     "date": "12.04 07:15",
     "spark": [
@@ -985,7 +985,7 @@
      9438.71,
      9883.1904,
      9626.7998,
-     10002.2939
+     10002.29
     ]
    },
    {
@@ -1204,7 +1204,7 @@
   "date": "2026-12-03",
   "closed": true
  },
- "yahoo_at": "2026-12-04 09:46",
+ "yahoo_at": "2026-12-04 14:42",
  "reports": [
   {
    "cat": "기업",
@@ -1523,6 +1523,16 @@
   },
   {
    "cat": "산업",
+   "title": "악재보단 호재에 반응하기 시작",
+   "broker": "하나증권",
+   "date": "2026-12-04",
+   "url": "https://stock.naver.com/research/industry/47403",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261204_industry_787342000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47403",
+   "sector": "electronics"
+  },
+  {
+   "cat": "산업",
    "title": "다시 거버넌스 개혁에 대한 기대감 확대 중",
    "broker": "한화투자증권",
    "date": "2026-12-04",
@@ -1662,14 +1672,31 @@
    "sector": "shipbuilding"
   },
   {
-   "cat": "산업",
-   "title": "안녕하세요 데일리에요 (로봇/방산/조선)",
-   "broker": "유진투자증권",
+   "cat": "시황",
+   "title": "마켓레이더 - KOSPI 7일째 상승, 하락 추세 돌파 목전 (12월 4일)",
+   "broker": "신한투자증권",
    "date": "2026-12-04",
-   "url": "https://stock.naver.com/research/industry/47388",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/63/20261204_industry_15451000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47388",
-   "sector": "etc"
+   "url": "https://stock.naver.com/research/daily/38409",
+   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261204_market_865363000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38409"
+  },
+  {
+   "cat": "시황",
+   "title": "글로벌 소비재 Weekly(12월 1주차); 연말 쇼핑시즌 중간 점검",
+   "broker": "신한투자증권",
+   "date": "2026-12-04",
+   "url": "https://stock.naver.com/research/daily/38408",
+   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261204_market_262593000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38408"
+  },
+  {
+   "cat": "시황",
+   "title": "Global Platform Weekly(12월 1주차); 전체적인 회복세 및 암호체계 위협으로 보안 급등",
+   "broker": "신한투자증권",
+   "date": "2026-12-04",
+   "url": "https://stock.naver.com/research/daily/38407",
+   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261204_market_156649000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38407"
   },
   {
    "cat": "시황",
@@ -1780,31 +1807,13 @@
    "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38395"
   },
   {
-   "cat": "시황",
-   "title": "Japan Weekly(12월 1주차)",
+   "cat": "투자정보",
+   "title": "Shinhan China Weekly(12월 1주차)",
    "broker": "신한투자증권",
    "date": "2026-12-04",
-   "url": "https://stock.naver.com/research/daily/38394",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261204_market_569155000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38394"
-  },
-  {
-   "cat": "시황",
-   "title": "Global 에너지 Weekly(12월 1주차); 전력망 투자 가속화=재생에너지 설치",
-   "broker": "신한투자증권",
-   "date": "2026-12-04",
-   "url": "https://stock.naver.com/research/daily/38393",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261204_market_283511000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38393"
-  },
-  {
-   "cat": "시황",
-   "title": "Global IT H/W Weekly(12월 1주차)",
-   "broker": "신한투자증권",
-   "date": "2026-12-04",
-   "url": "https://stock.naver.com/research/daily/38392",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261204_market_163353000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38392"
+   "url": "https://stock.naver.com/research/invest/41062",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/21/20261204_invest_897947000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41062"
   },
   {
    "cat": "투자정보",
@@ -1886,15 +1895,6 @@
    "url": "https://stock.naver.com/research/invest/41053",
    "pdf": "https://stock.pstatic.net/stock-research/invest/40/20261204_invest_266123000.pdf",
    "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41053"
-  },
-  {
-   "cat": "투자정보",
-   "title": "[IBKS Daily] Start with IBKS(2026.12.04) 국내 양대 증시 외국인·기관 동반 매수 속 상승 흐름 지속",
-   "broker": "IBK투자증권",
-   "date": "2026-12-04",
-   "url": "https://stock.naver.com/research/invest/41052",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/40/20261204_invest_342726000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41052"
   },
   {
    "cat": "기업",

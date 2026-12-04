@@ -5,6 +5,26 @@
  "corp_code": "00164478",
  "disclosures": [
   {
+   "rcept_no": "20261204800252",
+   "date": "2026-12-04",
+   "title": "단일판매ㆍ공급계약체결",
+   "type": "contract",
+   "imp": "high",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204800252",
+   "seen": "14:40"
+  },
+  {
+   "rcept_no": "20261204000115",
+   "date": "2026-12-04",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000115",
+   "seen": "14:40"
+  },
+  {
    "rcept_no": "20261201800508",
    "date": "2026-12-01",
    "title": "기타경영사항(자율공시)",
