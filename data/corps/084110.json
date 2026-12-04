@@ -5,6 +5,46 @@
  "corp_code": "00228059",
  "disclosures": [
   {
+   "rcept_no": "20261204900872",
+   "date": "2026-12-04",
+   "title": "[기재정정]감사보고서제출",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900872",
+   "seen": "19:55"
+  },
+  {
+   "rcept_no": "20261204000608",
+   "date": "2026-12-04",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000608",
+   "seen": "19:55"
+  },
+  {
+   "rcept_no": "20261204000602",
+   "date": "2026-12-04",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000602",
+   "seen": "19:55"
+  },
+  {
+   "rcept_no": "20261204000598",
+   "date": "2026-12-04",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "type": "stake",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204000598",
+   "seen": "19:55"
+  },
+  {
    "rcept_no": "20261203900660",
    "date": "2026-12-03",
    "title": "풍문또는보도에대한해명(미확정)",
