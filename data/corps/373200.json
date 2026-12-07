@@ -5,6 +5,36 @@
  "corp_code": "01514698",
  "disclosures": [
   {
+   "rcept_no": "20261207900903",
+   "date": "2026-12-07",
+   "title": "파산신청",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900903",
+   "seen": ""
+  },
+  {
+   "rcept_no": "20261207000457",
+   "date": "2026-12-07",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "type": "stake",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000457",
+   "seen": ""
+  },
+  {
+   "rcept_no": "20261207000456",
+   "date": "2026-12-07",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000456",
+   "seen": ""
+  },
+  {
    "rcept_no": "20261203000433",
    "date": "2026-12-03",
    "title": "주식등의대량보유상황보고서(약식)",
