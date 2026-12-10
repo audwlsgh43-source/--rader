@@ -5,6 +5,26 @@
  "corp_code": "00664181",
  "disclosures": [
   {
+   "rcept_no": "20261210900503",
+   "date": "2026-12-10",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210900503",
+   "seen": "19:09"
+  },
+  {
+   "rcept_no": "20261210000486",
+   "date": "2026-12-10",
+   "title": "자기주식처분결과보고서",
+   "type": "buyback",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000486",
+   "seen": "19:09"
+  },
+  {
    "rcept_no": "20261204000387",
    "date": "2026-12-04",
    "title": "주요사항보고서(자기주식처분결정)",

@@ -5,6 +5,26 @@
  "corp_code": "01341630",
  "disclosures": [
   {
+   "rcept_no": "20261210000465",
+   "date": "2026-12-10",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "type": "stake",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000465",
+   "seen": "19:09"
+  },
+  {
+   "rcept_no": "20261210000462",
+   "date": "2026-12-10",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000462",
+   "seen": "19:09"
+  },
+  {
    "rcept_no": "20261117900227",
    "date": "2026-11-17",
    "title": "임시주주총회결과",
