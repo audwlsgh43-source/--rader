@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
- "updated_at": "2026-12-10 19:09",
- "count": 526,
+ "updated_at": "2026-12-11 00:21",
+ "count": 528,
  "items": [
   {
    "rcept_no": "20261210901023",
@@ -10522,6 +10522,46 @@
    "events": [],
    "analyzed": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209000538"
+  },
+  {
+   "rcept_no": "20261210901028",
+   "date": "2026-12-10",
+   "corp": "시지트로닉스",
+   "stock_code": "429270",
+   "corp_code": "01284751",
+   "mkt": "코스닥",
+   "type": "stake",
+   "imp": "high",
+   "title": "최대주주변경",
+   "flr": "시지트로닉스",
+   "rm": "코",
+   "seen": "",
+   "ai": "",
+   "points": [],
+   "numbers": [],
+   "events": [],
+   "analyzed": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210901028"
+  },
+  {
+   "rcept_no": "20261210100108",
+   "date": "2026-12-10",
+   "corp": "대동",
+   "stock_code": "000490",
+   "corp_code": "00109286",
+   "mkt": "코스피",
+   "type": "etc",
+   "imp": "low",
+   "title": "정정신고서제출요구( 2026.11.27. 제출 증권신고서(지분증권) )",
+   "flr": "금융감독원",
+   "rm": "",
+   "seen": "",
+   "ai": "",
+   "points": [],
+   "numbers": [],
+   "events": [],
+   "analyzed": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210100108"
   }
  ]
 }
