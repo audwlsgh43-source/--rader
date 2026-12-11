@@ -5,6 +5,46 @@
  "corp_code": "00456218",
  "disclosures": [
   {
+   "rcept_no": "20261211900475",
+   "date": "2026-12-11",
+   "title": "현금ㆍ현물배당결정",
+   "type": "div",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900475",
+   "seen": "20:23"
+  },
+  {
+   "rcept_no": "20261211900466",
+   "date": "2026-12-11",
+   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+   "type": "div",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900466",
+   "seen": "20:23"
+  },
+  {
+   "rcept_no": "20261211900464",
+   "date": "2026-12-11",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211900464",
+   "seen": "20:23"
+  },
+  {
+   "rcept_no": "20261211000403",
+   "date": "2026-12-11",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000403",
+   "seen": "20:23"
+  },
+  {
    "rcept_no": "20261210000159",
    "date": "2026-12-10",
    "title": "주식등의대량보유상황보고서(약식)",
