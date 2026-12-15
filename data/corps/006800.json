@@ -5,6 +5,26 @@
  "corp_code": "00111722",
  "disclosures": [
   {
+   "rcept_no": "20261215000187",
+   "date": "2026-12-15",
+   "title": "증권발행실적보고서",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000187",
+   "seen": ""
+  },
+  {
+   "rcept_no": "20261215000159",
+   "date": "2026-12-15",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215000159",
+   "seen": ""
+  },
+  {
    "rcept_no": "20261214000124",
    "date": "2026-12-14",
    "title": "증권발행실적보고서",

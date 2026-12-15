@@ -5,6 +5,36 @@
  "corp_code": "00264547",
  "disclosures": [
   {
+   "rcept_no": "20261215901616",
+   "date": "2026-12-15",
+   "title": "현금ㆍ현물배당결정",
+   "type": "div",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901616",
+   "seen": ""
+  },
+  {
+   "rcept_no": "20261215901486",
+   "date": "2026-12-15",
+   "title": "주식소각결정",
+   "type": "buyback",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901486",
+   "seen": ""
+  },
+  {
+   "rcept_no": "20261215901475",
+   "date": "2026-12-15",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261215901475",
+   "seen": ""
+  },
+  {
    "rcept_no": "20261204000563",
    "date": "2026-12-04",
    "title": "임원ㆍ주요주주특정증권등거래계획보고서",
