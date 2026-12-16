@@ -1,16 +1,15 @@
 {
- "updated_at": "2026-12-16 08:44",
+ "updated_at": "2026-12-16 18:42",
  "indices": [
   {
    "key": "ks11",
    "name": "코스피",
-   "date": "2026-12-15",
-   "close": 5010.04,
-   "chg": -121.2,
-   "pct": -2.36,
-   "amount": 17036863901222.0,
+   "date": "2026-12-16",
+   "close": 5039.69,
+   "chg": 29.65,
+   "pct": 0.59,
+   "amount": 14055361646306.0,
    "spark": [
-    5683.8,
     5383.8,
     5059.69,
     5018.85,
@@ -39,19 +38,19 @@
     5351.09,
     5064.32,
     5131.24,
-    5010.04
+    5010.04,
+    5039.69
    ]
   },
   {
    "key": "kq11",
    "name": "코스닥",
-   "date": "2026-12-15",
-   "close": 740.52,
-   "chg": 6.35,
-   "pct": 0.86,
-   "amount": 7214763301524.0,
+   "date": "2026-12-16",
+   "close": 732.52,
+   "chg": -8.0,
+   "pct": -1.08,
+   "amount": 7377221956233.0,
    "spark": [
-    714.95,
     678.41,
     644.27,
     638.97,
@@ -80,19 +79,19 @@
     733.78,
     707.88,
     734.17,
-    740.52
+    740.52,
+    732.52
    ]
   },
   {
    "key": "ks200",
    "name": "코스피200",
-   "date": "2026-12-15",
-   "close": 765.87,
-   "chg": -19.55,
-   "pct": -2.49,
-   "amount": 15749417485322.0,
+   "date": "2026-12-16",
+   "close": 771.85,
+   "chg": 5.98,
+   "pct": 0.78,
+   "amount": 12749210379461.0,
    "spark": [
-    889.25,
     837.78,
     783.23,
     778.35,
@@ -121,24 +120,25 @@
     823.9,
     776.22,
     785.42,
-    765.87
+    765.87,
+    771.85
    ]
   }
  ],
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "breadth": {
   "코스피": {
-   "up": 224,
-   "down": 651,
-   "flat": 59,
-   "limit_up": 4,
+   "up": 332,
+   "down": 537,
+   "flat": 65,
+   "limit_up": 1,
    "limit_down": 0
   },
   "코스닥": {
-   "up": 741,
-   "down": 873,
-   "flat": 155,
-   "limit_up": 5,
+   "up": 701,
+   "down": 920,
+   "flat": 148,
+   "limit_up": 6,
    "limit_down": 0
   }
  },
@@ -147,221 +147,221 @@
    "code": "000660",
    "name": "SK하이닉스",
    "mkt": "코스피",
-   "close": 1155000.0,
-   "pct": -3.02,
-   "amount": 3821531699000.0,
-   "marcap": 816352952415000.0
+   "close": 1177000.0,
+   "pct": 1.9,
+   "amount": 4128804112958.0,
+   "marcap": 831195733368000.0
   },
   {
    "code": "005930",
    "name": "삼성전자",
    "mkt": "코스피",
-   "close": 171700.0,
-   "pct": -2.17,
-   "amount": 3601019465627.0,
-   "marcap": 1003806036993600.0
+   "close": 173800.0,
+   "pct": 1.22,
+   "amount": 2748705103085.0,
+   "marcap": 1017252477792000.0
   },
   {
    "code": "0091L0",
    "name": "엔키화이트햇",
    "mkt": "코스닥",
-   "close": 73800.0,
-   "pct": 1.37,
-   "amount": 867021205300.0,
-   "marcap": 782162953200.0
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "mkt": "코스피",
-   "close": 145700.0,
-   "pct": -2.61,
-   "amount": 511552219450.0,
-   "marcap": 116905484277100.0
+   "close": 66300.0,
+   "pct": -10.16,
+   "amount": 964345311150.0,
+   "marcap": 685717385800.0
   },
   {
    "code": "009150",
    "name": "삼성전기",
    "mkt": "코스피",
-   "close": 909000.0,
-   "pct": -0.55,
-   "amount": 462155345000.0,
-   "marcap": 67896569664000.0
+   "close": 943000.0,
+   "pct": 3.74,
+   "amount": 587306885000.0,
+   "marcap": 70660236416000.0
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "mkt": "코스피",
+   "close": 146800.0,
+   "pct": 0.75,
+   "amount": 471296752800.0,
+   "marcap": 118028803961300.0
   },
   {
    "code": "402340",
    "name": "SK스퀘어",
    "mkt": "코스피",
-   "close": 678000.0,
-   "pct": -1.31,
-   "amount": 452772789000.0,
-   "marcap": 89444470644000.0
-  },
-  {
-   "code": "086790",
-   "name": "하나금융지주",
-   "mkt": "코스피",
-   "close": 105600.0,
-   "pct": -7.77,
-   "amount": 299474986550.0,
-   "marcap": 28415291942400.0
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "mkt": "코스피",
-   "close": 134000.0,
-   "pct": -7.14,
-   "amount": 247053916612.0,
-   "marcap": 47528156356000.0
-  },
-  {
-   "code": "006400",
-   "name": "삼성SDI",
-   "mkt": "코스피",
-   "close": 477000.0,
-   "pct": -1.55,
-   "amount": 233874076750.0,
-   "marcap": 38439297810000.0
+   "close": 703000.0,
+   "pct": 3.69,
+   "amount": 401969833000.0,
+   "marcap": 92742570594000.0
   },
   {
    "code": "053800",
    "name": "안랩",
    "mkt": "코스닥",
-   "close": 275000.0,
-   "pct": 3.19,
-   "amount": 219521155250.0,
-   "marcap": 3059789150000.0
+   "close": 245000.0,
+   "pct": -10.91,
+   "amount": 291582904500.0,
+   "marcap": 2725993970000.0
+  },
+  {
+   "code": "0035S0",
+   "name": "빅웨이브로보틱스",
+   "mkt": "코스닥",
+   "close": 31650.0,
+   "pct": 5.5,
+   "amount": 254909876275.0,
+   "marcap": 329520504550.0
+  },
+  {
+   "code": "105560",
+   "name": "KB금융",
+   "mkt": "코스피",
+   "close": 135500.0,
+   "pct": 1.12,
+   "amount": 223067088093.0,
+   "marcap": 48131125503800.0
+  },
+  {
+   "code": "277810",
+   "name": "레인보우로보틱스",
+   "mkt": "코스닥",
+   "close": 560000.0,
+   "pct": -8.05,
+   "amount": 219310290500.0,
+   "marcap": 10863920480000.0
   }
  ],
  "gainers": [
   {
-   "code": "294570",
-   "name": "쿠콘",
+   "code": "345290",
+   "name": "영광와이케이엠씨",
    "mkt": "코스닥",
-   "close": 35350.0,
-   "pct": 29.96,
-   "amount": 88045721850.0,
-   "marcap": 356742726200.0
+   "close": 9510.0,
+   "pct": 29.92,
+   "amount": 106529938060.0,
+   "marcap": 137728869810.0
   },
   {
-   "code": "053580",
-   "name": "웹케시",
+   "code": "008970",
+   "name": "KBI동양철관",
+   "mkt": "코스피",
+   "close": 1435.0,
+   "pct": 27.67,
+   "amount": 69705539686.0,
+   "marcap": 148361112900.0
+  },
+  {
+   "code": "0015M0",
+   "name": "디티에스",
    "mkt": "코스닥",
-   "close": 8460.0,
-   "pct": 29.95,
-   "amount": 20390122890.0,
-   "marcap": 109594528560.0
+   "close": 10980.0,
+   "pct": 22.41,
+   "amount": 21872457600.0,
+   "marcap": 165931345250.0
   },
   {
    "code": "000700",
    "name": "유수홀딩스",
    "mkt": "코스피",
-   "close": 10640.0,
-   "pct": 29.91,
-   "amount": 411787600.0,
-   "marcap": 277084879680.0
+   "close": 12840.0,
+   "pct": 20.68,
+   "amount": 47327531030.0,
+   "marcap": 334376866080.0
   },
   {
-   "code": "462860",
-   "name": "더즌",
-   "mkt": "코스닥",
-   "close": 2910.0,
-   "pct": 29.91,
-   "amount": 42449333733.0,
-   "marcap": 206406451320.0
+   "code": "025560",
+   "name": "미래산업",
+   "mkt": "코스피",
+   "close": 6140.0,
+   "pct": 16.29,
+   "amount": 6647928680.0,
+   "marcap": 171394443260.0
   },
   {
-   "code": "052400",
-   "name": "코나아이",
+   "code": "448900",
+   "name": "한국피아이엠",
    "mkt": "코스닥",
-   "close": 34700.0,
-   "pct": 21.75,
-   "amount": 129512481600.0,
-   "marcap": 739892693200.0
+   "close": 99100.0,
+   "pct": 15.91,
+   "amount": 118896482050.0,
+   "marcap": 624454179600.0
   },
   {
-   "code": "420610",
-   "name": "인텔리빅스",
+   "code": "0162D0",
+   "name": "동원파츠",
    "mkt": "코스닥",
-   "close": 12870.0,
-   "pct": 20.85,
-   "amount": 97649347965.0,
-   "marcap": 145886700960.0
-  },
-  {
-   "code": "0147B0",
-   "name": "래블업",
-   "mkt": "코스닥",
-   "close": 14500.0,
-   "pct": 20.63,
-   "amount": 29678655290.0,
-   "marcap": 211206115500.0
+   "close": 23300.0,
+   "pct": 15.63,
+   "amount": 34511929610.0,
+   "marcap": 219259504750.0
   }
  ],
  "losers": [
   {
-   "code": "443670",
-   "name": "에스피소프트",
+   "code": "170790",
+   "name": "파이오링크",
    "mkt": "코스닥",
-   "close": 7290.0,
-   "pct": -12.38,
-   "amount": 46381511590.0,
-   "marcap": 175037011560.0
+   "close": 19490.0,
+   "pct": -18.62,
+   "amount": 7214371745.0,
+   "marcap": 124684059150.0
   },
   {
-   "code": "010280",
-   "name": "아이티센엔텍",
+   "code": "263860",
+   "name": "지니언스",
    "mkt": "코스닥",
-   "close": 8810.0,
-   "pct": -11.9,
-   "amount": 12133941050.0,
-   "marcap": 114748109170.0
+   "close": 60500.0,
+   "pct": -16.9,
+   "amount": 124474895550.0,
+   "marcap": 549315800000.0
   },
   {
-   "code": "067920",
-   "name": "이글루",
+   "code": "293490",
+   "name": "카카오게임즈",
    "mkt": "코스닥",
-   "close": 11730.0,
-   "pct": -11.14,
-   "amount": 10603013005.0,
-   "marcap": 128984475870.0
+   "close": 10790.0,
+   "pct": -16.55,
+   "amount": 16364307170.0,
+   "marcap": 1156051219950.0
   },
   {
-   "code": "023530",
-   "name": "롯데쇼핑",
-   "mkt": "코스피",
-   "close": 72100.0,
-   "pct": -10.32,
-   "amount": 28914235650.0,
-   "marcap": 2039619235500.0
-  },
-  {
-   "code": "093520",
-   "name": "매커스",
+   "code": "042000",
+   "name": "카페24",
    "mkt": "코스닥",
-   "close": 30650.0,
-   "pct": -9.32,
-   "amount": 1413893850.0,
-   "marcap": 364791304050.0
+   "close": 21400.0,
+   "pct": -16.08,
+   "amount": 23323094850.0,
+   "marcap": 517412816600.0
   },
   {
-   "code": "203650",
-   "name": "드림시큐리티",
+   "code": "150900",
+   "name": "파수AI",
    "mkt": "코스닥",
-   "close": 3325.0,
-   "pct": -8.28,
-   "amount": 20173962707.0,
-   "marcap": 338167409300.0
+   "close": 10130.0,
+   "pct": -13.79,
+   "amount": 9356511280.0,
+   "marcap": 118560729860.0
   },
   {
-   "code": "0220W0",
-   "name": "한화머시너리앤서비스홀딩스",
-   "mkt": "코스피",
-   "close": 6510.0,
-   "pct": -8.18,
-   "amount": 5547562695.0,
-   "marcap": 549972644550.0
+   "code": "411080",
+   "name": "샌즈랩",
+   "mkt": "코스닥",
+   "close": 8170.0,
+   "pct": -13.64,
+   "amount": 20580322500.0,
+   "marcap": 123667867800.0
+  },
+  {
+   "code": "042510",
+   "name": "라온시큐어",
+   "mkt": "코스닥",
+   "close": 24150.0,
+   "pct": -13.44,
+   "amount": 27941726950.0,
+   "marcap": 268205746200.0
   }
  ],
  "marcap_top": [
@@ -369,91 +369,91 @@
    "code": "005930",
    "name": "삼성전자",
    "mkt": "코스피",
-   "close": 171700.0,
-   "pct": -2.17,
-   "amount": 3601019465627.0,
-   "marcap": 1003806036993600.0
+   "close": 173800.0,
+   "pct": 1.22,
+   "amount": 2748705103085.0,
+   "marcap": 1017252477792000.0
   },
   {
    "code": "000660",
    "name": "SK하이닉스",
    "mkt": "코스피",
-   "close": 1155000.0,
-   "pct": -3.02,
-   "amount": 3821531699000.0,
-   "marcap": 816352952415000.0
+   "close": 1177000.0,
+   "pct": 1.9,
+   "amount": 4128804112958.0,
+   "marcap": 831195733368000.0
   },
   {
    "code": "005935",
    "name": "삼성전자우",
    "mkt": "코스피",
-   "close": 145700.0,
-   "pct": -2.61,
-   "amount": 511552219450.0,
-   "marcap": 116905484277100.0
+   "close": 146800.0,
+   "pct": 0.75,
+   "amount": 471296752800.0,
+   "marcap": 118028803961300.0
   },
   {
    "code": "402340",
    "name": "SK스퀘어",
    "mkt": "코스피",
-   "close": 678000.0,
-   "pct": -1.31,
-   "amount": 452772789000.0,
-   "marcap": 89444470644000.0
+   "close": 703000.0,
+   "pct": 3.69,
+   "amount": 401969833000.0,
+   "marcap": 92742570594000.0
   },
   {
    "code": "373220",
    "name": "LG에너지솔루션",
    "mkt": "코스피",
-   "close": 348500.0,
-   "pct": 0.72,
-   "amount": 109750211750.0,
-   "marcap": 81549000000000.0
-  },
-  {
-   "code": "207940",
-   "name": "삼성바이오로직스",
-   "mkt": "코스피",
-   "close": 1425000.0,
-   "pct": -6.25,
-   "amount": 112503688000.0,
-   "marcap": 69199355175000.0
+   "close": 357500.0,
+   "pct": 2.58,
+   "amount": 94382821750.0,
+   "marcap": 84123000000000.0
   },
   {
    "code": "009150",
    "name": "삼성전기",
    "mkt": "코스피",
-   "close": 909000.0,
-   "pct": -0.55,
-   "amount": 462155345000.0,
-   "marcap": 67896569664000.0
+   "close": 943000.0,
+   "pct": 3.74,
+   "amount": 587306885000.0,
+   "marcap": 70660236416000.0
+  },
+  {
+   "code": "207940",
+   "name": "삼성바이오로직스",
+   "mkt": "코스피",
+   "close": 1396000.0,
+   "pct": -2.04,
+   "amount": 66428352000.0,
+   "marcap": 67985331400000.0
   },
   {
    "code": "005380",
    "name": "현대차",
    "mkt": "코스피",
-   "close": 269000.0,
-   "pct": -0.74,
-   "amount": 112857885000.0,
-   "marcap": 54732486348000.0
+   "close": 265000.0,
+   "pct": -1.49,
+   "amount": 94515025750.0,
+   "marcap": 54122086872000.0
   },
   {
    "code": "068270",
    "name": "셀트리온",
    "mkt": "코스피",
-   "close": 215000.0,
-   "pct": -5.08,
-   "amount": 159516153500.0,
-   "marcap": 49907775635000.0
+   "close": 212000.0,
+   "pct": -1.4,
+   "amount": 79662298250.0,
+   "marcap": 49327452662500.0
   },
   {
    "code": "032830",
    "name": "삼성생명",
    "mkt": "코스피",
-   "close": 244000.0,
-   "pct": -5.06,
-   "amount": 86490756000.0,
-   "marcap": 48800000000000.0
+   "close": 245500.0,
+   "pct": 0.61,
+   "amount": 41127189500.0,
+   "marcap": 49100000000000.0
   }
  ],
  "global": [
@@ -461,12 +461,11 @@
    "key": "KRW=X",
    "name": "원/달러",
    "kind": "fx",
-   "close": 1339.97,
-   "chg": 16.65,
-   "pct": 1.26,
-   "date": "12.16 08:44",
+   "close": 1357.17,
+   "chg": 33.9301,
+   "pct": 2.56,
+   "date": "12.16 18:42",
    "spark": [
-    1342.9,
     1340.0699,
     1356.34,
     1362.7,
@@ -495,17 +494,18 @@
     1317.1,
     1325.91,
     1323.3199,
-    1339.97
+    1323.24,
+    1357.17
    ]
   },
   {
    "key": "DX-Y.NYB",
    "name": "달러인덱스",
    "kind": "fx",
-   "close": 105.807,
-   "chg": -0.113,
-   "pct": -0.11,
-   "date": "12.16 08:04",
+   "close": 106.24,
+   "chg": 0.32,
+   "pct": 0.3,
+   "date": "12.16 18:32",
    "spark": [
     101.87,
     101.51,
@@ -536,18 +536,19 @@
     105.67,
     105.51,
     105.92,
-    105.807
+    106.24
    ]
   },
   {
    "key": "^FVX",
    "name": "미국 5년물",
    "kind": "rate",
-   "close": 4.673,
-   "chg": -0.032,
-   "pct": -0.68,
+   "close": 4.705,
+   "chg": -0.029,
+   "pct": -0.61,
    "date": "12.16 04:59",
    "spark": [
+    4.693,
     4.743,
     4.689,
     4.608,
@@ -576,19 +577,19 @@
     4.778,
     4.775,
     4.734,
-    4.705,
-    4.673
+    4.705
    ]
   },
   {
    "key": "^TNX",
    "name": "미국 10년물",
    "kind": "rate",
-   "close": 4.839,
-   "chg": -0.02,
-   "pct": -0.41,
+   "close": 4.859,
+   "chg": -0.024,
+   "pct": -0.49,
    "date": "12.16 04:59",
    "spark": [
+    4.894,
     4.952,
     4.894,
     4.837,
@@ -617,19 +618,19 @@
     4.937,
     4.929,
     4.883,
-    4.859,
-    4.839
+    4.859
    ]
   },
   {
    "key": "^TYX",
    "name": "미국 30년물",
    "kind": "rate",
-   "close": 5.243,
-   "chg": 0.001,
-   "pct": 0.02,
+   "close": 5.242,
+   "chg": -0.025,
+   "pct": -0.47,
    "date": "12.16 04:59",
    "spark": [
+    5.269,
     5.324,
     5.282,
     5.251,
@@ -658,20 +659,18 @@
     5.312,
     5.303,
     5.267,
-    5.242,
-    5.243
+    5.242
    ]
   },
   {
    "key": "CL=F",
    "name": "WTI 유가",
    "kind": "cmdty",
-   "close": 75.88,
-   "chg": -1.64,
-   "pct": -2.12,
-   "date": "12.16 08:34",
+   "close": 76.16,
+   "chg": 0.08,
+   "pct": 0.11,
+   "date": "12.16 18:32",
    "spark": [
-    96.09,
     88.12,
     90.52,
     90.83,
@@ -700,19 +699,19 @@
     81.91,
     77.2,
     77.52,
-    75.88
+    76.08,
+    76.16
    ]
   },
   {
    "key": "GC=F",
    "name": "금",
    "kind": "cmdty",
-   "close": 3721.3,
-   "chg": 31.7,
-   "pct": 0.86,
-   "date": "12.16 08:34",
+   "close": 3679.5,
+   "chg": -58.6001,
+   "pct": -1.57,
+   "date": "12.16 18:32",
    "spark": [
-    3940.3999,
     4073.0,
     4113.5,
     4074.8999,
@@ -741,19 +740,19 @@
     3745.8,
     3743.7,
     3689.6001,
-    3721.3
+    3738.1001,
+    3679.5
    ]
   },
   {
    "key": "BTC-USD",
    "name": "비트코인",
    "kind": "crypto",
-   "close": 44370.5586,
-   "chg": -1326.082,
-   "pct": -2.9,
-   "date": "12.16 08:44",
+   "close": 43768.1406,
+   "chg": -466.2539,
+   "pct": -1.05,
+   "date": "12.16 18:42",
    "spark": [
-    64855.8438,
     64893.9453,
     62987.2656,
     61901.8203,
@@ -782,7 +781,8 @@
     47602.0625,
     47585.7734,
     45696.6406,
-    44370.5586
+    44234.3945,
+    43768.1406
    ]
   }
  ],
@@ -791,11 +791,12 @@
    {
     "key": "^GSPC",
     "name": "S&P 500",
-    "close": 6893.46,
-    "chg": -91.1201,
-    "pct": -1.3,
+    "close": 6984.5801,
+    "chg": -81.5898,
+    "pct": -1.15,
     "date": "12.16 06:34",
     "spark": [
+     7541.3999,
      7568.9199,
      7688.6201,
      7353.73,
@@ -824,18 +825,18 @@
      7258.0698,
      7046.5698,
      7066.1699,
-     6984.5801,
-     6893.46
+     6984.5801
     ]
    },
    {
     "key": "^IXIC",
     "name": "나스닥",
-    "close": 23106.4277,
-    "chg": -202.3223,
-    "pct": -0.87,
+    "close": 23308.75,
+    "chg": -279.2109,
+    "pct": -1.18,
     "date": "12.16 07:15",
     "spark": [
+     25164.3105,
      25372.0098,
      25736.5098,
      24315.0,
@@ -864,18 +865,18 @@
      24063.3809,
      23334.3398,
      23587.9609,
-     23308.75,
-     23106.4277
+     23308.75
     ]
    },
    {
     "key": "^DJI",
     "name": "다우",
-    "close": 47713.5117,
-    "chg": -786.0391,
-    "pct": -1.62,
+    "close": 48499.5508,
+    "chg": -494.3281,
+    "pct": -1.01,
     "date": "12.16 06:35",
     "spark": [
+     51983.9805,
      51786.7188,
      53356.1211,
      51523.0586,
@@ -904,18 +905,18 @@
      50735.1719,
      49148.5898,
      48993.8789,
-     48499.5508,
-     47713.5117
+     48499.5508
     ]
    },
    {
     "key": "^RUT",
     "name": "러셀2000",
-    "close": 2585.5518,
-    "chg": -35.0283,
-    "pct": -1.34,
+    "close": 2620.5801,
+    "chg": -25.5798,
+    "pct": -0.97,
     "date": "12.16 06:30",
     "spark": [
+     2805.8799,
      2812.45,
      2856.95,
      2729.8899,
@@ -944,18 +945,18 @@
      2734.8601,
      2653.03,
      2646.1599,
-     2620.5801,
-     2585.5518
+     2620.5801
     ]
    },
    {
     "key": "^SOX",
     "name": "필라델피아 반도체",
-    "close": 8840.1865,
-    "chg": -45.8936,
-    "pct": -0.52,
+    "close": 8886.0801,
+    "chg": -281.7598,
+    "pct": -3.07,
     "date": "12.16 07:15",
     "spark": [
+     10328.3301,
      10600.4004,
      10268.6504,
      9011.1396,
@@ -984,17 +985,16 @@
      9228.1396,
      8794.9502,
      9167.8398,
-     8886.0801,
-     8840.1865
+     8886.0801
     ]
    },
    {
     "key": "^VIX",
     "name": "VIX(변동성)",
-    "close": 25.4,
-    "chg": 0.79,
-    "pct": 3.21,
-    "date": "12.16 06:15",
+    "close": 24.24,
+    "chg": -0.37,
+    "pct": -1.5,
+    "date": "12.16 18:27",
     "spark": [
      16.61,
      28.18,
@@ -1025,97 +1025,97 @@
      26.23,
      23.25,
      24.61,
-     25.4
+     24.24
     ]
    }
   ],
   "sectors": [
    {
-    "key": "XLRE",
-    "name": "부동산",
-    "close": 43.51,
-    "chg": -0.03,
-    "pct": -0.07,
-    "date": "12.16 06:00"
-   },
-   {
     "key": "XLU",
     "name": "유틸리티",
-    "close": 41.89,
-    "chg": -0.26,
-    "pct": -0.62,
-    "date": "12.16 06:00"
-   },
-   {
-    "key": "XLC",
-    "name": "커뮤니케이션",
-    "close": 108.01,
-    "chg": -0.84,
-    "pct": -0.77,
-    "date": "12.16 06:00"
-   },
-   {
-    "key": "XLK",
-    "name": "기술",
-    "close": 152.0,
-    "chg": -1.19,
-    "pct": -0.78,
-    "date": "12.16 06:00"
-   },
-   {
-    "key": "XLP",
-    "name": "필수소비재",
-    "close": 87.9,
-    "chg": -1.15,
-    "pct": -1.29,
-    "date": "12.16 06:00"
-   },
-   {
-    "key": "XLV",
-    "name": "헬스케어",
-    "close": 175.89,
-    "chg": -2.51,
-    "pct": -1.41,
+    "close": 42.15,
+    "chg": 0.34,
+    "pct": 0.81,
     "date": "12.16 06:00"
    },
    {
     "key": "XLY",
     "name": "임의소비재",
-    "close": 113.66,
-    "chg": -1.77,
-    "pct": -1.53,
+    "close": 115.43,
+    "chg": 0.16,
+    "pct": 0.14,
     "date": "12.16 06:00"
    },
    {
-    "key": "XLF",
-    "name": "금융",
-    "close": 52.81,
-    "chg": -0.85,
-    "pct": -1.58,
+    "key": "XLRE",
+    "name": "부동산",
+    "close": 43.54,
+    "chg": -0.03,
+    "pct": -0.07,
+    "date": "12.16 06:00"
+   },
+   {
+    "key": "XLP",
+    "name": "필수소비재",
+    "close": 89.05,
+    "chg": -0.23,
+    "pct": -0.26,
+    "date": "12.16 06:00"
+   },
+   {
+    "key": "XLV",
+    "name": "헬스케어",
+    "close": 178.4,
+    "chg": -1.06,
+    "pct": -0.59,
     "date": "12.16 06:00"
    },
    {
     "key": "XLI",
     "name": "산업재",
-    "close": 159.19,
-    "chg": -2.96,
-    "pct": -1.83,
-    "date": "12.16 06:00"
-   },
-   {
-    "key": "XLB",
-    "name": "소재",
-    "close": 48.0,
-    "chg": -1.1,
-    "pct": -2.24,
+    "close": 162.15,
+    "chg": -1.38,
+    "pct": -0.84,
     "date": "12.16 06:00"
    },
    {
     "key": "XLE",
     "name": "에너지",
-    "close": 56.96,
-    "chg": -1.32,
-    "pct": -2.26,
+    "close": 58.28,
+    "chg": -0.54,
+    "pct": -0.92,
+    "date": "12.16 06:00"
+   },
+   {
+    "key": "XLF",
+    "name": "금융",
+    "close": 53.66,
+    "chg": -0.65,
+    "pct": -1.2,
+    "date": "12.16 06:00"
+   },
+   {
+    "key": "XLB",
+    "name": "소재",
+    "close": 49.1,
+    "chg": -0.76,
+    "pct": -1.52,
+    "date": "12.16 06:00"
+   },
+   {
+    "key": "XLK",
+    "name": "기술",
+    "close": 153.19,
+    "chg": -2.88,
+    "pct": -1.85,
+    "date": "12.16 06:00"
+   },
+   {
+    "key": "XLC",
+    "name": "커뮤니케이션",
+    "close": 108.85,
+    "chg": -2.13,
+    "pct": -1.92,
     "date": "12.16 06:00"
    }
   ],
@@ -1123,89 +1123,152 @@
    {
     "key": "NVDA",
     "name": "엔비디아",
-    "close": 119.22,
-    "chg": -4.4,
-    "pct": -3.56,
+    "close": 123.62,
+    "chg": -3.91,
+    "pct": -3.07,
     "date": "12.16 06:00"
    },
    {
     "key": "AAPL",
     "name": "애플",
-    "close": 327.68,
-    "chg": -4.99,
-    "pct": -1.5,
+    "close": 332.67,
+    "chg": -5.98,
+    "pct": -1.77,
     "date": "12.16 06:00"
    },
    {
     "key": "MSFT",
     "name": "마이크로소프트",
-    "close": 422.28,
-    "chg": -5.91,
-    "pct": -1.38,
+    "close": 428.19,
+    "chg": -11.72,
+    "pct": -2.66,
     "date": "12.16 06:00"
    },
    {
     "key": "AMZN",
     "name": "아마존",
-    "close": 250.87,
-    "chg": -2.41,
-    "pct": -0.95,
+    "close": 253.28,
+    "chg": 0.89,
+    "pct": 0.35,
     "date": "12.16 06:00"
    },
    {
     "key": "GOOGL",
     "name": "알파벳",
-    "close": 262.57,
-    "chg": -4.02,
-    "pct": -1.51,
+    "close": 266.59,
+    "chg": -2.26,
+    "pct": -0.84,
     "date": "12.16 06:00"
    },
    {
     "key": "META",
     "name": "메타",
-    "close": 657.72,
-    "chg": -1.42,
-    "pct": -0.22,
+    "close": 659.14,
+    "chg": -28.2,
+    "pct": -4.1,
     "date": "12.16 06:00"
    },
    {
     "key": "TSLA",
     "name": "테슬라",
-    "close": 366.18,
-    "chg": 3.61,
-    "pct": 1.0,
+    "close": 362.57,
+    "chg": 13.4,
+    "pct": 3.84,
     "date": "12.16 06:00"
    },
    {
     "key": "AVGO",
     "name": "브로드컴",
-    "close": 349.95,
-    "chg": 1.83,
-    "pct": 0.53,
+    "close": 348.12,
+    "chg": -2.68,
+    "pct": -0.76,
     "date": "12.16 06:00"
    },
    {
     "key": "TSM",
     "name": "TSMC",
-    "close": 317.41,
-    "chg": -5.79,
-    "pct": -1.79,
+    "close": 323.2,
+    "chg": -7.77,
+    "pct": -2.35,
     "date": "12.16 06:00"
    },
    {
     "key": "MU",
     "name": "마이크론",
-    "close": 743.26,
-    "chg": 3.61,
-    "pct": 0.49,
+    "close": 739.65,
+    "chg": -17.1,
+    "pct": -2.26,
     "date": "12.16 06:00"
    }
   ],
   "date": "2026-12-15",
   "closed": true
  },
- "yahoo_at": "2026-12-16 08:44",
+ "yahoo_at": "2026-12-16 18:42",
  "reports": [
+  {
+   "cat": "기업",
+   "title": "난 여기서 추가 증설을 해버려",
+   "broker": "미래에셋증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/company/98806",
+   "pdf": "https://stock.pstatic.net/stock-research/company/56/20261216_company_669893000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98806",
+   "stock": "HD현대일렉트릭",
+   "code": "267260",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "케이캡, 일본 시장 진출 본격화",
+   "broker": "대신증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/company/98805",
+   "pdf": "https://stock.pstatic.net/stock-research/company/15/20261216_company_889657000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98805",
+   "stock": "HK이노엔",
+   "code": "195940",
+   "goal": "60000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "여전한 업사이드",
+   "broker": "한화투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/company/98804",
+   "pdf": "https://stock.pstatic.net/stock-research/company/16/20261216_company_748110000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98804",
+   "stock": "제주항공",
+   "code": "089590",
+   "goal": "15000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "제로이드 드디어 글로벌로",
+   "broker": "하나증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/company/98803",
+   "pdf": "https://stock.pstatic.net/stock-research/company/57/20261216_company_529583000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98803",
+   "stock": "네오팜",
+   "code": "092730",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "고점대비 42% 하락한 주가. 4분기는 컨센서스 상회 예상",
+   "broker": "하나증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/company/98802",
+   "pdf": "https://stock.pstatic.net/stock-research/company/57/20261216_company_672037000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98802",
+   "stock": "JB금융지주",
+   "code": "175330",
+   "goal": "37000",
+   "opinion": ""
+  },
   {
    "cat": "기업",
    "title": "CPU·ASIC 비중 40%+, 테스트 시장의 구조적 수혜주",
@@ -1415,6 +1478,116 @@
   },
   {
    "cat": "산업",
+   "title": "현대차-GM 신차 공동개발 프로젝트 중단 이슈",
+   "broker": "신한투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/industry/47574",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47574",
+   "sector": "automobile"
+  },
+  {
+   "cat": "산업",
+   "title": "직장 내 괴롭힘, 사건 날보다 등급 조정일을 봐야",
+   "broker": "한화투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/industry/47573",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261216_industry_997761000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47573",
+   "sector": "etc"
+  },
+  {
+   "cat": "산업",
+   "title": "디지털 자산Daily",
+   "broker": "유안타증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/industry/47572",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/18/20261216_industry_156397000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47572",
+   "sector": "etc"
+  },
+  {
+   "cat": "산업",
+   "title": "인적분할 재상장 성과, 존속회사는 61건 중 12건만 시장 상회",
+   "broker": "한화투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/industry/47571",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261216_industry_252338000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47571",
+   "sector": "etc"
+  },
+  {
+   "cat": "산업",
+   "title": "주가 급락의 원인은 신용 위험 상승, 과락으로 평가",
+   "broker": "한화투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/industry/47570",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261216_industry_661432000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47570",
+   "sector": "bank"
+  },
+  {
+   "cat": "산업",
+   "title": "물가와 기존점 성장률로 살펴보는 이익 모멘텀",
+   "broker": "대신증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/industry/47569",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/15/20261216_industry_197285000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47569",
+   "sector": "distribution"
+  },
+  {
+   "cat": "산업",
+   "title": "백화점 급락 코멘트 - 비관보다는 낙관이 유리한 시점",
+   "broker": "한화투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/industry/47568",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261216_industry_398774000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47568",
+   "sector": "distribution"
+  },
+  {
+   "cat": "산업",
+   "title": "Weekly Amazon Beauty Check",
+   "broker": "SK증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/industry/47567",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/-/20261216_industry_394113000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47567",
+   "sector": "cosmetics"
+  },
+  {
+   "cat": "산업",
+   "title": "안녕하세요 데일리에요(로봇/방산/조선)",
+   "broker": "유진투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/industry/47566",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/63/20261216_industry_499425000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47566",
+   "sector": "etc"
+  },
+  {
+   "cat": "산업",
+   "title": "HD현대일렉트릭 증설 발표, 업계 전반 확산 전망",
+   "broker": "DS투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/industry/47565",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/66/20261216_industry_423423000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47565",
+   "sector": "energy"
+  },
+  {
+   "cat": "산업",
+   "title": "글로벌 IT HW; 아끼려고 산다, 토큰 원가 낮추는 HW",
+   "broker": "신한투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/industry/47564",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47564",
+   "sector": "it"
+  },
+  {
+   "cat": "산업",
    "title": "LG이노텍 투자공시와 PCB 업종에 대한 의견",
    "broker": "iM증권",
    "date": "2026-12-16",
@@ -1454,14 +1627,76 @@
    "sector": "etc"
   },
   {
-   "cat": "산업",
-   "title": "유럽 물류 확장으로 운송비 절감 기대",
-   "broker": "키움증권",
+   "cat": "시황",
+   "title": "국내 주식 마감 시황 - 수급 이슈에 출렁, 5천피는 사수 (12월 15일)",
+   "broker": "신한투자증권",
    "date": "2026-12-16",
-   "url": "https://stock.naver.com/research/industry/47559",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/39/20261216_industry_278332000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47559",
-   "sector": "cosmetics"
+   "url": "https://stock.naver.com/research/daily/38535",
+   "pdf": "https://stock.pstatic.net/stock-research/market/-/20261216_market_200412000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38535"
+  },
+  {
+   "cat": "시황",
+   "title": "마켓레이더 - EWY발 주가·환율 여파 지속, KOSPI 4,900p 턱걸이 (12월 16일)",
+   "broker": "신한투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/daily/38534",
+   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261216_market_370535000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38534"
+  },
+  {
+   "cat": "시황",
+   "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.16)",
+   "broker": "유안타증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/daily/38533",
+   "pdf": "https://stock.pstatic.net/stock-research/market/18/20261216_market_589141000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38533"
+  },
+  {
+   "cat": "시황",
+   "title": "국내주식 마감 시황 (26.12.15) - AI도 연준도 무섭다",
+   "broker": "유안타증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/daily/38532",
+   "pdf": "https://stock.pstatic.net/stock-research/market/18/20261216_market_772141000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38532"
+  },
+  {
+   "cat": "시황",
+   "title": "Daily 신한생각 (12월 16일)",
+   "broker": "신한투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/daily/38531",
+   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261216_market_386840000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38531"
+  },
+  {
+   "cat": "시황",
+   "title": "Daily Market Digest (12월 16일)",
+   "broker": "신한투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/daily/38530",
+   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261216_market_648391000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38530"
+  },
+  {
+   "cat": "시황",
+   "title": "SK증권 아침에 슥_2026.12.16",
+   "broker": "SK증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/daily/38529",
+   "pdf": "https://stock.pstatic.net/stock-research/market/64/20261216_market_351931000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38529"
+  },
+  {
+   "cat": "시황",
+   "title": "Eugene Daily Snapshot - AI, 얇은 수급, 신중한 연준",
+   "broker": "유진투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/daily/38528",
+   "pdf": "https://stock.pstatic.net/stock-research/market/63/20261216_market_607573000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38528"
   },
   {
    "cat": "시황",
@@ -1510,57 +1745,93 @@
   },
   {
    "cat": "투자정보",
+   "title": "[EPS LIVE #241] 진짜모멘텀 보유 종목에 삼성바이오로직스 등 11개 종목 진입",
+   "broker": "한화투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/invest/41177",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/16/20261216_invest_972684000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41177"
+  },
+  {
+   "cat": "투자정보",
+   "title": "AI 불확실성과 추가 긴축 우려, 수급 부담까지 중첩",
+   "broker": "대신증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/invest/41176",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/15/20261216_invest_737298000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41176"
+  },
+  {
+   "cat": "투자정보",
+   "title": "이번 주 포커 s",
+   "broker": "대신증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/invest/41175",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/15/20261216_invest_160379000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41175"
+  },
+  {
+   "cat": "투자정보",
+   "title": "연말 배당락, 삼성전자 결산배당이 변수",
+   "broker": "대신증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/invest/41174",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/15/20261216_invest_549469000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41174"
+  },
+  {
+   "cat": "투자정보",
+   "title": "[주황전략] KOSPI 자본비만과 조삼모사",
+   "broker": "한화투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/invest/41173",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/16/20261216_invest_964966000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41173"
+  },
+  {
+   "cat": "투자정보",
+   "title": "변동성의 시대, 누가 한국을 살 것인가",
+   "broker": "신한투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/invest/41172",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/21/20261216_invest_181513000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41172"
+  },
+  {
+   "cat": "투자정보",
+   "title": "보안 패러다임 시프트(PPT)",
+   "broker": "신한투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/invest/41171",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/21/20261216_invest_741303000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41171"
+  },
+  {
+   "cat": "투자정보",
+   "title": "[IBKS Daily] Start with IBKS(2026.12.16) 외국인, 코스피 8거래일 연속 순매도…",
+   "broker": "IBK투자증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/invest/41170",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/40/20261216_invest_29960000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41170"
+  },
+  {
+   "cat": "투자정보",
+   "title": "[Market 준클리 (호외)]산타 랠리를 기다리면서 지켜봐야하는 포인트",
+   "broker": "iM증권",
+   "date": "2026-12-16",
+   "url": "https://stock.naver.com/research/invest/41169",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/61/20261216_invest_484760000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41169"
+  },
+  {
+   "cat": "투자정보",
    "title": "11월 동행지표: 내수 한파에도 부양은 신중",
    "broker": "신한투자증권",
    "date": "2026-12-16",
    "url": "https://stock.naver.com/research/invest/41168",
    "pdf": "https://stock.pstatic.net/stock-research/invest/21/20261216_invest_966276000.pdf",
    "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41168"
-  },
-  {
-   "cat": "투자정보",
-   "title": "ESG Navigator(26-12); 줄어드는 저평가 유지 유인",
-   "broker": "신한투자증권",
-   "date": "2026-12-16",
-   "url": "https://stock.naver.com/research/invest/41167",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/21/20261216_invest_178009000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41167"
-  },
-  {
-   "cat": "투자정보",
-   "title": "12/16, 알려진 악재의 영역에서 겪는 변동성",
-   "broker": "키움증권",
-   "date": "2026-12-16",
-   "url": "https://stock.naver.com/research/invest/41166",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/39/20261216_invest_987465000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41166"
-  },
-  {
-   "cat": "투자정보",
-   "title": "12/16 달러, 소폭 약세",
-   "broker": "키움증권",
-   "date": "2026-12-16",
-   "url": "https://stock.naver.com/research/invest/41165",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/39/20261216_invest_635650000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41165"
-  },
-  {
-   "cat": "투자정보",
-   "title": "국내 주식 마감 시황 - 수급 이슈에 출렁, 5천피는 사수 (12월 15일)",
-   "broker": "신한투자증권",
-   "date": "2026-12-16",
-   "url": "https://stock.naver.com/research/invest/41164",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/21/20261216_invest_882215000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41164"
-  },
-  {
-   "cat": "투자정보",
-   "title": "Weekly Theme Rotation(26.12.15)",
-   "broker": "유진투자증권",
-   "date": "2026-12-16",
-   "url": "https://stock.naver.com/research/invest/41163",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/63/20261216_invest_27236000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41163"
   },
   {
    "cat": "기업",
@@ -1665,166 +1936,6 @@
    "opinion": ""
   },
   {
-   "cat": "기업",
-   "title": "피지컬AI 보안의 대표 수혜주",
-   "broker": "SK증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/company/98776",
-   "pdf": "https://stock.pstatic.net/stock-research/company/64/20261215_company_207614000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98776",
-   "stock": "아우토크립트",
-   "code": "331740",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "1조 원 물류 투자, 커머스 성장의 지속성을 높인다",
-   "broker": "IBK투자증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/company/98775",
-   "pdf": "https://stock.pstatic.net/stock-research/company/40/20261215_company_255546000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98775",
-   "stock": "NAVER",
-   "code": "035420",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "긴 터널의 끝에서",
-   "broker": "키움증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/company/98774",
-   "pdf": "https://stock.pstatic.net/stock-research/company/39/20261215_company_802923000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98774",
-   "stock": "CJ CGV",
-   "code": "079160",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "이유 있는 실적 성장, 더 기대되는 내일",
-   "broker": "SK증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/company/98773",
-   "pdf": "https://stock.pstatic.net/stock-research/company/64/20261215_company_837390000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98773",
-   "stock": "한선엔지니어링",
-   "code": "452280",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "외형보다 중요한 변화된 내면",
-   "broker": "키움증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/company/98772",
-   "pdf": "https://stock.pstatic.net/stock-research/company/39/20261215_company_868614000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98772",
-   "stock": "유라클",
-   "code": "088340",
-   "opinion": ""
-  },
-  {
-   "cat": "산업",
-   "title": "Weekly Retail-Cos.Letter: 화장품, 커지는 수출 모멘텀",
-   "broker": "하나증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/industry/47558",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261215_industry_916134000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47558",
-   "sector": "cosmetics"
-  },
-  {
-   "cat": "산업",
-   "title": "[ESG] VIP자산운용이 경영권 영향 목적을 밝힌 LF의 주주환원 여력",
-   "broker": "한화투자증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/industry/47557",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261215_industry_934270000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47557",
-   "sector": "etc"
-  },
-  {
-   "cat": "산업",
-   "title": "통키[通 Keys] Transition Weekly",
-   "broker": "한화투자증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/industry/47556",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261215_industry_687408000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47556",
-   "sector": "etc"
-  },
-  {
-   "cat": "산업",
-   "title": "사우디, 불가리아 원전 업데이트",
-   "broker": "하나증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/industry/47555",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261215_industry_701080000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47555",
-   "sector": "construction"
-  },
-  {
-   "cat": "산업",
-   "title": "탄소 비용의 변곡점인 2027년, 중장기 변수는 판가 전가 여부",
-   "broker": "한화투자증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/industry/47554",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261215_industry_653164000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47554",
-   "sector": "steelMetal"
-  },
-  {
-   "cat": "산업",
-   "title": "모호한 지방 분양, 뚜렷한 도시정비",
-   "broker": "한화투자증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/industry/47553",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261215_industry_791960000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47553",
-   "sector": "construction"
-  },
-  {
-   "cat": "산업",
-   "title": "出애굽記 못지않은 脫저PBR記: ①신도리코",
-   "broker": "한화투자증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/industry/47552",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/-/20261215_industry_400005000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47552",
-   "sector": "etc"
-  },
-  {
-   "cat": "산업",
-   "title": "BTS를 필두로 K-Pop 역대 최고 공연 점유율 경신",
-   "broker": "DS투자증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/industry/47551",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/66/20261215_industry_921933000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47551",
-   "sector": "etc"
-  },
-  {
-   "cat": "산업",
-   "title": "이번엔 항저우다. 美 규제와 中 자립의 격전지 : 유안타 중국 탐방 시즌 3",
-   "broker": "유안타증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/industry/47550",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/18/20261215_industry_203269000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47550",
-   "sector": "etc"
-  },
-  {
-   "cat": "산업",
-   "title": "(26-12) 주택 실적도 차별화 전망",
-   "broker": "신한투자증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/industry/47549",
-   "pdf": "",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47549",
-   "sector": "construction"
-  },
-  {
    "cat": "시황",
    "title": "[장중 긴급시황] AI만 빠지는 것이 아니다 (12/15)",
    "broker": "유안타증권",
@@ -1841,114 +1952,6 @@
    "url": "https://stock.naver.com/research/daily/38521",
    "pdf": "https://stock.pstatic.net/stock-research/market/66/20261215_market_172130000.pdf",
    "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38521"
-  },
-  {
-   "cat": "시황",
-   "title": "마켓레이더 - Oracle 실적 vs 우려 충돌, 위태로운 오천피 (12월 15일)",
-   "broker": "신한투자증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/daily/38520",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261215_market_510875000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38520"
-  },
-  {
-   "cat": "시황",
-   "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.15)",
-   "broker": "유안타증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/daily/38519",
-   "pdf": "https://stock.pstatic.net/stock-research/market/18/20261215_market_429877000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38519"
-  },
-  {
-   "cat": "시황",
-   "title": "국내주식 마감 시황 (26.12.14) - 하락에 눈물흘리니 실종된 산타",
-   "broker": "유안타증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/daily/38518",
-   "pdf": "https://stock.pstatic.net/stock-research/market/18/20261215_market_701629000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38518"
-  },
-  {
-   "cat": "시황",
-   "title": "Daily 신한생각 (12월 15일)",
-   "broker": "신한투자증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/daily/38517",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261215_market_76388000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38517"
-  },
-  {
-   "cat": "시황",
-   "title": "Daily Market Digest (12월 15일)",
-   "broker": "신한투자증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/daily/38516",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261215_market_351836000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38516"
-  },
-  {
-   "cat": "시황",
-   "title": "SK증권 아침에 슥_2026.12.15",
-   "broker": "SK증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/daily/38515",
-   "pdf": "https://stock.pstatic.net/stock-research/market/-/20261215_market_571957000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38515"
-  },
-  {
-   "cat": "시황",
-   "title": "Eugene Daily Snapshot - 매도 소강이 만든 조용한 반등",
-   "broker": "유진투자증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/daily/38514",
-   "pdf": "https://stock.pstatic.net/stock-research/market/63/20261215_market_701124000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38514"
-  },
-  {
-   "cat": "시황",
-   "title": "[Market Time] 오라클 호실적에도 반도체 약세 출발 전망",
-   "broker": "iM증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/daily/38513",
-   "pdf": "https://stock.pstatic.net/stock-research/market/61/20261215_market_329333000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38513"
-  },
-  {
-   "cat": "투자정보",
-   "title": "[Global ETF] ETF 트렌드 & 포트폴리오: AI 자금조달 부담 가운데 제한적 반등 기대",
-   "broker": "하나증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/invest/41162",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/57/20261215_invest_477413000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41162"
-  },
-  {
-   "cat": "투자정보",
-   "title": "[MP전략] [2026 #12] 미니 바운스",
-   "broker": "한화투자증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/invest/41161",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/16/20261215_invest_601097000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41161"
-  },
-  {
-   "cat": "투자정보",
-   "title": "뉴 ETF 라인 업 : 코스피200 커버드콜, 美 AI 광통신 등 ETF 4종 상장",
-   "broker": "키움증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/invest/41160",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/-/20261215_invest_962208000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41160"
-  },
-  {
-   "cat": "투자정보",
-   "title": "[IBKS Daily] Start with IBKS(2026.12.15) AI 투자 불확실성과 추가 긴축 경계감 속 위험자산 약세",
-   "broker": "IBK투자증권",
-   "date": "2026-12-15",
-   "url": "https://stock.naver.com/research/invest/41159",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/40/20261215_invest_580000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41159"
   }
  ],
  "us_comment": {

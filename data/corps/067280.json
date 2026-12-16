@@ -5,6 +5,36 @@
  "corp_code": "00425351",
  "disclosures": [
   {
+   "rcept_no": "20261216901490",
+   "date": "2026-12-16",
+   "title": "주식소각결정",
+   "type": "buyback",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901490",
+   "seen": "18:41"
+  },
+  {
+   "rcept_no": "20261216900330",
+   "date": "2026-12-16",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216900330",
+   "seen": "18:41"
+  },
+  {
+   "rcept_no": "20261216000372",
+   "date": "2026-12-16",
+   "title": "주요사항보고서(자기주식취득결정)",
+   "type": "buyback",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216000372",
+   "seen": "18:41"
+  },
+  {
    "rcept_no": "20261203000213",
    "date": "2026-12-03",
    "title": "자기주식취득결과보고서",
