@@ -1,7 +1,7 @@
 {
  "date": "2026-12-14",
- "updated_at": "2026-12-18 02:24",
- "count": 745,
+ "updated_at": "2026-12-18 07:37",
+ "count": 747,
  "items": [
   {
    "rcept_no": "20261214901244",
@@ -14902,6 +14902,46 @@
    "events": [],
    "analyzed": false,
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000697"
+  },
+  {
+   "rcept_no": "20261214000447",
+   "date": "2026-12-14",
+   "corp": "다비오",
+   "stock_code": "0012G0",
+   "corp_code": "01706509",
+   "mkt": "코스닥",
+   "type": "etc",
+   "imp": "low",
+   "title": "[기재정정]증권발행실적보고서",
+   "flr": "다비오",
+   "rm": "",
+   "seen": "",
+   "ai": "",
+   "points": [],
+   "numbers": [],
+   "events": [],
+   "analyzed": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000447"
+  },
+  {
+   "rcept_no": "20261214000143",
+   "date": "2026-12-14",
+   "corp": "다비오",
+   "stock_code": "0012G0",
+   "corp_code": "01706509",
+   "mkt": "코스닥",
+   "type": "etc",
+   "imp": "low",
+   "title": "증권발행실적보고서",
+   "flr": "다비오",
+   "rm": "정",
+   "seen": "",
+   "ai": "",
+   "points": [],
+   "numbers": [],
+   "events": [],
+   "analyzed": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261214000143"
   }
  ]
 }

@@ -1,6 +1,47 @@
 {
  "date": "2026-12-18",
- "updated_at": "2026-12-18 02:24",
- "count": 0,
- "items": []
+ "updated_at": "2026-12-18 07:37",
+ "count": 2,
+ "items": [
+  {
+   "rcept_no": "20261218800002",
+   "date": "2026-12-18",
+   "corp": "포스코인터내셔널",
+   "stock_code": "047050",
+   "corp_code": "00124504",
+   "mkt": "코스피",
+   "type": "etc",
+   "imp": "low",
+   "title": "타인에대한채무보증결정",
+   "flr": "포스코인터내셔널",
+   "rm": "유",
+   "seen": "07:37",
+   "ai": "",
+   "points": [],
+   "numbers": [],
+   "events": [],
+   "analyzed": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800002"
+  },
+  {
+   "rcept_no": "20261217000599",
+   "date": "2026-12-18",
+   "corp": "MSDI",
+   "stock_code": "123010",
+   "corp_code": "00615723",
+   "mkt": "코스닥",
+   "type": "stake",
+   "imp": "low",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "flr": "에스엔디코1호 조합",
+   "rm": "",
+   "seen": "07:37",
+   "ai": "",
+   "points": [],
+   "numbers": [],
+   "events": [],
+   "analyzed": false,
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000599"
+  }
+ ]
 }
