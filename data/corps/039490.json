@@ -5,6 +5,46 @@
  "corp_code": "00296290",
  "disclosures": [
   {
+   "rcept_no": "20261217800431",
+   "date": "2026-12-17",
+   "title": "현금ㆍ현물배당결정",
+   "type": "div",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217800431",
+   "seen": "20:51"
+  },
+  {
+   "rcept_no": "20261217000568",
+   "date": "2026-12-17",
+   "title": "특수관계인과의수익증권거래",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000568",
+   "seen": "20:51"
+  },
+  {
+   "rcept_no": "20261217000390",
+   "date": "2026-12-17",
+   "title": "특수관계인에대한자금대여",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000390",
+   "seen": "20:51"
+  },
+  {
+   "rcept_no": "20261217000343",
+   "date": "2026-12-17",
+   "title": "주요사항보고서(자기주식취득결정)",
+   "type": "buyback",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217000343",
+   "seen": "20:51"
+  },
+  {
    "rcept_no": "20261216000392",
    "date": "2026-12-16",
    "title": "증권발행실적보고서",
