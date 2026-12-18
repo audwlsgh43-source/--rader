@@ -5,6 +5,46 @@
  "corp_code": "01181807",
  "disclosures": [
   {
+   "rcept_no": "20261218900956",
+   "date": "2026-12-18",
+   "title": "주권매매거래정지기간변경              (주식의 병합, 분할 등 전자등록 변경, 말소)",
+   "type": "ma",
+   "imp": "high",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900956",
+   "seen": "19:50"
+  },
+  {
+   "rcept_no": "20261218900929",
+   "date": "2026-12-18",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900929",
+   "seen": "19:50"
+  },
+  {
+   "rcept_no": "20261218900927",
+   "date": "2026-12-18",
+   "title": "주주총회소집결의              (임시주주총회)",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218900927",
+   "seen": "19:50"
+  },
+  {
+   "rcept_no": "20261218000459",
+   "date": "2026-12-18",
+   "title": "주요사항보고서(감자결정)",
+   "type": "capital",
+   "imp": "high",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000459",
+   "seen": "19:50"
+  },
+  {
    "rcept_no": "20261210000585",
    "date": "2026-12-10",
    "title": "주식등의대량보유상황보고서(약식)",

@@ -5,6 +5,36 @@
  "corp_code": "01244601",
  "disclosures": [
   {
+   "rcept_no": "20261218800891",
+   "date": "2026-12-18",
+   "title": "최대주주등소유주식변동신고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218800891",
+   "seen": "19:50"
+  },
+  {
+   "rcept_no": "20261218000411",
+   "date": "2026-12-18",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000411",
+   "seen": "19:50"
+  },
+  {
+   "rcept_no": "20261218000366",
+   "date": "2026-12-18",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "type": "stake",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261218000366",
+   "seen": "19:50"
+  },
+  {
    "rcept_no": "20261217000397",
    "date": "2026-12-17",
    "title": "[기재정정]임원ㆍ주요주주특정증권등거래계획보고서",
