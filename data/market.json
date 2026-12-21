@@ -1,16 +1,15 @@
 {
- "updated_at": "2026-12-21 10:35",
+ "updated_at": "2026-12-21 13:57",
  "indices": [
   {
    "key": "ks11",
    "name": "코스피",
-   "date": "2026-12-18",
-   "close": 5150.48,
-   "chg": -3.18,
-   "pct": -0.06,
-   "amount": 17512801034960.0,
+   "date": "2026-12-21",
+   "close": 5246.3,
+   "chg": 95.82,
+   "pct": 1.86,
+   "amount": 7797876709085.0,
    "spark": [
-    5018.85,
     5239.13,
     5375.36,
     5342.73,
@@ -39,19 +38,19 @@
     5010.04,
     5039.69,
     5153.66,
-    5150.48
+    5150.48,
+    5246.3
    ]
   },
   {
    "key": "kq11",
    "name": "코스닥",
-   "date": "2026-12-18",
-   "close": 746.92,
-   "chg": 3.46,
-   "pct": 0.47,
-   "amount": 8164306372870.0,
+   "date": "2026-12-21",
+   "close": 757.41,
+   "chg": 10.49,
+   "pct": 1.4,
+   "amount": 5854339581170.0,
    "spark": [
-    638.97,
     667.61,
     705.1,
     696.53,
@@ -80,19 +79,19 @@
     740.52,
     732.52,
     743.46,
-    746.92
+    746.92,
+    757.41
    ]
   },
   {
    "key": "ks200",
    "name": "코스피200",
-   "date": "2026-12-18",
-   "close": 790.88,
-   "chg": 0.04,
-   "pct": 0.01,
-   "amount": 16052077489716.0,
+   "date": "2026-12-21",
+   "close": 805.94,
+   "chg": 15.06,
+   "pct": 1.9,
+   "amount": 7104494224747.0,
    "spark": [
-    778.35,
     814.31,
     838.32,
     833.57,
@@ -121,24 +120,25 @@
     765.87,
     771.85,
     790.84,
-    790.88
+    790.88,
+    805.94
    ]
   }
  ],
- "date": "2026-12-18",
+ "date": "2026-12-21",
  "breadth": {
   "코스피": {
-   "up": 438,
-   "down": 420,
-   "flat": 76,
-   "limit_up": 0,
+   "up": 576,
+   "down": 290,
+   "flat": 68,
+   "limit_up": 2,
    "limit_down": 0
   },
   "코스닥": {
-   "up": 995,
-   "down": 614,
-   "flat": 161,
-   "limit_up": 7,
+   "up": 1056,
+   "down": 558,
+   "flat": 156,
+   "limit_up": 13,
    "limit_down": 0
   }
  },
@@ -147,221 +147,221 @@
    "code": "000660",
    "name": "SK하이닉스",
    "mkt": "코스피",
-   "close": 1227000.0,
-   "pct": 0.25,
-   "amount": 4608074235000.0,
-   "marcap": 865828888925000.0
+   "close": 1239000.0,
+   "pct": 1.14,
+   "amount": 2060284454000.0,
+   "marcap": 875724076227000.0
   },
   {
    "code": "005930",
    "name": "삼성전자",
    "mkt": "코스피",
-   "close": 178400.0,
-   "pct": -0.34,
-   "amount": 3375115228650.0,
-   "marcap": 1041222220084800.0
+   "close": 181900.0,
+   "pct": 2.13,
+   "amount": 1650952778150.0,
+   "marcap": 1063438078795200.0
   },
   {
-   "code": "0012G0",
-   "name": "다비오",
+   "code": "480200",
+   "name": "인터엑스",
    "mkt": "코스닥",
-   "close": 27650.0,
-   "pct": 176.5,
-   "amount": 1702871211415.0,
-   "marcap": 235229988000.0
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "mkt": "코스피",
-   "close": 152100.0,
-   "pct": -0.26,
-   "amount": 703706189400.0,
-   "marcap": 122361608457500.0
+   "close": 20450.0,
+   "pct": 155.63,
+   "amount": 571611456995.0,
+   "marcap": 285456478400.0
   },
   {
    "code": "0091L0",
    "name": "엔키화이트햇",
    "mkt": "코스닥",
-   "close": 78500.0,
-   "pct": -1.63,
-   "amount": 653278819400.0,
-   "marcap": 845753437200.0
+   "close": 86100.0,
+   "pct": 7.89,
+   "amount": 566528928000.0,
+   "marcap": 912523445400.0
   },
   {
-   "code": "009150",
-   "name": "삼성전기",
-   "mkt": "코스피",
-   "close": 981000.0,
-   "pct": 0.51,
-   "amount": 600680421000.0,
-   "marcap": 72975740992000.0
+   "code": "0012G0",
+   "name": "다비오",
+   "mkt": "코스닥",
+   "close": 27100.0,
+   "pct": -3.21,
+   "amount": 349994547900.0,
+   "marcap": 227669024100.0
   },
   {
-   "code": "402340",
-   "name": "SK스퀘어",
+   "code": "005380",
+   "name": "현대차",
    "mkt": "코스피",
-   "close": 717000.0,
-   "pct": -0.69,
-   "amount": 367512179500.0,
-   "marcap": 93929886576000.0
+   "close": 306000.0,
+   "pct": 12.29,
+   "amount": 333173160750.0,
+   "marcap": 62260746552000.0
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "mkt": "코스피",
+   "close": 155000.0,
+   "pct": 1.64,
+   "amount": 291559632400.0,
+   "marcap": 124367536465000.0
   },
   {
    "code": "053800",
    "name": "안랩",
    "mkt": "코스닥",
-   "close": 324500.0,
-   "pct": 5.36,
-   "amount": 340212181000.0,
-   "marcap": 3616114450000.0
+   "close": 368500.0,
+   "pct": 13.38,
+   "amount": 289838691250.0,
+   "marcap": 4100117461000.0
+  },
+  {
+   "code": "009150",
+   "name": "삼성전기",
+   "mkt": "코스피",
+   "close": 987000.0,
+   "pct": 1.02,
+   "amount": 242812733500.0,
+   "marcap": 73722677952000.0
   },
   {
    "code": "012330",
    "name": "현대모비스",
    "mkt": "코스피",
-   "close": 415500.0,
-   "pct": 6.54,
-   "amount": 320660482250.0,
-   "marcap": 37006081020000.0
-  },
-  {
-   "code": "028050",
-   "name": "삼성E&A",
-   "mkt": "코스피",
-   "close": 72300.0,
-   "pct": 5.7,
-   "amount": 221999699100.0,
-   "marcap": 14072800000000.0
+   "close": 443500.0,
+   "pct": 7.65,
+   "amount": 213855641000.0,
+   "marcap": 39835429447500.0
   }
  ],
  "gainers": [
   {
-   "code": "0012G0",
-   "name": "다비오",
+   "code": "480200",
+   "name": "인터엑스",
    "mkt": "코스닥",
-   "close": 27650.0,
-   "pct": 176.5,
-   "amount": 1702871211415.0,
-   "marcap": 235229988000.0
+   "close": 20450.0,
+   "pct": 155.63,
+   "amount": 571611456995.0,
+   "marcap": 285456478400.0
   },
   {
-   "code": "0015S0",
-   "name": "페스카로",
+   "code": "058970",
+   "name": "엠로",
    "mkt": "코스닥",
-   "close": 10550.0,
-   "pct": 29.93,
-   "amount": 46914539575.0,
-   "marcap": 104094001500.0
+   "close": 17990.0,
+   "pct": 29.99,
+   "amount": 5147120995.0,
+   "marcap": 222406664060.0
   },
   {
-   "code": "371950",
-   "name": "풍원정밀",
+   "code": "038290",
+   "name": "마크로젠",
    "mkt": "코스닥",
-   "close": 3910.0,
-   "pct": 29.9,
-   "amount": 3716392497.0,
-   "marcap": 107902013930.0
+   "close": 18990.0,
+   "pct": 29.98,
+   "amount": 24226871840.0,
+   "marcap": 205878186000.0
   },
   {
-   "code": "032190",
-   "name": "다우데이타",
+   "code": "494120",
+   "name": "큐리오시스",
    "mkt": "코스닥",
-   "close": 24750.0,
-   "pct": 29.85,
-   "amount": 73105050375.0,
-   "marcap": 947925000000.0
+   "close": 26250.0,
+   "pct": 29.95,
+   "amount": 16090401425.0,
+   "marcap": 400568805000.0
   },
   {
-   "code": "046120",
-   "name": "오르비텍",
+   "code": "445680",
+   "name": "큐리옥스바이오시스템즈",
    "mkt": "코스닥",
-   "close": 4755.0,
-   "pct": 28.86,
-   "amount": 21261589788.0,
-   "marcap": 160474752420.0
+   "close": 55800.0,
+   "pct": 29.92,
+   "amount": 18078424200.0,
+   "marcap": 962258779800.0
   },
   {
-   "code": "115440",
-   "name": "우리넷",
+   "code": "389030",
+   "name": "지니너스",
    "mkt": "코스닥",
-   "close": 14220.0,
-   "pct": 25.18,
-   "amount": 107721274980.0,
-   "marcap": 149824772960.0
+   "close": 2805.0,
+   "pct": 29.86,
+   "amount": 5611133085.0,
+   "marcap": 110495320155.0
   },
   {
-   "code": "012210",
-   "name": "삼미금속",
+   "code": "376270",
+   "name": "HEM파마",
    "mkt": "코스닥",
-   "close": 8940.0,
-   "pct": 23.31,
-   "amount": 71355759070.0,
-   "marcap": 196168937290.0
+   "close": 33550.0,
+   "pct": 29.79,
+   "amount": 2219903500.0,
+   "marcap": 243903366850.0
   }
  ],
  "losers": [
   {
-   "code": "119830",
-   "name": "아이텍",
+   "code": "476830",
+   "name": "알지노믹스",
    "mkt": "코스닥",
-   "close": 4435.0,
-   "pct": -17.41,
-   "amount": 4194265525.0,
-   "marcap": 144432093600.0
+   "close": 31600.0,
+   "pct": -11.85,
+   "amount": 25149279575.0,
+   "marcap": 890624986000.0
   },
   {
-   "code": "016800",
-   "name": "퍼시스",
+   "code": "336370",
+   "name": "솔루스첨단소재",
    "mkt": "코스피",
-   "close": 25200.0,
-   "pct": -13.1,
-   "amount": 91988900.0,
-   "marcap": 294975000000.0
+   "close": 5860.0,
+   "pct": -11.61,
+   "amount": 3040259925.0,
+   "marcap": 411444066280.0
   },
   {
-   "code": "041460",
-   "name": "한국전자인증",
+   "code": "008970",
+   "name": "KBI동양철관",
+   "mkt": "코스피",
+   "close": 1324.0,
+   "pct": -9.56,
+   "amount": 10302751892.0,
+   "marcap": 137363715720.0
+  },
+  {
+   "code": "456160",
+   "name": "지투지바이오",
    "mkt": "코스닥",
-   "close": 5460.0,
-   "pct": -11.65,
-   "amount": 27667671730.0,
-   "marcap": 100628395140.0
+   "close": 55200.0,
+   "pct": -8.91,
+   "amount": 16291647150.0,
+   "marcap": 919847556000.0
   },
   {
    "code": "310200",
    "name": "애니플러스",
    "mkt": "코스닥",
-   "close": 2615.0,
-   "pct": -9.67,
-   "amount": 5011135969.0,
-   "marcap": 135623373600.0
-  },
-  {
-   "code": "092870",
-   "name": "엑시콘",
-   "mkt": "코스닥",
-   "close": 64900.0,
-   "pct": -8.85,
-   "amount": 28634486350.0,
-   "marcap": 846996725300.0
-  },
-  {
-   "code": "085620",
-   "name": "미래에셋생명",
-   "mkt": "코스피",
-   "close": 21000.0,
-   "pct": -8.3,
-   "amount": 5157766375.0,
-   "marcap": 2845539000000.0
+   "close": 2375.0,
+   "pct": -8.65,
+   "amount": 4206682718.0,
+   "marcap": 123886735500.0
   },
   {
    "code": "481070",
    "name": "에이유브랜즈",
    "mkt": "코스닥",
-   "close": 11370.0,
-   "pct": -7.79,
-   "amount": 367641670.0,
-   "marcap": 163437284000.0
+   "close": 10400.0,
+   "pct": -8.61,
+   "amount": 372344650.0,
+   "marcap": 149362720000.0
+  },
+  {
+   "code": "052400",
+   "name": "코나아이",
+   "mkt": "코스닥",
+   "close": 31950.0,
+   "pct": -8.45,
+   "amount": 12334260375.0,
+   "marcap": 681255664200.0
   }
  ],
  "marcap_top": [
@@ -369,845 +369,91 @@
    "code": "005930",
    "name": "삼성전자",
    "mkt": "코스피",
-   "close": 178400.0,
-   "pct": -0.34,
-   "amount": 3375115228650.0,
-   "marcap": 1041222220084800.0
+   "close": 181900.0,
+   "pct": 2.13,
+   "amount": 1650952778150.0,
+   "marcap": 1063438078795200.0
   },
   {
    "code": "000660",
    "name": "SK하이닉스",
    "mkt": "코스피",
-   "close": 1227000.0,
-   "pct": 0.25,
-   "amount": 4608074235000.0,
-   "marcap": 865828888925000.0
+   "close": 1239000.0,
+   "pct": 1.14,
+   "amount": 2060284454000.0,
+   "marcap": 875724076227000.0
   },
   {
    "code": "005935",
    "name": "삼성전자우",
    "mkt": "코스피",
-   "close": 152100.0,
-   "pct": -0.26,
-   "amount": 703706189400.0,
-   "marcap": 122361608457500.0
+   "close": 155000.0,
+   "pct": 1.64,
+   "amount": 291559632400.0,
+   "marcap": 124367536465000.0
   },
   {
    "code": "402340",
    "name": "SK스퀘어",
    "mkt": "코스피",
-   "close": 717000.0,
-   "pct": -0.69,
-   "amount": 367512179500.0,
-   "marcap": 93929886576000.0
+   "close": 731000.0,
+   "pct": 2.67,
+   "amount": 147220555500.0,
+   "marcap": 96436442538000.0
   },
   {
    "code": "373220",
    "name": "LG에너지솔루션",
    "mkt": "코스피",
-   "close": 354000.0,
-   "pct": -1.26,
-   "amount": 102203077500.0,
-   "marcap": 82485000000000.0
+   "close": 352000.0,
+   "pct": -0.14,
+   "amount": 26509849500.0,
+   "marcap": 82368000000000.0
   },
   {
    "code": "009150",
    "name": "삼성전기",
    "mkt": "코스피",
-   "close": 981000.0,
-   "pct": 0.51,
-   "amount": 600680421000.0,
-   "marcap": 72975740992000.0
+   "close": 987000.0,
+   "pct": 1.02,
+   "amount": 242812733500.0,
+   "marcap": 73722677952000.0
   },
   {
    "code": "207940",
    "name": "삼성바이오로직스",
    "mkt": "코스피",
-   "close": 1379000.0,
-   "pct": -1.85,
-   "amount": 157679775500.0,
-   "marcap": 66868429527000.0
+   "close": 1367000.0,
+   "pct": -0.73,
+   "amount": 46327674500.0,
+   "marcap": 66382820017000.0
   },
   {
    "code": "005380",
    "name": "현대차",
    "mkt": "코스피",
-   "close": 274000.0,
-   "pct": 3.4,
-   "amount": 176279318250.0,
-   "marcap": 55444619070000.0
+   "close": 306000.0,
+   "pct": 12.29,
+   "amount": 333173160750.0,
+   "marcap": 62260746552000.0
   },
   {
    "code": "032830",
    "name": "삼성생명",
    "mkt": "코스피",
-   "close": 266500.0,
-   "pct": 1.72,
-   "amount": 72567917500.0,
-   "marcap": 52900000000000.0
+   "close": 273500.0,
+   "pct": 3.4,
+   "amount": 31824908750.0,
+   "marcap": 54700000000000.0
   },
   {
-   "code": "068270",
-   "name": "셀트리온",
-   "mkt": "코스피",
-   "close": 211000.0,
-   "pct": -1.17,
-   "amount": 150135024000.0,
-   "marcap": 49095323473500.0
-  }
- ],
- "reports": [
-  {
-   "cat": "기업",
-   "title": "연료전지와 함께 개화할 2027년",
-   "broker": "신한투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98867",
-   "pdf": "https://stock.pstatic.net/stock-research/company/21/20261221_company_95647000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98867",
-   "stock": "티앤이코리아",
-   "code": "0053F0",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "주가 급등 배경, 예상 시나리오 분석",
-   "broker": "미래에셋증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98866",
-   "pdf": "https://stock.pstatic.net/stock-research/company/56/20261221_company_766806000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98866",
-   "stock": "한샘",
-   "code": "009240",
-   "goal": "51000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "테일러메이드 우선매수권 불행사 관련 코멘트",
-   "broker": "한화투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98865",
-   "pdf": "https://stock.pstatic.net/stock-research/company/16/20261221_company_997401000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98865",
-   "stock": "F&F",
-   "code": "383220",
-   "goal": "95000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "Unbound 전면 등판. Spirits는 2Q27 공개 예상",
-   "broker": "교보증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98864",
-   "pdf": "https://stock.pstatic.net/stock-research/company/62/20261221_company_376894000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98864",
-   "stock": "시프트업",
-   "code": "462870",
-   "goal": "42000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "텐센트 지분 변동과 2027년 높은 모멘텀",
-   "broker": "하나증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98863",
-   "pdf": "https://stock.pstatic.net/stock-research/company/57/20261221_company_558623000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98863",
-   "stock": "와이지엔터테인먼트",
-   "code": "122870",
-   "goal": "63000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "1.6조원을 감수한 구조 재편의 의지",
-   "broker": "하나증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98862",
-   "pdf": "https://stock.pstatic.net/stock-research/company/57/20261221_company_66745000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98862",
-   "stock": "현대모비스",
-   "code": "012330",
-   "goal": "550000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "그럼에도 불구 램프 사업부 매각 진행",
-   "broker": "iM증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98861",
-   "pdf": "https://stock.pstatic.net/stock-research/company/61/20261221_company_90760000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98861",
-   "stock": "현대모비스",
-   "code": "012330",
-   "goal": "580000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "대미투자 관련 수주 가시성 높아질 듯",
-   "broker": "iM증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98860",
-   "pdf": "https://stock.pstatic.net/stock-research/company/61/20261221_company_617624000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98860",
-   "stock": "비에이치아이",
-   "code": "083650",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "Project Star/Power 등 발주 가시화 ⇒ 수주 모멘텀 가속화",
-   "broker": "iM증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98859",
-   "pdf": "https://stock.pstatic.net/stock-research/company/61/20261221_company_402188000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98859",
-   "stock": "두산에너빌리티",
-   "code": "034020",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "중복상장 우려 해소 및 개정 상법 수혜",
-   "broker": "iM증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98858",
-   "pdf": "https://stock.pstatic.net/stock-research/company/61/20261221_company_242422000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98858",
-   "stock": "SK",
-   "code": "034730",
-   "goal": "700000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "업황 및 실적 호조세 지속 중",
-   "broker": "한국IR협의회",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98857",
-   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261221_company_606904000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98857",
-   "stock": "심텍",
-   "code": "222800",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "놓치면 안될 위성 통신 밸류체인",
-   "broker": "IBK투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98856",
-   "pdf": "https://stock.pstatic.net/stock-research/company/40/20261221_company_828348000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98856",
-   "stock": "케이앤에스아이앤씨",
-   "code": "487400",
-   "opinion": ""
-  },
-  {
-   "cat": "산업",
-   "title": "호황을 길게 가져가는 법",
-   "broker": "iM증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47622",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/61/20261221_industry_859092000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47622",
-   "sector": "semiconductor"
-  },
-  {
-   "cat": "산업",
-   "title": "TME와의 본격적 협업을 통한 IP 모멘텀 확대",
-   "broker": "한화투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47621",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261221_industry_713696000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47621",
-   "sector": "etc"
-  },
-  {
-   "cat": "산업",
-   "title": "[ESG] 해킹 비용은 과징금의 6배, 배당주도 보안 사고를 점검할 때",
-   "broker": "한화투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47620",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261221_industry_15936000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47620",
-   "sector": "etc"
-  },
-  {
-   "cat": "산업",
-   "title": "[디지털자산] 디지털자산 Weekly 2026.12.18",
-   "broker": "한화투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47619",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261221_industry_207164000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47619",
-   "sector": "etc"
-  },
-  {
-   "cat": "산업",
-   "title": "10월 연체율: 당분간 신규 연체 규모를 관심 있게 볼 필요",
-   "broker": "한화투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47618",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261221_industry_712917000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47618",
-   "sector": "bank"
-  },
-  {
-   "cat": "산업",
-   "title": "악재에 둔감해진 주가. 주주환원 기대감은 유효",
-   "broker": "하나증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47617",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261221_industry_273336000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47617",
-   "sector": "semiconductor"
-  },
-  {
-   "cat": "산업",
-   "title": "12월 중국 철강가격 낮은 수준에서 등락 전망",
-   "broker": "하나증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47616",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261221_industry_55052000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47616",
-   "sector": "steelMetal"
-  },
-  {
-   "cat": "산업",
-   "title": "아시아에서 입지가 좁아지는 중동 산유국",
-   "broker": "하나증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47615",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261221_industry_934608000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47615",
-   "sector": "energy"
-  },
-  {
-   "cat": "산업",
-   "title": "하나 Biweekly 제약/바이오: SABCS, ASH 등 연간 주요 학회도 종료",
-   "broker": "하나증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47614",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261221_industry_656409000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47614",
-   "sector": "bio"
-  },
-  {
-   "cat": "산업",
-   "title": "반도체 업종 Update: Micron이 답한 것",
-   "broker": "유안타증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47613",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/18/20261221_industry_22835000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47613",
-   "sector": "semiconductor"
-  },
-  {
-   "cat": "산업",
-   "title": "우려와 달리 defensive 매력은 여전하지만...",
-   "broker": "하나증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47612",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261221_industry_731915000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47612",
-   "sector": "bank"
-  },
-  {
-   "cat": "산업",
-   "title": "긍부정 요인 상존, 주가는 호재에 민감한 가격대",
-   "broker": "하나증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47611",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261221_industry_968216000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47611",
-   "sector": "etc"
-  },
-  {
-   "cat": "산업",
-   "title": "신한 플랫폼팀 WEEKLY: 돈이 되는 오지랖 (12월 3주차)",
-   "broker": "신한투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47610",
-   "pdf": "",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47610",
-   "sector": "media"
-  },
-  {
-   "cat": "산업",
-   "title": "미국 배터리 시장 확대로 K배터리 매력 높아져",
-   "broker": "유진투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47609",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/63/20261221_industry_620340000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47609",
-   "sector": "etc"
-  },
-  {
-   "cat": "산업",
-   "title": "안녕하세요 위클리에요(로봇/방산/조선/항공/해운) - 2026/12/14~2026/12/20",
-   "broker": "유진투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/industry/47608",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/-/20261221_industry_548838000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47608",
-   "sector": "etc"
-  },
-  {
-   "cat": "시황",
-   "title": "유안타 AI 미국 주식시장 주간 시황 (26.12.21)",
-   "broker": "유안타증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/daily/38581",
-   "pdf": "https://stock.pstatic.net/stock-research/market/18/20261221_market_662664000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38581"
-  },
-  {
-   "cat": "시황",
-   "title": "국내주식 마감 시황 (26.12.18) - 마이크론 한 방에 미지근해진 증시",
-   "broker": "유안타증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/daily/38580",
-   "pdf": "https://stock.pstatic.net/stock-research/market/18/20261221_market_745308000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38580"
-  },
-  {
-   "cat": "시황",
-   "title": "Daily Market Digest (12월 21일)",
-   "broker": "신한투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/daily/38579",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261221_market_926836000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38579"
-  },
-  {
-   "cat": "시황",
-   "title": "[Market Time] 美 상원, 대중 반도체 수출 규제 법안 통과",
-   "broker": "iM증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/daily/38578",
-   "pdf": "https://stock.pstatic.net/stock-research/market/61/20261221_market_261328000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38578"
-  },
-  {
-   "cat": "시황",
-   "title": "Daily 신한생각 (12월 21일)",
-   "broker": "신한투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/daily/38577",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261221_market_441268000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38577"
-  },
-  {
-   "cat": "시황",
-   "title": "SK증권 아침에 슥_2026.12.21",
-   "broker": "SK증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/daily/38576",
-   "pdf": "https://stock.pstatic.net/stock-research/market/64/20261221_market_918904000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38576"
-  },
-  {
-   "cat": "시황",
-   "title": "SK증권 Global Carbon Market Daily_261221",
-   "broker": "SK증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/daily/38575",
-   "pdf": "https://stock.pstatic.net/stock-research/market/64/20261221_market_272496000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38575"
-  },
-  {
-   "cat": "시황",
-   "title": "[Market Nowcast] 연말맞이",
-   "broker": "SK증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/daily/38574",
-   "pdf": "https://stock.pstatic.net/stock-research/market/64/20261221_market_439062000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38574"
-  },
-  {
-   "cat": "시황",
-   "title": "[IBKS Daily] Morning Brief(261221)",
-   "broker": "IBK투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/daily/38573",
-   "pdf": "https://stock.pstatic.net/stock-research/market/40/20261221_market_416075000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38573"
-  },
-  {
-   "cat": "시황",
-   "title": "12/21 KB 리서치 모닝코멘트",
-   "broker": "KB증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/daily/38572",
-   "pdf": "https://stock.pstatic.net/stock-research/market/58/20261221_market_150545000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38572"
-  },
-  {
-   "cat": "시황",
-   "title": "주간 증시 브리핑",
-   "broker": "유진투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/daily/38571",
-   "pdf": "https://stock.pstatic.net/stock-research/market/63/20261221_market_476832000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38571"
-  },
-  {
-   "cat": "시황",
-   "title": "국내 주식 마감 시황 - 수급 공백에 KOSPI 5,100p대 횡보 (12월 18일)",
-   "broker": "신한투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/daily/38570",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261221_market_454245000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38570"
-  },
-  {
-   "cat": "시황",
-   "title": "신한 해외주식 Weekly (12월 18일)",
-   "broker": "신한투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/daily/38569",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261221_market_55962000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38569"
-  },
-  {
-   "cat": "시황",
-   "title": "12/18 KB 리서치 장마감코멘트",
-   "broker": "KB증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/daily/38568",
-   "pdf": "https://stock.pstatic.net/stock-research/market/58/20261221_market_105367000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38568"
-  },
-  {
-   "cat": "투자정보",
-   "title": "[펀드 플로우 Weekly] 지수 정기변경 앞둔 패시브 순유입, 연말 분배금에 액티브는 대거 순유출",
-   "broker": "유안타증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/invest/41211",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/18/20261221_invest_992475000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41211"
-  },
-  {
-   "cat": "투자정보",
-   "title": "[Quant Comment] 국내외 주간 이익 동향 체크",
-   "broker": "하나증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/invest/41210",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/57/20261221_invest_344002000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41210"
-  },
-  {
-   "cat": "투자정보",
-   "title": "화수분전략",
-   "broker": "하나증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/invest/41209",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/57/20261221_invest_894575000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41209"
-  },
-  {
-   "cat": "투자정보",
-   "title": "[중국은 지금] 11월 실물 지표: 시장의 관심은 2027년으로",
-   "broker": "키움증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/invest/41208",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/39/20261221_invest_774861000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41208"
-  },
-  {
-   "cat": "투자정보",
-   "title": "[New K-ETF] 만기자동연장 은행채, 28-12 회사채, 나스닥100",
-   "broker": "하나증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/invest/41207",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/57/20261221_invest_925261000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41207"
-  },
-  {
-   "cat": "투자정보",
-   "title": "[New K-ETF] 코스닥150 커버드콜 액티브",
-   "broker": "하나증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/invest/41206",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/57/20261221_invest_780908000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41206"
-  },
-  {
-   "cat": "투자정보",
-   "title": "[New K-ETF] 한국 AI데이터센터 TOP10",
-   "broker": "하나증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/invest/41205",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/57/20261221_invest_193000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41205"
-  },
-  {
-   "cat": "투자정보",
-   "title": "Equity Strategy - 잃어버린 산타 찾기",
-   "broker": "유진투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/invest/41204",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/63/20261221_invest_337912000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41204"
-  },
-  {
-   "cat": "투자정보",
-   "title": "12/21 Commodity Weekly",
-   "broker": "키움증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/invest/41203",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/39/20261221_invest_894502000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41203"
-  },
-  {
-   "cat": "투자정보",
-   "title": "12/21, Kiwoom Weekly_연말 한산함 속에서 수익률 따라잡기",
-   "broker": "키움증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/invest/41202",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/39/20261221_invest_778405000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41202"
-  },
-  {
-   "cat": "기업",
-   "title": "계열사 수주 분석 후 목표주가 상향",
-   "broker": "하나증권",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98855",
-   "pdf": "https://stock.pstatic.net/stock-research/company/57/20261218_company_574826000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98855",
-   "stock": "삼성E&A",
-   "code": "028050",
-   "goal": "81000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "가스터빈은 이미 든든하고, 원전이 상방을 연다!",
-   "broker": "유안타증권",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98854",
-   "pdf": "https://stock.pstatic.net/stock-research/company/18/20261218_company_78979000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98854",
-   "stock": "두산에너빌리티",
-   "code": "034020",
-   "goal": "86000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "마진은 올라왔고, 이제는 매출이 올라올 차례다!",
-   "broker": "유안타증권",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98853",
-   "pdf": "https://stock.pstatic.net/stock-research/company/18/20261218_company_572522000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98853",
-   "stock": "IPARK현대산업개발",
-   "code": "294870",
-   "goal": "36000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "본업은 회복 중! 원전도 곧 몰려온다!",
-   "broker": "유안타증권",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98852",
-   "pdf": "https://stock.pstatic.net/stock-research/company/18/20261218_company_537427000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98852",
-   "stock": "현대건설",
-   "code": "000720",
-   "goal": "128000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "모든 것이 청신호!",
-   "broker": "유안타증권",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98851",
-   "pdf": "https://stock.pstatic.net/stock-research/company/18/20261218_company_196977000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98851",
-   "stock": "삼성E&A",
-   "code": "028050",
-   "goal": "85000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "하이테크가 끌고, 배당이 더한다!",
-   "broker": "유안타증권",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98850",
-   "pdf": "https://stock.pstatic.net/stock-research/company/18/20261218_company_894313000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98850",
-   "stock": "삼성물산",
    "code": "028260",
-   "goal": "440000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "예정된 분기 사상 최대 실적",
-   "broker": "IBK투자증권",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98849",
-   "pdf": "https://stock.pstatic.net/stock-research/company/40/20261218_company_422501000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98849",
-   "stock": "삼성전기",
-   "code": "009150",
-   "goal": "1900000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "탐방 후기: 코로나가 남긴 기반, 이어지는 성장",
-   "broker": "유진투자증권",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98848",
-   "pdf": "https://stock.pstatic.net/stock-research/company/63/20261218_company_256753000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98848",
-   "stock": "씨젠",
-   "code": "096530",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "NDR 후기: 2027년 주목할 포인트",
-   "broker": "신한투자증권",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98847",
-   "pdf": "https://stock.pstatic.net/stock-research/company/21/20261218_company_571885000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98847",
-   "stock": "예스티",
-   "code": "122640",
-   "goal": "41000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "운송 견문록 3편: 자산가치 재평가 기대주",
-   "broker": "신한투자증권",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98846",
-   "pdf": "https://stock.pstatic.net/stock-research/company/21/20261218_company_643187000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98846",
-   "stock": "한진",
-   "code": "002320",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "실적은 쉬어가도 방향은 그대로",
-   "broker": "IBK투자증권",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98845",
-   "pdf": "https://stock.pstatic.net/stock-research/company/40/20261218_company_931579000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98845",
-   "stock": "SK텔레콤",
-   "code": "017670",
-   "goal": "107000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "실적 회복 속도 지연, 중장기 접근 필요",
-   "broker": "키움증권",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98844",
-   "pdf": "https://stock.pstatic.net/stock-research/company/39/20261218_company_541415000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98844",
-   "stock": "천보",
-   "code": "278280",
-   "goal": "31000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "AI 카메라, 국내를 넘어 글로벌로",
-   "broker": "한국IR협의회",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98843",
-   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261218_company_526518000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98843",
-   "stock": "트루엔",
-   "code": "417790",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "티니핑, 국경을 넘는 중",
-   "broker": "한국IR협의회",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98842",
-   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261218_company_553319000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98842",
-   "stock": "SAMG엔터",
-   "code": "419530",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "북미에서 찾은 성장, ECM에서 찾는 기회",
-   "broker": "한국IR협의회",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98841",
-   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261218_company_215641000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98841",
-   "stock": "바이오비쥬",
-   "code": "489460",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "플라워 마르디의 중국 개화를 기다리며",
-   "broker": "한국IR협의회",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98840",
-   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261218_company_930710000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98840",
-   "stock": "피스피스스튜디오",
-   "code": "0117P0",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "화장품 유리용기 수요 확대에 자동화 효과 가세",
-   "broker": "한국IR협의회",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98839",
-   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261218_company_21349000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98839",
-   "stock": "에스엠씨지",
-   "code": "460870",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "[AI] 시멘트·제지 자회사를 거느린 순수지주회사",
-   "broker": "한국IR협의회",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98838",
-   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261218_company_697228000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98838",
-   "stock": "아세아",
-   "code": "002030",
-   "opinion": ""
-  },
-  {
-   "cat": "시황",
-   "title": "마켓레이더 - 혼재된 Micron 지표+BOJ 추가 긴축 경계 (12월 18일)",
-   "broker": "신한투자증권",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/daily/38567",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261218_market_778590000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38567"
+   "name": "삼성물산",
+   "mkt": "코스피",
+   "close": 307000.0,
+   "pct": 3.89,
+   "amount": 39292615250.0,
+   "marcap": 49785447367000.0
   }
  ],
  "global": [
@@ -1215,10 +461,10 @@
    "key": "KRW=X",
    "name": "원/달러",
    "kind": "fx",
-   "close": 1338.38,
-   "chg": -0.42,
-   "pct": -0.03,
-   "date": "12.21 09:47",
+   "close": 1332.6801,
+   "chg": -6.12,
+   "pct": -0.46,
+   "date": "12.21 13:57",
    "spark": [
     1343.84,
     1341.91,
@@ -1249,17 +495,17 @@
     1340.89,
     1353.2,
     1338.8,
-    1338.38
+    1332.6801
    ]
   },
   {
    "key": "DX-Y.NYB",
    "name": "달러인덱스",
    "kind": "fx",
-   "close": 106.287,
-   "chg": -0.003,
-   "pct": -0.0,
-   "date": "12.21 09:37",
+   "close": 106.299,
+   "chg": 0.009,
+   "pct": 0.01,
+   "date": "12.21 13:47",
    "spark": [
     101.65,
     102.23,
@@ -1290,7 +536,7 @@
     106.62,
     106.05,
     106.29,
-    106.287
+    106.299
    ]
   },
   {
@@ -1420,10 +666,10 @@
    "key": "CL=F",
    "name": "WTI 유가",
    "kind": "cmdty",
-   "close": 81.14,
-   "chg": -0.11,
-   "pct": -0.14,
-   "date": "12.21 09:37",
+   "close": 81.35,
+   "chg": 0.1,
+   "pct": 0.12,
+   "date": "12.21 13:47",
    "spark": [
     86.85,
     86.04,
@@ -1454,17 +700,17 @@
     78.34,
     81.51,
     81.25,
-    81.14
+    81.35
    ]
   },
   {
    "key": "GC=F",
    "name": "금",
    "kind": "cmdty",
-   "close": 3701.3999,
-   "chg": 23.5,
-   "pct": 0.64,
-   "date": "12.21 09:37",
+   "close": 3685.8,
+   "chg": 7.9001,
+   "pct": 0.21,
+   "date": "12.21 13:47",
    "spark": [
     4114.5,
     4030.2,
@@ -1495,17 +741,17 @@
     3638.8,
     3734.6001,
     3677.8999,
-    3701.3999
+    3685.8
    ]
   },
   {
    "key": "BTC-USD",
    "name": "비트코인",
    "kind": "crypto",
-   "close": 46088.0586,
-   "chg": -958.7812,
-   "pct": -2.04,
-   "date": "12.21 09:47",
+   "close": 45558.7383,
+   "chg": -1488.1016,
+   "pct": -3.16,
+   "date": "12.21 13:57",
    "spark": [
     60094.0898,
     61161.9102,
@@ -1536,7 +782,7 @@
     44772.5352,
     45702.8281,
     47046.8398,
-    46088.0586
+    45558.7383
    ]
   }
  ],
@@ -1958,7 +1204,761 @@
   "date": "2026-12-18",
   "closed": true
  },
- "yahoo_at": "2026-12-21 09:47",
+ "yahoo_at": "2026-12-21 13:57",
+ "reports": [
+  {
+   "cat": "기업",
+   "title": "연료전지와 함께 개화할 2027년",
+   "broker": "신한투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/company/98867",
+   "pdf": "https://stock.pstatic.net/stock-research/company/21/20261221_company_95647000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98867",
+   "stock": "티앤이코리아",
+   "code": "0053F0",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "주가 급등 배경, 예상 시나리오 분석",
+   "broker": "미래에셋증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/company/98866",
+   "pdf": "https://stock.pstatic.net/stock-research/company/56/20261221_company_766806000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98866",
+   "stock": "한샘",
+   "code": "009240",
+   "goal": "51000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "테일러메이드 우선매수권 불행사 관련 코멘트",
+   "broker": "한화투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/company/98865",
+   "pdf": "https://stock.pstatic.net/stock-research/company/16/20261221_company_997401000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98865",
+   "stock": "F&F",
+   "code": "383220",
+   "goal": "95000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "Unbound 전면 등판. Spirits는 2Q27 공개 예상",
+   "broker": "교보증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/company/98864",
+   "pdf": "https://stock.pstatic.net/stock-research/company/62/20261221_company_376894000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98864",
+   "stock": "시프트업",
+   "code": "462870",
+   "goal": "42000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "텐센트 지분 변동과 2027년 높은 모멘텀",
+   "broker": "하나증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/company/98863",
+   "pdf": "https://stock.pstatic.net/stock-research/company/57/20261221_company_558623000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98863",
+   "stock": "와이지엔터테인먼트",
+   "code": "122870",
+   "goal": "63000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "1.6조원을 감수한 구조 재편의 의지",
+   "broker": "하나증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/company/98862",
+   "pdf": "https://stock.pstatic.net/stock-research/company/57/20261221_company_66745000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98862",
+   "stock": "현대모비스",
+   "code": "012330",
+   "goal": "550000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "그럼에도 불구 램프 사업부 매각 진행",
+   "broker": "iM증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/company/98861",
+   "pdf": "https://stock.pstatic.net/stock-research/company/61/20261221_company_90760000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98861",
+   "stock": "현대모비스",
+   "code": "012330",
+   "goal": "580000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "대미투자 관련 수주 가시성 높아질 듯",
+   "broker": "iM증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/company/98860",
+   "pdf": "https://stock.pstatic.net/stock-research/company/61/20261221_company_617624000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98860",
+   "stock": "비에이치아이",
+   "code": "083650",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "Project Star/Power 등 발주 가시화 ⇒ 수주 모멘텀 가속화",
+   "broker": "iM증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/company/98859",
+   "pdf": "https://stock.pstatic.net/stock-research/company/61/20261221_company_402188000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98859",
+   "stock": "두산에너빌리티",
+   "code": "034020",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "중복상장 우려 해소 및 개정 상법 수혜",
+   "broker": "iM증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/company/98858",
+   "pdf": "https://stock.pstatic.net/stock-research/company/61/20261221_company_242422000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98858",
+   "stock": "SK",
+   "code": "034730",
+   "goal": "700000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "업황 및 실적 호조세 지속 중",
+   "broker": "한국IR협의회",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/company/98857",
+   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261221_company_606904000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98857",
+   "stock": "심텍",
+   "code": "222800",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "놓치면 안될 위성 통신 밸류체인",
+   "broker": "IBK투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/company/98856",
+   "pdf": "https://stock.pstatic.net/stock-research/company/40/20261221_company_828348000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98856",
+   "stock": "케이앤에스아이앤씨",
+   "code": "487400",
+   "opinion": ""
+  },
+  {
+   "cat": "산업",
+   "title": "호황을 길게 가져가는 법",
+   "broker": "iM증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47622",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/61/20261221_industry_859092000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47622",
+   "sector": "semiconductor"
+  },
+  {
+   "cat": "산업",
+   "title": "TME와의 본격적 협업을 통한 IP 모멘텀 확대",
+   "broker": "한화투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47621",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261221_industry_713696000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47621",
+   "sector": "etc"
+  },
+  {
+   "cat": "산업",
+   "title": "[ESG] 해킹 비용은 과징금의 6배, 배당주도 보안 사고를 점검할 때",
+   "broker": "한화투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47620",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261221_industry_15936000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47620",
+   "sector": "etc"
+  },
+  {
+   "cat": "산업",
+   "title": "[디지털자산] 디지털자산 Weekly 2026.12.18",
+   "broker": "한화투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47619",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261221_industry_207164000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47619",
+   "sector": "etc"
+  },
+  {
+   "cat": "산업",
+   "title": "10월 연체율: 당분간 신규 연체 규모를 관심 있게 볼 필요",
+   "broker": "한화투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47618",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261221_industry_712917000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47618",
+   "sector": "bank"
+  },
+  {
+   "cat": "산업",
+   "title": "악재에 둔감해진 주가. 주주환원 기대감은 유효",
+   "broker": "하나증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47617",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261221_industry_273336000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47617",
+   "sector": "semiconductor"
+  },
+  {
+   "cat": "산업",
+   "title": "12월 중국 철강가격 낮은 수준에서 등락 전망",
+   "broker": "하나증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47616",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261221_industry_55052000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47616",
+   "sector": "steelMetal"
+  },
+  {
+   "cat": "산업",
+   "title": "아시아에서 입지가 좁아지는 중동 산유국",
+   "broker": "하나증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47615",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261221_industry_934608000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47615",
+   "sector": "energy"
+  },
+  {
+   "cat": "산업",
+   "title": "하나 Biweekly 제약/바이오: SABCS, ASH 등 연간 주요 학회도 종료",
+   "broker": "하나증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47614",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261221_industry_656409000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47614",
+   "sector": "bio"
+  },
+  {
+   "cat": "산업",
+   "title": "반도체 업종 Update: Micron이 답한 것",
+   "broker": "유안타증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47613",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/18/20261221_industry_22835000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47613",
+   "sector": "semiconductor"
+  },
+  {
+   "cat": "산업",
+   "title": "우려와 달리 defensive 매력은 여전하지만...",
+   "broker": "하나증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47612",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261221_industry_731915000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47612",
+   "sector": "bank"
+  },
+  {
+   "cat": "산업",
+   "title": "긍부정 요인 상존, 주가는 호재에 민감한 가격대",
+   "broker": "하나증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47611",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261221_industry_968216000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47611",
+   "sector": "etc"
+  },
+  {
+   "cat": "산업",
+   "title": "신한 플랫폼팀 WEEKLY: 돈이 되는 오지랖 (12월 3주차)",
+   "broker": "신한투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47610",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47610",
+   "sector": "media"
+  },
+  {
+   "cat": "산업",
+   "title": "미국 배터리 시장 확대로 K배터리 매력 높아져",
+   "broker": "유진투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47609",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/63/20261221_industry_620340000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47609",
+   "sector": "etc"
+  },
+  {
+   "cat": "산업",
+   "title": "안녕하세요 위클리에요(로봇/방산/조선/항공/해운) - 2026/12/14~2026/12/20",
+   "broker": "유진투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/industry/47608",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/-/20261221_industry_548838000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47608",
+   "sector": "etc"
+  },
+  {
+   "cat": "시황",
+   "title": "마켓레이더 - 외국인 이탈 지속, 20일선은 지지 (12월 18일)",
+   "broker": "신한투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38582",
+   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261221_market_460931000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38582"
+  },
+  {
+   "cat": "시황",
+   "title": "유안타 AI 미국 주식시장 주간 시황 (26.12.21)",
+   "broker": "유안타증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38581",
+   "pdf": "https://stock.pstatic.net/stock-research/market/18/20261221_market_662664000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38581"
+  },
+  {
+   "cat": "시황",
+   "title": "국내주식 마감 시황 (26.12.18) - 마이크론 한 방에 미지근해진 증시",
+   "broker": "유안타증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38580",
+   "pdf": "https://stock.pstatic.net/stock-research/market/18/20261221_market_745308000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38580"
+  },
+  {
+   "cat": "시황",
+   "title": "Daily Market Digest (12월 21일)",
+   "broker": "신한투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38579",
+   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261221_market_926836000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38579"
+  },
+  {
+   "cat": "시황",
+   "title": "[Market Time] 美 상원, 대중 반도체 수출 규제 법안 통과",
+   "broker": "iM증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38578",
+   "pdf": "https://stock.pstatic.net/stock-research/market/61/20261221_market_261328000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38578"
+  },
+  {
+   "cat": "시황",
+   "title": "Daily 신한생각 (12월 21일)",
+   "broker": "신한투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38577",
+   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261221_market_441268000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38577"
+  },
+  {
+   "cat": "시황",
+   "title": "SK증권 아침에 슥_2026.12.21",
+   "broker": "SK증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38576",
+   "pdf": "https://stock.pstatic.net/stock-research/market/64/20261221_market_918904000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38576"
+  },
+  {
+   "cat": "시황",
+   "title": "SK증권 Global Carbon Market Daily_261221",
+   "broker": "SK증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38575",
+   "pdf": "https://stock.pstatic.net/stock-research/market/64/20261221_market_272496000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38575"
+  },
+  {
+   "cat": "시황",
+   "title": "[Market Nowcast] 연말맞이",
+   "broker": "SK증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38574",
+   "pdf": "https://stock.pstatic.net/stock-research/market/64/20261221_market_439062000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38574"
+  },
+  {
+   "cat": "시황",
+   "title": "[IBKS Daily] Morning Brief(261221)",
+   "broker": "IBK투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38573",
+   "pdf": "https://stock.pstatic.net/stock-research/market/40/20261221_market_416075000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38573"
+  },
+  {
+   "cat": "시황",
+   "title": "12/21 KB 리서치 모닝코멘트",
+   "broker": "KB증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38572",
+   "pdf": "https://stock.pstatic.net/stock-research/market/58/20261221_market_150545000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38572"
+  },
+  {
+   "cat": "시황",
+   "title": "주간 증시 브리핑",
+   "broker": "유진투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38571",
+   "pdf": "https://stock.pstatic.net/stock-research/market/63/20261221_market_476832000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38571"
+  },
+  {
+   "cat": "시황",
+   "title": "국내 주식 마감 시황 - 수급 공백에 KOSPI 5,100p대 횡보 (12월 18일)",
+   "broker": "신한투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38570",
+   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261221_market_454245000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38570"
+  },
+  {
+   "cat": "시황",
+   "title": "신한 해외주식 Weekly (12월 18일)",
+   "broker": "신한투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38569",
+   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261221_market_55962000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38569"
+  },
+  {
+   "cat": "시황",
+   "title": "12/18 KB 리서치 장마감코멘트",
+   "broker": "KB증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/daily/38568",
+   "pdf": "https://stock.pstatic.net/stock-research/market/58/20261221_market_105367000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38568"
+  },
+  {
+   "cat": "투자정보",
+   "title": "[New K-ETF] 글로벌 메모리반도체 TOP10",
+   "broker": "하나증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/invest/41212",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/57/20261221_invest_533012000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41212"
+  },
+  {
+   "cat": "투자정보",
+   "title": "[펀드 플로우 Weekly] 지수 정기변경 앞둔 패시브 순유입, 연말 분배금에 액티브는 대거 순유출",
+   "broker": "유안타증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/invest/41211",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/18/20261221_invest_992475000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41211"
+  },
+  {
+   "cat": "투자정보",
+   "title": "[Quant Comment] 국내외 주간 이익 동향 체크",
+   "broker": "하나증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/invest/41210",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/57/20261221_invest_344002000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41210"
+  },
+  {
+   "cat": "투자정보",
+   "title": "화수분전략",
+   "broker": "하나증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/invest/41209",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/57/20261221_invest_894575000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41209"
+  },
+  {
+   "cat": "투자정보",
+   "title": "[중국은 지금] 11월 실물 지표: 시장의 관심은 2027년으로",
+   "broker": "키움증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/invest/41208",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/39/20261221_invest_774861000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41208"
+  },
+  {
+   "cat": "투자정보",
+   "title": "[New K-ETF] 만기자동연장 은행채, 28-12 회사채, 나스닥100",
+   "broker": "하나증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/invest/41207",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/57/20261221_invest_925261000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41207"
+  },
+  {
+   "cat": "투자정보",
+   "title": "[New K-ETF] 코스닥150 커버드콜 액티브",
+   "broker": "하나증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/invest/41206",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/57/20261221_invest_780908000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41206"
+  },
+  {
+   "cat": "투자정보",
+   "title": "[New K-ETF] 한국 AI데이터센터 TOP10",
+   "broker": "하나증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/invest/41205",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/57/20261221_invest_193000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41205"
+  },
+  {
+   "cat": "투자정보",
+   "title": "Equity Strategy - 잃어버린 산타 찾기",
+   "broker": "유진투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/invest/41204",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/63/20261221_invest_337912000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41204"
+  },
+  {
+   "cat": "투자정보",
+   "title": "12/21 Commodity Weekly",
+   "broker": "키움증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/invest/41203",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/39/20261221_invest_894502000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41203"
+  },
+  {
+   "cat": "기업",
+   "title": "계열사 수주 분석 후 목표주가 상향",
+   "broker": "하나증권",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98855",
+   "pdf": "https://stock.pstatic.net/stock-research/company/57/20261218_company_574826000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98855",
+   "stock": "삼성E&A",
+   "code": "028050",
+   "goal": "81000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "가스터빈은 이미 든든하고, 원전이 상방을 연다!",
+   "broker": "유안타증권",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98854",
+   "pdf": "https://stock.pstatic.net/stock-research/company/18/20261218_company_78979000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98854",
+   "stock": "두산에너빌리티",
+   "code": "034020",
+   "goal": "86000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "마진은 올라왔고, 이제는 매출이 올라올 차례다!",
+   "broker": "유안타증권",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98853",
+   "pdf": "https://stock.pstatic.net/stock-research/company/18/20261218_company_572522000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98853",
+   "stock": "IPARK현대산업개발",
+   "code": "294870",
+   "goal": "36000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "본업은 회복 중! 원전도 곧 몰려온다!",
+   "broker": "유안타증권",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98852",
+   "pdf": "https://stock.pstatic.net/stock-research/company/18/20261218_company_537427000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98852",
+   "stock": "현대건설",
+   "code": "000720",
+   "goal": "128000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "모든 것이 청신호!",
+   "broker": "유안타증권",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98851",
+   "pdf": "https://stock.pstatic.net/stock-research/company/18/20261218_company_196977000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98851",
+   "stock": "삼성E&A",
+   "code": "028050",
+   "goal": "85000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "하이테크가 끌고, 배당이 더한다!",
+   "broker": "유안타증권",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98850",
+   "pdf": "https://stock.pstatic.net/stock-research/company/18/20261218_company_894313000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98850",
+   "stock": "삼성물산",
+   "code": "028260",
+   "goal": "440000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "예정된 분기 사상 최대 실적",
+   "broker": "IBK투자증권",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98849",
+   "pdf": "https://stock.pstatic.net/stock-research/company/40/20261218_company_422501000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98849",
+   "stock": "삼성전기",
+   "code": "009150",
+   "goal": "1900000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "탐방 후기: 코로나가 남긴 기반, 이어지는 성장",
+   "broker": "유진투자증권",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98848",
+   "pdf": "https://stock.pstatic.net/stock-research/company/63/20261218_company_256753000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98848",
+   "stock": "씨젠",
+   "code": "096530",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "NDR 후기: 2027년 주목할 포인트",
+   "broker": "신한투자증권",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98847",
+   "pdf": "https://stock.pstatic.net/stock-research/company/21/20261218_company_571885000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98847",
+   "stock": "예스티",
+   "code": "122640",
+   "goal": "41000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "운송 견문록 3편: 자산가치 재평가 기대주",
+   "broker": "신한투자증권",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98846",
+   "pdf": "https://stock.pstatic.net/stock-research/company/21/20261218_company_643187000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98846",
+   "stock": "한진",
+   "code": "002320",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "실적은 쉬어가도 방향은 그대로",
+   "broker": "IBK투자증권",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98845",
+   "pdf": "https://stock.pstatic.net/stock-research/company/40/20261218_company_931579000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98845",
+   "stock": "SK텔레콤",
+   "code": "017670",
+   "goal": "107000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "실적 회복 속도 지연, 중장기 접근 필요",
+   "broker": "키움증권",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98844",
+   "pdf": "https://stock.pstatic.net/stock-research/company/39/20261218_company_541415000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98844",
+   "stock": "천보",
+   "code": "278280",
+   "goal": "31000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "AI 카메라, 국내를 넘어 글로벌로",
+   "broker": "한국IR협의회",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98843",
+   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261218_company_526518000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98843",
+   "stock": "트루엔",
+   "code": "417790",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "티니핑, 국경을 넘는 중",
+   "broker": "한국IR협의회",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98842",
+   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261218_company_553319000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98842",
+   "stock": "SAMG엔터",
+   "code": "419530",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "북미에서 찾은 성장, ECM에서 찾는 기회",
+   "broker": "한국IR협의회",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98841",
+   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261218_company_215641000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98841",
+   "stock": "바이오비쥬",
+   "code": "489460",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "플라워 마르디의 중국 개화를 기다리며",
+   "broker": "한국IR협의회",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98840",
+   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261218_company_930710000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98840",
+   "stock": "피스피스스튜디오",
+   "code": "0117P0",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "화장품 유리용기 수요 확대에 자동화 효과 가세",
+   "broker": "한국IR협의회",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98839",
+   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261218_company_21349000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98839",
+   "stock": "에스엠씨지",
+   "code": "460870",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "[AI] 시멘트·제지 자회사를 거느린 순수지주회사",
+   "broker": "한국IR협의회",
+   "date": "2026-12-18",
+   "url": "https://stock.naver.com/research/company/98838",
+   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261218_company_697228000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98838",
+   "stock": "아세아",
+   "code": "002030",
+   "opinion": ""
+  }
+ ],
  "us_comment": {
   "date": "2026-11-25",
   "headline": "뉴욕증시 혼조…AI 반도체 약세·물가 부담",
