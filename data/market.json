@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-21 09:55",
+ "updated_at": "2026-12-21 10:10",
  "indices": [
   {
    "key": "ks11",
@@ -457,6 +457,31 @@
   }
  ],
  "reports": [
+  {
+   "cat": "기업",
+   "title": "연료전지와 함께 개화할 2027년",
+   "broker": "신한투자증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/company/98867",
+   "pdf": "https://stock.pstatic.net/stock-research/company/21/20261221_company_95647000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98867",
+   "stock": "티앤이코리아",
+   "code": "0053F0",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "주가 급등 배경, 예상 시나리오 분석",
+   "broker": "미래에셋증권",
+   "date": "2026-12-21",
+   "url": "https://stock.naver.com/research/company/98866",
+   "pdf": "https://stock.pstatic.net/stock-research/company/56/20261221_company_766806000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98866",
+   "stock": "한샘",
+   "code": "009240",
+   "goal": "51000",
+   "opinion": ""
+  },
   {
    "cat": "기업",
    "title": "테일러메이드 우선매수권 불행사 관련 코멘트",
@@ -1173,30 +1198,6 @@
    "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98838",
    "stock": "아세아",
    "code": "002030",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "[AI] 전국 49개 지점 직영 중고차 유통 기업",
-   "broker": "한국IR협의회",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98837",
-   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261218_company_337276000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98837",
-   "stock": "KG모빌리티플랫폼",
-   "code": "381970",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "[AI] 반도체 클린룸 설비와 태양광을 영위하는 기업",
-   "broker": "한국IR협의회",
-   "date": "2026-12-18",
-   "url": "https://stock.naver.com/research/company/98836",
-   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261218_company_895677000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98836",
-   "stock": "신성이엔지",
-   "code": "011930",
    "opinion": ""
   },
   {
