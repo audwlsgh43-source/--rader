@@ -5,6 +5,26 @@
  "corp_code": "00374738",
  "disclosures": [
   {
+   "rcept_no": "20261221000325",
+   "date": "2026-12-21",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "type": "stake",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000325",
+   "seen": "17:34"
+  },
+  {
+   "rcept_no": "20261221000313",
+   "date": "2026-12-21",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000313",
+   "seen": "17:34"
+  },
+  {
    "rcept_no": "20261209900507",
    "date": "2026-12-09",
    "title": "주주명부폐쇄기간또는기준일설정",

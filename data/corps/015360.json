@@ -5,6 +5,36 @@
  "corp_code": "00105101",
  "disclosures": [
   {
+   "rcept_no": "20261221800319",
+   "date": "2026-12-21",
+   "title": "최대주주등소유주식변동신고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800319",
+   "seen": "17:34"
+  },
+  {
+   "rcept_no": "20261221000122",
+   "date": "2026-12-21",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000122",
+   "seen": "17:34"
+  },
+  {
+   "rcept_no": "20261221000119",
+   "date": "2026-12-21",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "type": "stake",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221000119",
+   "seen": "17:34"
+  },
+  {
    "rcept_no": "20261211800519",
    "date": "2026-12-11",
    "title": "기타경영사항(자율공시)",
