@@ -1,16 +1,15 @@
 {
- "updated_at": "2026-12-23 10:57",
+ "updated_at": "2026-12-23 14:35",
  "indices": [
   {
    "key": "ks11",
    "name": "코스피",
-   "date": "2026-12-22",
-   "close": 5173.41,
-   "chg": -116.93,
-   "pct": -2.21,
-   "amount": 12016257894906.0,
+   "date": "2026-12-23",
+   "close": 5201.81,
+   "chg": 28.4,
+   "pct": 0.55,
+   "amount": 7942900905885.0,
    "spark": [
-    5375.36,
     5342.73,
     5290.53,
     5100.5,
@@ -39,19 +38,19 @@
     5153.66,
     5150.48,
     5290.34,
-    5173.41
+    5173.41,
+    5201.81
    ]
   },
   {
    "key": "kq11",
    "name": "코스닥",
-   "date": "2026-12-22",
-   "close": 744.27,
-   "chg": -14.92,
-   "pct": -1.97,
-   "amount": 7553508943194.0,
+   "date": "2026-12-23",
+   "close": 737.25,
+   "chg": -7.02,
+   "pct": -0.94,
+   "amount": 5467980202193.0,
    "spark": [
-    705.1,
     696.53,
     699.66,
     665.65,
@@ -80,19 +79,19 @@
     743.46,
     746.92,
     759.19,
-    744.27
+    744.27,
+    737.25
    ]
   },
   {
    "key": "ks200",
    "name": "코스피200",
-   "date": "2026-12-22",
-   "close": 792.02,
-   "chg": -21.93,
-   "pct": -2.69,
-   "amount": 10423279615171.0,
+   "date": "2026-12-23",
+   "close": 795.77,
+   "chg": 3.75,
+   "pct": 0.47,
+   "amount": 6900628388022.0,
    "spark": [
-    838.32,
     833.57,
     824.78,
     791.56,
@@ -121,25 +120,26 @@
     790.84,
     790.88,
     813.95,
-    792.02
+    792.02,
+    795.77
    ]
   }
  ],
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "breadth": {
   "코스피": {
-   "up": 486,
-   "down": 377,
+   "up": 551,
+   "down": 312,
    "flat": 71,
-   "limit_up": 0,
+   "limit_up": 2,
    "limit_down": 0
   },
   "코스닥": {
-   "up": 557,
-   "down": 1045,
-   "flat": 169,
-   "limit_up": 6,
-   "limit_down": 1
+   "up": 560,
+   "down": 1068,
+   "flat": 144,
+   "limit_up": 4,
+   "limit_down": 0
   }
  },
  "top_amount": [
@@ -147,221 +147,221 @@
    "code": "005930",
    "name": "삼성전자",
    "mkt": "코스피",
-   "close": 178900.0,
-   "pct": -3.61,
-   "amount": 2545932979950.0,
-   "marcap": 1045899242971200.0
+   "close": 180000.0,
+   "pct": 0.61,
+   "amount": 1865351488050.0,
+   "marcap": 1052330149440000.0
   },
   {
    "code": "000660",
    "name": "SK하이닉스",
    "mkt": "코스피",
-   "close": 1182000.0,
-   "pct": -5.21,
-   "amount": 2106069399500.0,
-   "marcap": 835436527926000.0
-  },
-  {
-   "code": "273940",
-   "name": "데스틴파워",
-   "mkt": "코스닥",
-   "close": 8670.0,
-   "pct": 44.5,
-   "amount": 1068820568760.0,
-   "marcap": 124617594750.0
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "mkt": "코스피",
-   "close": 155000.0,
-   "pct": -3.97,
-   "amount": 919702931950.0,
-   "marcap": 124367536465000.0
+   "close": 1178000.0,
+   "pct": -0.34,
+   "amount": 1202238978500.0,
+   "marcap": 832609331554000.0
   },
   {
    "code": "0091L0",
    "name": "엔키화이트햇",
    "mkt": "코스닥",
-   "close": 85400.0,
-   "pct": 4.79,
-   "amount": 566311975150.0,
-   "marcap": 905104555600.0
+   "close": 94300.0,
+   "pct": 10.42,
+   "amount": 723493370550.0,
+   "marcap": 999430440200.0
   },
   {
-   "code": "005380",
-   "name": "현대차",
+   "code": "0159M0",
+   "name": "엠디에스코리아",
+   "mkt": "코스닥",
+   "close": 17890.0,
+   "pct": 55.57,
+   "amount": 710171004685.0,
+   "marcap": 126840100000.0
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
    "mkt": "코스피",
-   "close": 316000.0,
-   "pct": 0.64,
-   "amount": 488389867750.0,
-   "marcap": 64295411472000.0
+   "close": 153500.0,
+   "pct": -0.97,
+   "amount": 700711566400.0,
+   "marcap": 123163979660500.0
   },
   {
    "code": "009150",
    "name": "삼성전기",
    "mkt": "코스피",
-   "close": 943000.0,
-   "pct": -5.7,
-   "amount": 350328669500.0,
-   "marcap": 70436155328000.0
+   "close": 918000.0,
+   "pct": -2.65,
+   "amount": 305811104500.0,
+   "marcap": 68568812928000.0
   },
   {
-   "code": "006400",
-   "name": "삼성SDI",
+   "code": "034020",
+   "name": "두산에너빌리티",
    "mkt": "코스피",
-   "close": 441000.0,
-   "pct": -6.17,
-   "amount": 285652598250.0,
-   "marcap": 34069075299000.0
+   "close": 55700.0,
+   "pct": 7.32,
+   "amount": 264049433700.0,
+   "marcap": 35679255832200.0
   },
   {
-   "code": "054920",
-   "name": "한컴위드",
-   "mkt": "코스닥",
-   "close": 8080.0,
-   "pct": 25.86,
-   "amount": 277518512915.0,
-   "marcap": 227994014480.0
-  },
-  {
-   "code": "402340",
-   "name": "SK스퀘어",
+   "code": "005380",
+   "name": "현대차",
    "mkt": "코스피",
-   "close": 691000.0,
-   "pct": -5.86,
-   "amount": 274914157500.0,
-   "marcap": 91159482618000.0
-  }
- ],
- "gainers": [
-  {
-   "code": "273940",
-   "name": "데스틴파워",
-   "mkt": "코스닥",
-   "close": 8670.0,
-   "pct": 44.5,
-   "amount": 1068820568760.0,
-   "marcap": 124617594750.0
+   "close": 313500.0,
+   "pct": -0.79,
+   "amount": 218398894000.0,
+   "marcap": 63786745242000.0
   },
   {
-   "code": "211270",
-   "name": "AP위성",
+   "code": "053800",
+   "name": "안랩",
    "mkt": "코스닥",
-   "close": 13530.0,
-   "pct": 29.97,
-   "amount": 142036708755.0,
-   "marcap": 204063573120.0
+   "close": 349500.0,
+   "pct": 2.04,
+   "amount": 195119213750.0,
+   "marcap": 3888713847000.0
   },
-  {
-   "code": "054920",
-   "name": "한컴위드",
-   "mkt": "코스닥",
-   "close": 8080.0,
-   "pct": 25.86,
-   "amount": 277518512915.0,
-   "marcap": 227994014480.0
-  },
-  {
-   "code": "271160",
-   "name": "하나에어로",
-   "mkt": "코스닥",
-   "close": 8700.0,
-   "pct": 23.58,
-   "amount": 198663534665.0,
-   "marcap": 154250686800.0
-  },
-  {
-   "code": "474170",
-   "name": "루미르",
-   "mkt": "코스닥",
-   "close": 6660.0,
-   "pct": 17.88,
-   "amount": 22614658435.0,
-   "marcap": 118665855360.0
-  },
-  {
-   "code": "493410",
-   "name": "넥스아이",
-   "mkt": "코스닥",
-   "close": 6180.0,
-   "pct": 16.17,
-   "amount": 85896085370.0,
-   "marcap": 283323577020.0
-  },
-  {
-   "code": "452430",
-   "name": "사피엔반도체",
-   "mkt": "코스닥",
-   "close": 33650.0,
-   "pct": 15.04,
-   "amount": 6599430450.0,
-   "marcap": 278365284150.0
-  }
- ],
- "losers": [
   {
    "code": "480200",
    "name": "인터엑스",
    "mkt": "코스닥",
-   "close": 9060.0,
-   "pct": -28.55,
-   "amount": 114017556510.0,
-   "marcap": 126466293120.0
+   "close": 11580.0,
+   "pct": 27.81,
+   "amount": 189813113340.0,
+   "marcap": 161642348160.0
+  }
+ ],
+ "gainers": [
+  {
+   "code": "0159M0",
+   "name": "엠디에스코리아",
+   "mkt": "코스닥",
+   "close": 17890.0,
+   "pct": 55.57,
+   "amount": 710171004685.0,
+   "marcap": 126840100000.0
   },
   {
-   "code": "0012G0",
-   "name": "다비오",
+   "code": "229640",
+   "name": "LS에코에너지",
+   "mkt": "코스피",
+   "close": 51400.0,
+   "pct": 29.8,
+   "amount": 66197170375.0,
+   "marcap": 1574118780600.0
+  },
+  {
+   "code": "480200",
+   "name": "인터엑스",
    "mkt": "코스닥",
-   "close": 16830.0,
+   "close": 11580.0,
+   "pct": 27.81,
+   "amount": 189813113340.0,
+   "marcap": 161642348160.0
+  },
+  {
+   "code": "038500",
+   "name": "삼표시멘트",
+   "mkt": "코스닥",
+   "close": 7230.0,
+   "pct": 23.17,
+   "amount": 88905804655.0,
+   "marcap": 780234892380.0
+  },
+  {
+   "code": "046120",
+   "name": "오르비텍",
+   "mkt": "코스닥",
+   "close": 5165.0,
+   "pct": 19.42,
+   "amount": 38757901981.0,
+   "marcap": 174863311445.0
+  },
+  {
+   "code": "0015G0",
+   "name": "그린광학",
+   "mkt": "코스닥",
+   "close": 13200.0,
+   "pct": 18.39,
+   "amount": 22317979380.0,
+   "marcap": 154473541200.0
+  },
+  {
+   "code": "127120",
+   "name": "제이에스링크",
+   "mkt": "코스닥",
+   "close": 25900.0,
+   "pct": 17.46,
+   "amount": 20601149525.0,
+   "marcap": 970707239600.0
+  }
+ ],
+ "losers": [
+  {
+   "code": "393890",
+   "name": "더블유씨피",
+   "mkt": "코스닥",
+   "close": 4430.0,
    "pct": -27.61,
-   "amount": 146984181415.0,
-   "marcap": 141390024930.0
+   "amount": 6741782409.0,
+   "marcap": 151916696440.0
   },
   {
-   "code": "365340",
-   "name": "성일하이텍",
+   "code": "491000",
+   "name": "리브스메드",
    "mkt": "코스닥",
-   "close": 18740.0,
-   "pct": -13.04,
-   "amount": 3365612830.0,
-   "marcap": 242141695100.0
+   "close": 30700.0,
+   "pct": -25.39,
+   "amount": 75404312000.0,
+   "marcap": 775336819700.0
   },
   {
-   "code": "064290",
-   "name": "인텍플러스",
-   "mkt": "코스닥",
-   "close": 40050.0,
-   "pct": -12.46,
-   "amount": 12048253725.0,
-   "marcap": 522576845550.0
+   "code": "051630",
+   "name": "진양화학",
+   "mkt": "코스피",
+   "close": 6600.0,
+   "pct": -22.17,
+   "amount": 9387938270.0,
+   "marcap": 139920000000.0
   },
   {
-   "code": "394800",
-   "name": "쓰리빌리언",
+   "code": "261780",
+   "name": "아리바이오랩",
    "mkt": "코스닥",
-   "close": 11650.0,
-   "pct": -11.88,
-   "amount": 16395029735.0,
-   "marcap": 370832932450.0
+   "close": 4330.0,
+   "pct": -14.6,
+   "amount": 11158911478.0,
+   "marcap": 125379376080.0
   },
   {
-   "code": "278280",
-   "name": "천보",
-   "mkt": "코스닥",
-   "close": 25100.0,
-   "pct": -11.15,
-   "amount": 1835048750.0,
-   "marcap": 307550927500.0
+   "code": "003780",
+   "name": "진양산업",
+   "mkt": "코스피",
+   "close": 8130.0,
+   "pct": -14.51,
+   "amount": 5699447915.0,
+   "marcap": 105690000000.0
   },
   {
-   "code": "059210",
-   "name": "메타바이오메드",
+   "code": "356680",
+   "name": "엑스게이트",
    "mkt": "코스닥",
-   "close": 4520.0,
-   "pct": -10.67,
-   "amount": 24000945294.0,
-   "marcap": 123107764120.0
+   "close": 29500.0,
+   "pct": -13.24,
+   "amount": 168222544825.0,
+   "marcap": 842033014000.0
+  },
+  {
+   "code": "053580",
+   "name": "웹케시",
+   "mkt": "코스닥",
+   "close": 8840.0,
+   "pct": -12.3,
+   "amount": 7279266340.0,
+   "marcap": 114517214240.0
   }
  ],
  "marcap_top": [
@@ -369,91 +369,91 @@
    "code": "005930",
    "name": "삼성전자",
    "mkt": "코스피",
-   "close": 178900.0,
-   "pct": -3.61,
-   "amount": 2545932979950.0,
-   "marcap": 1045899242971200.0
+   "close": 180000.0,
+   "pct": 0.61,
+   "amount": 1865351488050.0,
+   "marcap": 1052330149440000.0
   },
   {
    "code": "000660",
    "name": "SK하이닉스",
    "mkt": "코스피",
-   "close": 1182000.0,
-   "pct": -5.21,
-   "amount": 2106069399500.0,
-   "marcap": 835436527926000.0
+   "close": 1178000.0,
+   "pct": -0.34,
+   "amount": 1202238978500.0,
+   "marcap": 832609331554000.0
   },
   {
    "code": "005935",
    "name": "삼성전자우",
    "mkt": "코스피",
-   "close": 155000.0,
-   "pct": -3.97,
-   "amount": 919702931950.0,
-   "marcap": 124367536465000.0
+   "close": 153500.0,
+   "pct": -0.97,
+   "amount": 700711566400.0,
+   "marcap": 123163979660500.0
   },
   {
    "code": "402340",
    "name": "SK스퀘어",
    "mkt": "코스피",
-   "close": 691000.0,
-   "pct": -5.86,
-   "amount": 274914157500.0,
-   "marcap": 91159482618000.0
+   "close": 694000.0,
+   "pct": 0.43,
+   "amount": 147117305500.0,
+   "marcap": 91555254612000.0
   },
   {
    "code": "373220",
    "name": "LG에너지솔루션",
    "mkt": "코스피",
-   "close": 350500.0,
+   "close": 349000.0,
    "pct": -0.43,
-   "amount": 50516746000.0,
-   "marcap": 82017000000000.0
-  },
-  {
-   "code": "009150",
-   "name": "삼성전기",
-   "mkt": "코스피",
-   "close": 943000.0,
-   "pct": -5.7,
-   "amount": 350328669500.0,
-   "marcap": 70436155328000.0
+   "amount": 39373530750.0,
+   "marcap": 81666000000000.0
   },
   {
    "code": "207940",
    "name": "삼성바이오로직스",
    "mkt": "코스피",
-   "close": 1405000.0,
-   "pct": 2.93,
-   "amount": 81978667000.0,
-   "marcap": 68228136155000.0
+   "close": 1428000.0,
+   "pct": 1.64,
+   "amount": 41059999500.0,
+   "marcap": 69345038028000.0
+  },
+  {
+   "code": "009150",
+   "name": "삼성전기",
+   "mkt": "코스피",
+   "close": 918000.0,
+   "pct": -2.65,
+   "amount": 305811104500.0,
+   "marcap": 68568812928000.0
   },
   {
    "code": "005380",
    "name": "현대차",
    "mkt": "코스피",
-   "close": 316000.0,
-   "pct": 0.64,
-   "amount": 488389867750.0,
-   "marcap": 64295411472000.0
+   "close": 313500.0,
+   "pct": -0.79,
+   "amount": 218398894000.0,
+   "marcap": 63786745242000.0
   },
   {
    "code": "032830",
    "name": "삼성생명",
    "mkt": "코스피",
-   "close": 277000.0,
-   "pct": -2.46,
-   "amount": 49940448000.0,
-   "marcap": 55400000000000.0
+   "close": 278500.0,
+   "pct": 0.54,
+   "amount": 46012794250.0,
+   "marcap": 55700000000000.0
   },
   {
    "code": "028260",
    "name": "삼성물산",
    "mkt": "코스피",
-   "close": 313500.0,
-   "pct": -0.79,
-   "amount": 60241142500.0,
-   "marcap": 50839536643500.0
+   "close": 318500.0,
+   "pct": 1.59,
+   "amount": 51500958750.0,
+   "marcap": 51650374548500.0
   }
  ],
  "global": [
@@ -461,10 +461,10 @@
    "key": "KRW=X",
    "name": "원/달러",
    "kind": "fx",
-   "close": 1337.37,
-   "chg": 5.86,
-   "pct": 0.44,
-   "date": "12.23 10:57",
+   "close": 1338.98,
+   "chg": 7.47,
+   "pct": 0.56,
+   "date": "12.23 14:35",
    "spark": [
     1336.26,
     1333.78,
@@ -495,17 +495,17 @@
     1338.8,
     1342.4,
     1331.51,
-    1337.37
+    1338.98
    ]
   },
   {
    "key": "DX-Y.NYB",
    "name": "달러인덱스",
    "kind": "fx",
-   "close": 106.162,
-   "chg": 0.002,
-   "pct": 0.0,
-   "date": "12.23 10:47",
+   "close": 106.282,
+   "chg": 0.122,
+   "pct": 0.11,
+   "date": "12.23 14:25",
    "spark": [
     102.23,
     102.91,
@@ -536,7 +536,7 @@
     106.05,
     106.29,
     106.16,
-    106.162
+    106.282
    ]
   },
   {
@@ -666,10 +666,10 @@
    "key": "CL=F",
    "name": "WTI 유가",
    "kind": "cmdty",
-   "close": 84.19,
-   "chg": -0.15,
-   "pct": -0.18,
-   "date": "12.23 10:47",
+   "close": 83.76,
+   "chg": -0.58,
+   "pct": -0.69,
+   "date": "12.23 14:25",
    "spark": [
     86.53,
     88.74,
@@ -700,17 +700,17 @@
     81.25,
     81.94,
     84.34,
-    84.19
+    83.76
    ]
   },
   {
    "key": "GC=F",
    "name": "금",
    "kind": "cmdty",
-   "close": 3612.8999,
-   "chg": 5.5999,
-   "pct": 0.16,
-   "date": "12.23 10:47",
+   "close": 3599.3,
+   "chg": -8.0,
+   "pct": -0.22,
+   "date": "12.23 14:25",
    "spark": [
     4000.5,
     3885.3,
@@ -741,17 +741,17 @@
     3677.8999,
     3635.8999,
     3607.3,
-    3612.8999
+    3599.3
    ]
   },
   {
    "key": "BTC-USD",
    "name": "비트코인",
    "kind": "crypto",
-   "close": 47177.6914,
-   "chg": 2193.3711,
-   "pct": 4.88,
-   "date": "12.23 10:57",
+   "close": 47009.6797,
+   "chg": 2025.3594,
+   "pct": 4.5,
+   "date": "12.23 14:35",
    "spark": [
     61210.9844,
     59747.7656,
@@ -782,7 +782,7 @@
     47046.8398,
     46406.3281,
     44984.3203,
-    47177.6914
+    47009.6797
    ]
   }
  ],
@@ -791,11 +791,12 @@
    {
     "key": "^GSPC",
     "name": "S&P 500",
-    "close": 7318.0698,
-    "chg": -31.0903,
-    "pct": -0.42,
+    "close": 7349.1602,
+    "chg": 47.8301,
+    "pct": 0.66,
     "date": "12.23 06:36",
     "spark": [
+     7549.9399,
      7520.9302,
      7619.3799,
      7592.3999,
@@ -824,18 +825,18 @@
      6974.0801,
      7196.6001,
      7301.3301,
-     7349.1602,
-     7318.0698
+     7349.1602
     ]
    },
    {
     "key": "^IXIC",
     "name": "나스닥",
-    "close": 24745.9805,
-    "chg": -271.2988,
-    "pct": -1.08,
+    "close": 25017.2793,
+    "chg": 129.0996,
+    "pct": 0.52,
     "date": "12.23 07:15",
     "spark": [
+     25253.1406,
      25065.8691,
      25466.1895,
      25366.0898,
@@ -864,18 +865,18 @@
      23448.5,
      24420.1797,
      24888.1797,
-     25017.2793,
-     24745.9805
+     25017.2793
     ]
    },
    {
     "key": "^DJI",
     "name": "다우",
-    "close": 49781.2305,
-    "chg": -18.5977,
-    "pct": -0.04,
+    "close": 49799.8281,
+    "chg": 225.1992,
+    "pct": 0.45,
     "date": "12.23 06:37",
     "spark": [
+     52389.75,
      52231.8906,
      52486.4883,
      52297.0898,
@@ -904,18 +905,18 @@
      47916.4219,
      48973.7891,
      49574.6289,
-     49799.8281,
-     49781.2305
+     49799.8281
     ]
    },
    {
     "key": "^RUT",
     "name": "러셀2000",
-    "close": 2676.8665,
-    "chg": -18.7935,
-    "pct": -0.7,
+    "close": 2695.6599,
+    "chg": 8.49,
+    "pct": 0.32,
     "date": "12.23 06:30",
     "spark": [
+     2840.8101,
      2821.3799,
      2846.26,
      2799.0601,
@@ -944,18 +945,18 @@
      2606.77,
      2667.8601,
      2687.1699,
-     2695.6599,
-     2676.8665
+     2695.6599
     ]
    },
    {
     "key": "^SOX",
     "name": "필라델피아 반도체",
-    "close": 9662.6348,
-    "chg": -462.9854,
-    "pct": -4.57,
+    "close": 10125.6201,
+    "chg": -68.79,
+    "pct": -0.67,
     "date": "12.23 07:15",
     "spark": [
+     10033.9297,
      9998.3301,
      10564.1104,
      10506.6699,
@@ -984,8 +985,7 @@
      9369.9297,
      10180.0303,
      10194.4102,
-     10125.6201,
-     9662.6348
+     10125.6201
     ]
    },
    {
@@ -1204,8 +1204,59 @@
   "date": "2026-12-22",
   "closed": true
  },
- "yahoo_at": "2026-12-23 10:57",
+ "yahoo_at": "2026-12-23 14:35",
  "reports": [
+  {
+   "cat": "기업",
+   "title": "수확의 해",
+   "broker": "대신증권",
+   "date": "2026-12-23",
+   "url": "https://stock.naver.com/research/company/98897",
+   "pdf": "https://stock.pstatic.net/stock-research/company/15/20261223_company_463067000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98897",
+   "stock": "포스코인터내셔널",
+   "code": "047050",
+   "goal": "80000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "트럼프가 샤라웃한 주식",
+   "broker": "대신증권",
+   "date": "2026-12-23",
+   "url": "https://stock.naver.com/research/company/98896",
+   "pdf": "https://stock.pstatic.net/stock-research/company/15/20261223_company_454494000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98896",
+   "stock": "고려아연",
+   "code": "010130",
+   "goal": "1200000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "금 기반 스테이블 코인의 꿈",
+   "broker": "대신증권",
+   "date": "2026-12-23",
+   "url": "https://stock.naver.com/research/company/98895",
+   "pdf": "https://stock.pstatic.net/stock-research/company/15/20261223_company_173101000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98895",
+   "stock": "아이티센글로벌",
+   "code": "124500",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "AIDC를 위한 실탄은 충분",
+   "broker": "대신증권",
+   "date": "2026-12-23",
+   "url": "https://stock.naver.com/research/company/98894",
+   "pdf": "https://stock.pstatic.net/stock-research/company/15/20261223_company_920910000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98894",
+   "stock": "SK텔레콤",
+   "code": "017670",
+   "goal": "110000",
+   "opinion": ""
+  },
   {
    "cat": "기업",
    "title": "더멘털 강화와 주주 환원 확대",
@@ -1385,7 +1436,17 @@
   },
   {
    "cat": "산업",
-   "title": "CES 2027에서 로봇과 함께 부각될 자율주행",
+   "title": "리튬: 우려는 앞섰고 남은 건 회복",
+   "broker": "한화투자증권",
+   "date": "2026-12-23",
+   "url": "https://stock.naver.com/research/industry/47647",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261223_industry_646521000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47647",
+   "sector": "steelMetal"
+  },
+  {
+   "cat": "산업",
+   "title": "CES 2027에서 로봇과 함께 부각될 '자율주행'",
    "broker": "한화투자증권",
    "date": "2026-12-23",
    "url": "https://stock.naver.com/research/industry/47646",
@@ -1482,6 +1543,15 @@
    "pdf": "https://stock.pstatic.net/stock-research/industry/63/20261223_industry_419497000.pdf",
    "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47637",
    "sector": "steelMetal"
+  },
+  {
+   "cat": "시황",
+   "title": "마켓레이더 - 반도체 노이즈에도 개선된 수급(12월 23일)",
+   "broker": "신한투자증권",
+   "date": "2026-12-23",
+   "url": "https://stock.naver.com/research/daily/38607",
+   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261223_market_983736000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38607"
   },
   {
    "cat": "시황",
@@ -1590,6 +1660,33 @@
    "url": "https://stock.naver.com/research/daily/38595",
    "pdf": "https://stock.pstatic.net/stock-research/market/58/20261223_market_694699000.pdf",
    "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38595"
+  },
+  {
+   "cat": "투자정보",
+   "title": "AI 투자사이클, 돈의 출처를 묻다 수익성 검증에서 자금조달 검증으로",
+   "broker": "대신증권",
+   "date": "2026-12-23",
+   "url": "https://stock.naver.com/research/invest/41232",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/15/20261223_invest_227016000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41232"
+  },
+  {
+   "cat": "투자정보",
+   "title": "대중 반도체 수출규제와 수급 부담, 하루 만에 되돌려진 상승세",
+   "broker": "대신증권",
+   "date": "2026-12-23",
+   "url": "https://stock.naver.com/research/invest/41231",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/15/20261223_invest_560951000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41231"
+  },
+  {
+   "cat": "투자정보",
+   "title": "이번 주 포커 s",
+   "broker": "대신증권",
+   "date": "2026-12-23",
+   "url": "https://stock.naver.com/research/invest/41230",
+   "pdf": "https://stock.pstatic.net/stock-research/invest/15/20261223_invest_833865000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41230"
   },
   {
    "cat": "투자정보",
@@ -1846,16 +1943,6 @@
    "sector": "tire"
   },
   {
-   "cat": "산업",
-   "title": "해외 LNG 수주, 국내 건설투자 확대",
-   "broker": "하나증권",
-   "date": "2026-12-22",
-   "url": "https://stock.naver.com/research/industry/47631",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261222_industry_631279000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47631",
-   "sector": "construction"
-  },
-  {
    "cat": "시황",
    "title": "마켓레이더 - KOSPI 재차 20일선 접근(12월 22일)",
    "broker": "신한투자증권",
@@ -1872,93 +1959,6 @@
    "url": "https://stock.naver.com/research/daily/38593",
    "pdf": "https://stock.pstatic.net/stock-research/market/18/20261222_market_395457000.pdf",
    "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38593"
-  },
-  {
-   "cat": "시황",
-   "title": "국내주식 마감 시황 (26.12.21) - 정상회담 리시브, CES 토스, 수출 스파이크!",
-   "broker": "유안타증권",
-   "date": "2026-12-22",
-   "url": "https://stock.naver.com/research/daily/38592",
-   "pdf": "https://stock.pstatic.net/stock-research/market/18/20261222_market_366702000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38592"
-  },
-  {
-   "cat": "투자정보",
-   "title": "반도체가 이끈 반등, 방어주였던 K-소비는 뒤로",
-   "broker": "유진투자증권",
-   "date": "2026-12-22",
-   "url": "https://stock.naver.com/research/invest/41222",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/18/20261222_invest_589191000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41222"
-  },
-  {
-   "cat": "투자정보",
-   "title": "[전략 COMMENT] 저가 매력을 짓누르는 공포 심리",
-   "broker": "SK증권",
-   "date": "2026-12-22",
-   "url": "https://stock.naver.com/research/invest/41221",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/64/20261222_invest_531053000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41221"
-  },
-  {
-   "cat": "투자정보",
-   "title": "[Quant Comment] 산타 KOSDAQ",
-   "broker": "유안타증권",
-   "date": "2026-12-22",
-   "url": "https://stock.naver.com/research/invest/41220",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/18/20261222_invest_436295000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41220"
-  },
-  {
-   "cat": "기업",
-   "title": "연료전지와 함께 개화할 2027년",
-   "broker": "신한투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98867",
-   "pdf": "https://stock.pstatic.net/stock-research/company/21/20261221_company_95647000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98867",
-   "stock": "티앤이코리아",
-   "code": "0053F0",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "주가 급등 배경, 예상 시나리오 분석",
-   "broker": "미래에셋증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98866",
-   "pdf": "https://stock.pstatic.net/stock-research/company/56/20261221_company_766806000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98866",
-   "stock": "한샘",
-   "code": "009240",
-   "goal": "51000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "테일러메이드 우선매수권 불행사 관련 코멘트",
-   "broker": "한화투자증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98865",
-   "pdf": "https://stock.pstatic.net/stock-research/company/16/20261221_company_997401000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98865",
-   "stock": "F&F",
-   "code": "383220",
-   "goal": "95000",
-   "opinion": ""
-  },
-  {
-   "cat": "기업",
-   "title": "Unbound 전면 등판. Spirits는 2Q27 공개 예상",
-   "broker": "교보증권",
-   "date": "2026-12-21",
-   "url": "https://stock.naver.com/research/company/98864",
-   "pdf": "https://stock.pstatic.net/stock-research/company/62/20261221_company_376894000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98864",
-   "stock": "시프트업",
-   "code": "462870",
-   "goal": "42000",
-   "opinion": ""
   }
  ],
  "us_comment": {

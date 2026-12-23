@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23 10:59",
+ "updated_at": "2026-12-23 14:37",
  "digest": null,
  "codes": {
   "인벤테라": "0007J0",
@@ -8,17 +8,910 @@
   "삼성전자우": "005935",
   "SK스퀘어": "402340",
   "LG에너지솔루션": "373220",
-  "삼성전기": "009150",
   "삼성바이오로직스": "207940",
+  "삼성전기": "009150",
   "현대차": "005380",
   "삼성생명": "032830",
   "삼성물산": "028260",
-  "데스틴파워": "273940",
   "엔키화이트햇": "0091L0",
-  "삼성SDI": "006400",
-  "한컴위드": "054920"
+  "엠디에스코리아": "0159M0",
+  "두산에너빌리티": "034020",
+  "안랩": "053800",
+  "인터엑스": "480200"
  },
  "items": [
+  {
+   "title": "한공회, 올해의 인물에 이승환 삼일회계법인 부대표 선정",
+   "press": "뉴스1",
+   "time": "2026-12-23 14:35",
+   "url": "https://n.news.naver.com/mnews/article/421/0009361733",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "금융기관 지방 이전에 엇갈린 희비…노조 반발 잇따라(종합)",
+   "press": "연합뉴스",
+   "time": "2026-12-23 14:34",
+   "url": "https://n.news.naver.com/mnews/article/001/0016516947",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "삼성증권 \"비대면 계좌 개설하면 2만원 지원해요\"",
+   "press": "머니투데이",
+   "time": "2026-12-23 14:33",
+   "url": "https://n.news.naver.com/mnews/article/008/0005459440",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "공공기관 174곳 지방이전 건설주 들썩…계룡건설 9%↑[핫종목]",
+   "press": "뉴스1",
+   "time": "2026-12-23 14:32",
+   "url": "https://n.news.naver.com/mnews/article/421/0009361724",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "공공기관 174곳 지방이전 건설주 들썩…계룡건설 9%↑[핫종목]",
+   "press": "뉴스1",
+   "time": "2026-12-23 14:32",
+   "url": "https://n.news.naver.com/mnews/article/421/0009361724?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "사모펀드 IMM홀딩스도 전주 사무소…지역 사회공헌 논의",
+   "press": "머니투데이",
+   "time": "2026-12-23 14:31",
+   "url": "https://n.news.naver.com/mnews/article/008/0005459439",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "H&Q 이어 IMM도 내달 국민연금 곁으로…사모펀드도 전주행 확대",
+   "press": "연합뉴스",
+   "time": "2026-12-23 14:31",
+   "url": "https://n.news.naver.com/mnews/article/001/0016516933",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "HK이노엔 \"GLP-1 계열 비만치료제 신약 상용화 속도\"",
+   "press": "비즈워치",
+   "time": "2026-12-23 14:30",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053748",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "85% 폭락 버티던 서학개미, 반등에 SOXL 이달 5천억 던졌다",
+   "press": "머니투데이",
+   "time": "2026-12-23 14:30",
+   "url": "https://n.news.naver.com/mnews/article/008/0005459437",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "이지스자산운용, 임직원 300여명 대상 AI 실무교육 실시",
+   "press": "더팩트",
+   "time": "2026-12-23 14:28",
+   "url": "https://n.news.naver.com/mnews/article/629/0000564756",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "하나증권, 미취업 청년 130명 건강검진 지원",
+   "press": "더팩트",
+   "time": "2026-12-23 14:27",
+   "url": "https://n.news.naver.com/mnews/article/629/0000564755",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "IMM홀딩스, 전주사무소 개소…기관투자자 접점 확대 [시그널]",
+   "press": "서울경제",
+   "time": "2026-12-23 14:24",
+   "url": "https://n.news.naver.com/mnews/article/011/0004695907",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "[마켓인]국민연금에 더 가까이…IMM도 전주에 둥지 튼다",
+   "press": "이데일리",
+   "time": "2026-12-23 14:24",
+   "url": "https://n.news.naver.com/mnews/article/018/0006429970",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "[마켓인]국민연금에 더 가까이…IMM도 전주에 둥지 튼다",
+   "press": "이데일리",
+   "time": "2026-12-23 14:24",
+   "url": "https://n.news.naver.com/mnews/article/018/0006429970?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "국민연금 이어 KIC·공제회도 전북으로…노조 \"국부 훼손\" 반발",
+   "press": "머니투데이",
+   "time": "2026-12-23 14:23",
+   "url": "https://n.news.naver.com/mnews/article/008/0005459434",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "내년부터 신규 ETF·고위험 상품 SNS 광고도 사전심사",
+   "press": "더팩트",
+   "time": "2026-12-23 14:22",
+   "url": "https://n.news.naver.com/mnews/article/629/0000564749",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "IMM, 국민연금 곁에 둥지 튼다…PE도 전주에 '기관투자자 거점' 마련 [fn마켓워치]",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 14:21",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623710",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "빗썸 'AI 트레이드 킷', 출시 5개월여 만에 거래대금 1조원 돌파",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 14:19",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623707",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "빗썸 'AI 트레이드 킷', 출시 5개월여 만에 거래대금 1조원 돌파",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 14:19",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623707?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "AI 투자 사이클에 경고등…반도체 투톱 눈높이도 갈렸다 [딥시그널]",
+   "press": "한국경제TV",
+   "time": "2026-12-23 14:18",
+   "url": "https://n.news.naver.com/mnews/article/215/0001277251",
+   "cats": [
+    "주요",
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "내년부터 운용사 유튜브 신규 ETF 광고도 사전심사…'뒷광고' 점검 강화",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 14:18",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623704",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "내년부터 운용사 유튜브 신규 ETF 광고도 사전심사…'뒷광고' 점검 강화",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 14:18",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623704?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "키움증권, 퇴직연금 전용 ELS 2종 첫 출시…최고 연 13.1% 추구",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 14:17",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623703",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "\"글로벌에스엠, 보유 현금이 시총 웃돌아…로봇 부품 양산 주목\"",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 14:17",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623701",
+   "cats": [
+    "속보"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "키움증권, 퇴직연금 전용 ELS 2종 첫 출시…최고 연 13.1% 추구",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 14:17",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623703?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "\"글로벌에스엠, 보유 현금이 시총 웃돌아…로봇 부품 양산 주목\"",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 14:17",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623701?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "[단독]토종 PEF 전주행 신호탄···10조 굴리는 IMM PE도 사무소 연다",
+   "press": "매일경제",
+   "time": "2026-12-23 14:12",
+   "url": "https://n.news.naver.com/mnews/article/009/0005781755",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "[단독]토종 PEF 전주행 신호탄···10조 굴리는 IMM PE도 사무소 연다",
+   "press": "매일경제",
+   "time": "2026-12-23 14:12",
+   "url": "https://n.news.naver.com/mnews/article/009/0005781755?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "AI 에이전트에 주식 투자 맡겼더니… 투자금 3분의 1 날렸다",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 14:08",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623695",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "AI 에이전트에 주식 투자 맡겼더니… 투자금 3분의 1 날렸다",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 14:08",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623695?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "코스피 5200선 지켰지만 상승폭 축소…외국인 '팔자' 전환[fn오후시황]",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 14:07",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623694?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "\"18만전자 버티느라 고생하셨습니다\"…배당 막차는 28일",
+   "press": "이데일리",
+   "time": "2026-12-23 14:02",
+   "url": "https://n.news.naver.com/mnews/article/018/0006429955",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "\"18만전자 버티느라 고생하셨습니다\"…배당 막차는 28일",
+   "press": "이데일리",
+   "time": "2026-12-23 14:02",
+   "url": "https://n.news.naver.com/mnews/article/018/0006429955?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "\"로비엔 캐럴, 아동시설엔 간식차…\" 이지스자산운용이 전하는 상생 행보",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 14:01",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623687?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "대규모 전환사채 발행한 PS일렉, 사라진 자사주 소각 효과",
+   "press": "비즈워치",
+   "time": "2026-12-23 14:00",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053747",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "아이엘, '매출 1조' 목표…산업용 휴머노이드 넘어 로봇 대중화 나선다",
+   "press": "머니투데이",
+   "time": "2026-12-23 13:56",
+   "url": "https://n.news.naver.com/mnews/article/008/0005459420?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "킥플립, 데뷔 첫 투어 '킥 오프 더 월' 서울 단독 공연 추가 좌석 매진",
+   "press": "머니투데이",
+   "time": "2026-12-23 13:55",
+   "url": "https://n.news.naver.com/mnews/article/008/0005459419?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "비트플래닛, 주가 CB 전환가 반토막…추가 이탈 기로[상장事記]",
+   "press": "머니투데이",
+   "time": "2026-12-23 13:53",
+   "url": "https://n.news.naver.com/mnews/article/008/0005459417",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "'상승 반납' 코스피 5200선…'미중 갈등' 외인 다시 '팔자'[장중시황]",
+   "press": "뉴스1",
+   "time": "2026-12-23 13:43",
+   "url": "https://n.news.naver.com/mnews/article/421/0009361529?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "코스피, 외인 매도 전환에 상승폭 축소…5200선 등락",
+   "press": "이데일리",
+   "time": "2026-12-23 13:36",
+   "url": "https://n.news.naver.com/mnews/article/018/0006429938",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "코스피, 외인 매도 전환에 상승폭 축소…5200선 등락",
+   "press": "이데일리",
+   "time": "2026-12-23 13:36",
+   "url": "https://n.news.naver.com/mnews/article/018/0006429938?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "'고래 삼킨 새우'…아이텍, 넥스플렉스 인수 위해 900억 유증 결정",
+   "press": "머니투데이",
+   "time": "2026-12-23 13:33",
+   "url": "https://n.news.naver.com/mnews/article/008/0005459407",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "'고래 삼킨 새우'…아이텍, 넥스플렉스 인수 위해 900억 유증 결정",
+   "press": "머니투데이",
+   "time": "2026-12-23 13:33",
+   "url": "https://n.news.naver.com/mnews/article/008/0005459407?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "올해 일본 IPO 건수 13년 만에 최소…내년 사카나AI 상장 주목",
+   "press": "연합뉴스",
+   "time": "2026-12-23 13:15",
+   "url": "https://n.news.naver.com/mnews/article/001/0016516556?sid=101258403",
+   "cats": [
+    "해외증시"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "[경제읽기] 한국은행 세종으로…공공기관 174곳 지방 이전",
+   "press": "연합뉴스TV",
+   "time": "2026-12-23 13:05",
+   "url": "https://n.news.naver.com/mnews/article/422/0000939090?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "KB발부리증권, 인니 증권거래소서 규정 위반으로 벌금 2억2500만루피아 부과받아",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 12:48",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623651?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "베트남 진출 한국계 증권사 7곳, 신용융자 잔고 2.6조원 돌파…시장 점유율 11~12%",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 12:45",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623650?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "미 반도체 악재에도 코스피 강세…외국인 매수 전환",
+   "press": "연합뉴스TV",
+   "time": "2026-12-23 12:43",
+   "url": "https://n.news.naver.com/mnews/article/422/0000939080?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "내년 코스피 최대 '9000' 간다...주요 증권사 전망 발표",
+   "press": "이코노미스트",
+   "time": "2026-12-23 12:26",
+   "url": "https://n.news.naver.com/mnews/article/243/0000107527",
+   "cats": [
+    "많이 본"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "“배당금으로 노후 월세 번다”…직장인 울리는 ETF 등 광고 ‘확’ 뜯어고친다",
+   "press": "매일경제",
+   "time": "2026-12-23 12:26",
+   "url": "https://n.news.naver.com/mnews/article/009/0005781711?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "펄어비스, 올해 신규 취득 자기주식 300만주 전량 소각",
+   "press": "매일경제",
+   "time": "2026-12-23 12:24",
+   "url": "https://n.news.naver.com/mnews/article/009/0005781709?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "상장사 감사위·외부감사인 소통 확대…\"작년 평균 3.95회\"",
+   "press": "연합뉴스",
+   "time": "2026-12-23 12:23",
+   "url": "https://n.news.naver.com/mnews/article/001/0016516431?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "한은 노조 “중앙은행 욕보였다, 꼼수 정부와 전면전”…세종이전 반발",
+   "press": "동아일보",
+   "time": "2026-12-23 12:10",
+   "url": "https://n.news.naver.com/mnews/article/020/0003771935",
+   "cats": [
+    "많이 본"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "당국, ETF 광고 경쟁에 제동…운용사 자체 채널도 사전심사",
+   "press": "이데일리",
+   "time": "2026-12-23 12:03",
+   "url": "https://n.news.naver.com/mnews/article/018/0006429907?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "횡령 방지 내부통제 공시 전면 시행…금감원, 결산 유의사항 안내",
+   "press": "이데일리",
+   "time": "2026-12-23 12:02",
+   "url": "https://n.news.naver.com/mnews/article/018/0006429903?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "내년 100만원 받으려 혼인신고 미뤘나…10월 혼인 13% 급감",
+   "press": "서울경제",
+   "time": "2026-12-23 12:01",
+   "url": "https://n.news.naver.com/mnews/article/011/0004695857?sid=101258429",
+   "cats": [
+    "환율"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "내달부터 신규 ETF·고위험 상품 자체 광고도 금투협 심사",
+   "press": "연합뉴스",
+   "time": "2026-12-23 12:00",
+   "url": "https://n.news.naver.com/mnews/article/001/0016516358?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "“국책은행은 서울에, 회원 돈 굴리는 공제회는 지방에?”…공제회 노조, 지방이전 규탄",
+   "press": "이데일리",
+   "time": "2026-12-23 11:58",
+   "url": "https://n.news.naver.com/mnews/article/018/0006429895?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "[속보] 미래기금 39조원 투자 개시…내년 말 여유자금 129조원 전망",
+   "press": "매일경제",
+   "time": "2026-12-23 11:58",
+   "url": "https://n.news.naver.com/mnews/article/009/0005781703?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "미래기금 39조원 투자 개시…내년 말 여유자금 129조원 전망",
+   "press": "연합뉴스",
+   "time": "2026-12-23 11:52",
+   "url": "https://n.news.naver.com/mnews/article/001/0016516347?sid=101258401",
+   "cats": [
+    "시황·전망"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "\"총력 투쟁\" 지방 이전 금융기관 극렬 반발...한은·예보·농협·새마을금고 등 지방行 [2차 공공기관 이전]",
+   "press": "파이낸셜뉴스",
+   "time": "2026-12-23 11:51",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623637",
+   "cats": [
+    "많이 본"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "상·하단 격차 무려 4700P… 내년 코스피 전망 ‘무슨 의미’",
+   "press": "문화일보",
+   "time": "2026-12-23 11:44",
+   "url": "https://n.news.naver.com/mnews/article/021/0002842044",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "“이제 전쟁, 꼼수 정부와 전면전”…한국은행 노조 ‘세종 이전’ 반발",
+   "press": "세계일보",
+   "time": "2026-12-23 11:41",
+   "url": "https://n.news.naver.com/mnews/article/022/0004185278",
+   "cats": [
+    "많이 본"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "아이텍, 넥스플렉스 인수에 900억 유증…AI 반도체·첨단소재 시너지 기대",
+   "press": "아시아경제",
+   "time": "2026-12-23 11:29",
+   "url": "https://n.news.naver.com/mnews/article/277/0005860198",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "아이텍, 넥스플렉스 인수에 900억 유증…AI 반도체·첨단소재 시너지 기대",
+   "press": "아시아경제",
+   "time": "2026-12-23 11:29",
+   "url": "https://n.news.naver.com/mnews/article/277/0005860198?sid=101258402",
+   "cats": [
+    "기업·종목"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "AI 투자 광풍 1년…반도체주는 웃고 빅테크는 시험대",
+   "press": "매일경제",
+   "time": "2026-12-23 11:28",
+   "url": "https://n.news.naver.com/mnews/article/009/0005781692",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "공공기관 지방이전에 \"환호\"...건설주 줄줄이 '불기둥'",
+   "press": "머니투데이",
+   "time": "2026-12-23 11:24",
+   "url": "https://n.news.naver.com/mnews/article/008/0005459363",
+   "cats": [
+    "많이 본"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "배터리 M&A의 새로운 공식",
+   "press": "헤럴드경제",
+   "time": "2026-12-23 11:21",
+   "url": "https://n.news.naver.com/mnews/article/016/0002740848",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "‘한 달 새 10%’ 삼성전자보다 더 오른 삼성전자우",
+   "press": "헤럴드경제",
+   "time": "2026-12-23 11:18",
+   "url": "https://n.news.naver.com/mnews/article/016/0002740833",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [
+    "삼성전자",
+    "삼성전자우"
+   ],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "13거래일 연속 순매도 外人, 13.7조 팔았다",
+   "press": "헤럴드경제",
+   "time": "2026-12-23 11:17",
+   "url": "https://n.news.naver.com/mnews/article/016/0002740829",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "김성환 한투證 사장 4연임 '청신호'…불어난 부동산 PF는 '숙제'",
+   "press": "블로터",
+   "time": "2026-12-23 11:13",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095279",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과”",
+   "press": "매일경제",
+   "time": "2026-12-23 11:13",
+   "url": "https://n.news.naver.com/mnews/article/009/0005781672",
+   "cats": [
+    "많이 본"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "② 한 눈에 보는 ’롤러코스피’ 기록[2026 증시 결산]",
+   "press": "조선비즈",
+   "time": "2026-12-23 11:09",
+   "url": "https://n.news.naver.com/mnews/article/366/0001213555",
+   "cats": [
+    "주요"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
+   "title": "명패 바닥에 내던진 한은 직원들…“정부의 꼼수, 이제 전쟁이다”",
+   "press": "매일경제",
+   "time": "2026-12-23 11:05",
+   "url": "https://n.news.naver.com/mnews/article/009/0005781657",
+   "cats": [
+    "많이 본"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
   {
    "title": "시총 미달해도 결산실적 확인 위해 3개월 추가 유예 가능",
    "press": "이데일리",
@@ -56,24 +949,13 @@
    "first_seen": "2026-12-23 10:59"
   },
   {
-   "title": "AI가 바꾼 韓 주식 부호 지형도… 이재용 60% 급증·최태원 '톱10' 진입",
+   "title": "이재용 39조·최태원 톱10 진입… AI가 바꾼 한국 주식 부호 판도",
    "press": "한국일보",
    "time": "2026-12-23 10:55",
    "url": "https://n.news.naver.com/mnews/article/469/0000973123",
    "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-23 10:59"
-  },
-  {
-   "title": "스페이스X, 로켓 '더블캐치' 사상 첫 성공…머스크 \"추진체 상태 양호\"(종합)",
-   "press": "아시아경제",
-   "time": "2026-12-23 10:55",
-   "url": "https://n.news.naver.com/mnews/article/277/0005860148",
-   "cats": [
-    "속보"
+    "속보",
+    "주요"
    ],
    "stocks": [],
    "ai": "",
@@ -86,6 +968,18 @@
    "url": "https://n.news.naver.com/mnews/article/277/0005860148?sid=101258403",
    "cats": [
     "해외증시"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 10:59"
+  },
+  {
+   "title": "스페이스X, 로켓 '더블캐치' 사상 첫 성공…머스크 \"추진체 상태 양호\"(종합)",
+   "press": "아시아경제",
+   "time": "2026-12-23 10:55",
+   "url": "https://n.news.naver.com/mnews/article/277/0005860148",
+   "cats": [
+    "속보"
    ],
    "stocks": [],
    "ai": "",
@@ -121,7 +1015,8 @@
    "time": "2026-12-23 10:53",
    "url": "https://n.news.naver.com/mnews/article/009/0005781649",
    "cats": [
-    "속보"
+    "속보",
+    "주요"
    ],
    "stocks": [],
    "ai": "",
@@ -193,7 +1088,8 @@
    "time": "2026-12-23 10:50",
    "url": "https://n.news.naver.com/mnews/article/018/0006429838",
    "cats": [
-    "속보"
+    "속보",
+    "주요"
    ],
    "stocks": [],
    "ai": "",
@@ -320,7 +1216,7 @@
    "first_seen": "2026-12-23 10:59"
   },
   {
-   "title": "\"석 달 만에 40% 추락\"…미국 수출통제에 소부장주 '비상' [IT 테마주 희비교차]",
+   "title": "'30% 빠졌는데 버텨야 하나'…계좌 열어본 개미들 '멘붕' [IT 테마주 희비교차]",
    "press": "한국경제",
    "time": "2026-12-23 10:44",
    "url": "https://n.news.naver.com/mnews/article/015/0005368864",
@@ -356,12 +1252,13 @@
    "first_seen": "2026-12-23 10:59"
   },
   {
-   "title": "대장주도 새내기주도 날았다…해킹 공포에 보안주 개미 '싱글벙글' [IT 테마주 희비교차]",
+   "title": "석 달 전 100만원 넣었다면 480만원…무섭게 뛰는 '이 주식' [IT 테마주 희비교차]",
    "press": "한국경제",
    "time": "2026-12-23 10:43",
    "url": "https://n.news.naver.com/mnews/article/015/0005368863",
    "cats": [
-    "주요"
+    "주요",
+    "많이 본"
    ],
    "stocks": [],
    "ai": "",
@@ -519,7 +1416,9 @@
    "cats": [
     "기업·종목"
    ],
-   "stocks": [],
+   "stocks": [
+    "두산에너빌리티"
+   ],
    "ai": "",
    "first_seen": "2026-12-23 10:59"
   },
@@ -691,6 +1590,20 @@
    "cats": [
     "시황·전망"
    ],
+   "stocks": [
+    "엠디에스코리아"
+   ],
+   "ai": "",
+   "first_seen": "2026-12-23 10:59"
+  },
+  {
+   "title": "엔비디아 악재에도 코스피 반등…외국인 14거래일만에 순매수",
+   "press": "아시아경제",
+   "time": "2026-12-23 10:15",
+   "url": "https://n.news.naver.com/mnews/article/277/0005860095?sid=101258403",
+   "cats": [
+    "해외증시"
+   ],
    "stocks": [],
    "ai": "",
    "first_seen": "2026-12-23 10:59"
@@ -702,18 +1615,6 @@
    "url": "https://n.news.naver.com/mnews/article/277/0005860095",
    "cats": [
     "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-23 10:59"
-  },
-  {
-   "title": "엔비디아 악재에도 코스피 반등…외국인 14거래일만에 순매수",
-   "press": "아시아경제",
-   "time": "2026-12-23 10:15",
-   "url": "https://n.news.naver.com/mnews/article/277/0005860095?sid=101258403",
-   "cats": [
-    "해외증시"
    ],
    "stocks": [],
    "ai": "",
@@ -909,6 +1810,20 @@
    "first_seen": "2026-12-23 10:59"
   },
   {
+   "title": "\"반도체 너무 많이 만드는 거 아냐?\"…삼성전자, 아직도 저평가라는데",
+   "press": "이데일리",
+   "time": "2026-12-23 08:40",
+   "url": "https://n.news.naver.com/mnews/article/018/0006429705",
+   "cats": [
+    "많이 본"
+   ],
+   "stocks": [
+    "삼성전자"
+   ],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
+  },
+  {
    "title": "트럼프, 백악관 홍보국장에 재러드 에이건 발탁",
    "press": "아시아경제",
    "time": "2026-12-23 08:22",
@@ -991,6 +1906,18 @@
    "stocks": [],
    "ai": "",
    "first_seen": "2026-12-23 10:59"
+  },
+  {
+   "title": "\"민망할 지경이네\"…'1만2000 불렀는데 5000' 크게 빗나간 증권사 코스피 추정치",
+   "press": "아시아경제",
+   "time": "2026-12-23 07:46",
+   "url": "https://n.news.naver.com/mnews/article/277/0005859952",
+   "cats": [
+    "많이 본"
+   ],
+   "stocks": [],
+   "ai": "",
+   "first_seen": "2026-12-23 14:37"
   },
   {
    "title": "허리 10번 받으면 어깨는 5번뿐…내년 도수치료 연 15회 제한 '주의'",
@@ -3965,930 +4892,6 @@
    "stocks": [],
    "ai": "",
    "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "이찬진 \"단일종목 레버리지 후회…일부 상폐 논의\"",
-   "press": "연합뉴스TV",
-   "time": "2026-12-21 20:23",
-   "url": "https://n.news.naver.com/mnews/article/422/0000938552",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "이찬진 \"단일종목 레버리지 후회…일부 상폐 논의\"",
-   "press": "연합뉴스TV",
-   "time": "2026-12-21 20:23",
-   "url": "https://n.news.naver.com/mnews/article/422/0000938552?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "코스피, 2%대 강세…CES 앞두고 자동차주 급등",
-   "press": "연합뉴스TV",
-   "time": "2026-12-21 20:09",
-   "url": "https://n.news.naver.com/mnews/article/422/0000938549",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "코스피, 2%대 강세…CES 앞두고 자동차주 급등",
-   "press": "연합뉴스TV",
-   "time": "2026-12-21 20:09",
-   "url": "https://n.news.naver.com/mnews/article/422/0000938549?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "증시 밖에서 더 뜨거운 하이닉스…해외 코인거래소서 한 달 98조 거래",
-   "press": "헤럴드경제",
-   "time": "2026-12-21 20:01",
-   "url": "https://n.news.naver.com/mnews/article/016/0002739993",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "\"S&P 500, 내년말 8300 가겠지만…\" [레버리지셰어즈 인사이트]",
-   "press": "한국경제TV",
-   "time": "2026-12-21 20:00",
-   "url": "https://n.news.naver.com/mnews/article/215/0001277011",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "집 있어도 부족한 노후 준비…38% 주택연금 가입 의향",
-   "press": "MBN",
-   "time": "2026-12-21 19:59",
-   "url": "https://n.news.naver.com/mnews/article/057/0001983658",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "분당 재건축 곧 이주할텐데…바로 옆 경기광주는 공공택지 반발에 '시끌'",
-   "press": "MBN",
-   "time": "2026-12-21 19:55",
-   "url": "https://n.news.naver.com/mnews/article/057/0001983656",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "“지하 5층 기둥 전체 보강”…내년 상반기 GTX-A 삼성역 무정차 통과",
-   "press": "MBN",
-   "time": "2026-12-21 19:51",
-   "url": "https://n.news.naver.com/mnews/article/057/0001983655",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "[올댓차이나] 홍콩 증시, 주말 美 기술주 강세에 상승 마감…H주 1.18%↑",
-   "press": "뉴시스",
-   "time": "2026-12-21 19:48",
-   "url": "https://n.news.naver.com/mnews/article/003/0014397863",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "쌀 소비 줄어 걱정인데 SNS 퍼진 '중국산 쌀 국산 둔갑'…정부 \"확인해 보니 거짓\"",
-   "press": "MBN",
-   "time": "2026-12-21 19:41",
-   "url": "https://n.news.naver.com/mnews/article/057/0001983648",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "아리바이오, 치매약 판권 본계약…푸싱제약 옵션 행사",
-   "press": "서울경제",
-   "time": "2026-12-21 19:20",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695198",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "아리바이오, 치매약 판권 본계약…푸싱제약 옵션 행사",
-   "press": "서울경제",
-   "time": "2026-12-21 19:20",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695198?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "이찬진 “거래 부진 단일종목 레버리지 상품 퇴출 추진”",
-   "press": "국민일보",
-   "time": "2026-12-21 19:05",
-   "url": "https://n.news.naver.com/mnews/article/005/0001892578",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "현대차증권도 해킹 당해…1.9만명 고객 정보 유출",
-   "press": "아시아경제",
-   "time": "2026-12-21 19:04",
-   "url": "https://n.news.naver.com/mnews/article/277/0005859317",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [
-    "현대차"
-   ],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "고점서 6% 빠진 美증시…크리스마스 이틀 전 날아올 ‘물가 성적표’에 긴장 [나우,어스]",
-   "press": "헤럴드경제",
-   "time": "2026-12-21 19:00",
-   "url": "https://n.news.naver.com/mnews/article/016/0002739982",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "“내년 1월 연준 금리 인상 없다”…매파 총재들 투표권 상실과 ‘구두 개입’의 숨은 의도 [ 매크로 인사이트]",
-   "press": "한국경제TV",
-   "time": "2026-12-21 19:00",
-   "url": "https://n.news.naver.com/mnews/article/215/0001277005",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "미국 주식 계속 사도 될까…내년 투자자들이 주목할 시장은",
-   "press": "한국경제TV",
-   "time": "2026-12-21 18:40",
-   "url": "https://n.news.naver.com/mnews/article/215/0001277002",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "[올댓차이나] 中 증시, 경기 부양책 기대에 상승세 마감…창업판 1.15%↑",
-   "press": "뉴시스",
-   "time": "2026-12-21 18:40",
-   "url": "https://n.news.naver.com/mnews/article/003/0014397815",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "알지노믹스, 500억 CB 발행 결정…상장 1년 만에 추가 자금조달",
-   "press": "이데일리",
-   "time": "2026-12-21 18:30",
-   "url": "https://n.news.naver.com/mnews/article/018/0006428856",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "회계학회, ‘KAA-한경 언론상’에 권수영·김진욱·박성진·이준일·임욱빈 교수 선정",
-   "press": "한국경제",
-   "time": "2026-12-21 18:30",
-   "url": "https://n.news.naver.com/mnews/article/015/0005368232?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "영화관 불 꺼질 위기에 매각도 불발…대학로CGV 몸값 20% ‘뚝’",
-   "press": "이데일리",
-   "time": "2026-12-21 18:29",
-   "url": "https://n.news.naver.com/mnews/article/018/0006428854",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "영화관 불 꺼질 위기에 매각도 불발…대학로CGV 몸값 20% ‘뚝’",
-   "press": "이데일리",
-   "time": "2026-12-21 18:29",
-   "url": "https://n.news.naver.com/mnews/article/018/0006428854?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "채권시장 후폭풍…3000억 땅에도 '회수 불투명' [대동發 금융쇼크]",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 18:20",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622564",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "60조 자사주 매입에도 밀린 SK하이닉스…주가 방어 '한계'",
-   "press": "시대신문",
-   "time": "2026-12-21 18:16",
-   "url": "https://n.news.naver.com/mnews/article/417/0001168702",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [
-    "SK하이닉스"
-   ],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "토큰화 첫발도 못 뗀 韓… 크립토-월가 '합종연횡' 하는 美",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 18:12",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622539",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "앤스로픽 주가 뛰자 ETF 수익률도 달린다",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 18:12",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622538",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "풍문에 주가 올라도 다음날 공시…안전망 없는 퇴근길 증시",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 18:12",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622537",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "\"연금저축도 맡기세요\" 한투證 MP랩 출시",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 18:12",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622543?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "'중국車 규제' 훈풍… 현대차그룹주 일제히 상승",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 18:12",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622542?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [
-    "현대차"
-   ],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "교보證, 기관용 사모펀드 진출…내년 1000억 규모",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 18:12",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622541?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "비트코인 2.5%↓·이더리움 5.7%↑... 보안 위협 신속 대응 기대감 반영",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 18:12",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622540?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "토큰화 첫발도 못 뗀 韓… 크립토-월가 '합종연횡' 하는 美",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 18:12",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622539?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "앤스로픽 주가 뛰자 ETF 수익률도 달린다",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 18:12",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622538?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "풍문에 주가 올라도 다음날 공시…안전망 없는 퇴근길 증시",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 18:12",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622537?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "KODEX ETF 분배금 하루 당겨 받는다",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 18:12",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622536?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "상장협, 창립 53주년 맞아 새 CI 공개…금빛 ‘KLCA’에 동반성장 의지 담아",
-   "press": "서울경제",
-   "time": "2026-12-21 18:11",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695173?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "[투자의 창] 헬스케어 투자의 새 지형도",
-   "press": "서울경제",
-   "time": "2026-12-21 18:11",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695172?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "'퇴근길 주식거래' 하루 1조씩 오가지만… 공시 공백은 숙제",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 18:08",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622528?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "AI 투자 민감해진 구리…철강 ETF와 엇갈린 성적표",
-   "press": "이데일리",
-   "time": "2026-12-21 18:07",
-   "url": "https://n.news.naver.com/mnews/article/018/0006428846",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "[기자의 눈] 깐깐해지는 광고 심사, 모호해지는 책임",
-   "press": "서울경제",
-   "time": "2026-12-21 18:07",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695169?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "AI 투자 민감해진 구리…철강 ETF와 엇갈린 성적표",
-   "press": "이데일리",
-   "time": "2026-12-21 18:07",
-   "url": "https://n.news.naver.com/mnews/article/018/0006428846?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "[기자의 눈] 깐깐해지는 광고 심사, 모호해지는 책임",
-   "press": "서울경제",
-   "time": "2026-12-21 18:07",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695169?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "구리값은 AI 온도계…닥터 코퍼가 보낸 ‘경고등’",
-   "press": "이데일리",
-   "time": "2026-12-21 18:06",
-   "url": "https://n.news.naver.com/mnews/article/018/0006428845",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "구리값은 AI 온도계…닥터 코퍼가 보낸 ‘경고등’",
-   "press": "이데일리",
-   "time": "2026-12-21 18:06",
-   "url": "https://n.news.naver.com/mnews/article/018/0006428845?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "구리 시장에 번진 비관론…AI주도 흔들리나",
-   "press": "이데일리",
-   "time": "2026-12-21 18:04",
-   "url": "https://n.news.naver.com/mnews/article/018/0006428844",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "구리 시장에 번진 비관론…AI주도 흔들리나",
-   "press": "이데일리",
-   "time": "2026-12-21 18:04",
-   "url": "https://n.news.naver.com/mnews/article/018/0006428844?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "“韓 연금개혁에 인프라 투자 늘 것…AI 전력망에 기회”",
-   "press": "서울경제",
-   "time": "2026-12-21 18:04",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695166?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "“韓 연금개혁에 인프라 투자 늘 것…AI 전력망에 기회”",
-   "press": "서울경제",
-   "time": "2026-12-21 18:04",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695166?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "‘로봇→소부장→보안’ 테마주 열풍…시장경보, 코로나 때보다 많았다",
-   "press": "서울경제",
-   "time": "2026-12-21 18:02",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695165",
-   "cats": [
-    "주요",
-    "많이 본"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "‘로봇→소부장→보안’ 테마주 열풍…시장경보, 코로나 때보다 많았다",
-   "press": "서울경제",
-   "time": "2026-12-21 18:02",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695165?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "‘로봇→소부장→보안’ 테마주 열풍…시장경보, 코로나 때보다 많았다",
-   "press": "서울경제",
-   "time": "2026-12-21 18:02",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695165?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "크리스마스이브가 분수령…연내 주식형펀드 현금화하려면?",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 17:58",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622523",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "서초 아파트 팔고 ETF 산 이찬진 “10억 이익이었다가 지금 ‘제로베이스’일듯”",
-   "press": "매일경제",
-   "time": "2026-12-21 17:58",
-   "url": "https://n.news.naver.com/mnews/article/009/0005780926",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "크리스마스이브가 분수령…연내 주식형펀드 현금화하려면?",
-   "press": "파이낸셜뉴스",
-   "time": "2026-12-21 17:58",
-   "url": "https://n.news.naver.com/mnews/article/014/0005622523?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "키움히어로3호스팩·덕산일렉테라, 코스닥 상장예비심사 신청",
-   "press": "이데일리",
-   "time": "2026-12-21 17:57",
-   "url": "https://n.news.naver.com/mnews/article/018/0006428841?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "방산 호황 탄 한화에어로스페이스, 연초 최대 5000억 조달[마켓인]",
-   "press": "이데일리",
-   "time": "2026-12-21 17:56",
-   "url": "https://n.news.naver.com/mnews/article/018/0006428839",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "금요일엔 27만원, 월요일엔 31만원…현대차에 무슨 일이",
-   "press": "한국경제",
-   "time": "2026-12-21 17:55",
-   "url": "https://n.news.naver.com/mnews/article/015/0005368182",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [
-    "현대차"
-   ],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "금요일엔 27만원, 월요일엔 31만원…현대차에 무슨 일이",
-   "press": "한국경제",
-   "time": "2026-12-21 17:55",
-   "url": "https://n.news.naver.com/mnews/article/015/0005368182?sid=101258402",
-   "cats": [
-    "기업·종목"
-   ],
-   "stocks": [
-    "현대차"
-   ],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "배당주 변수된 '해킹·주가누르기 방지법'",
-   "press": "한국경제",
-   "time": "2026-12-21 17:53",
-   "url": "https://n.news.naver.com/mnews/article/015/0005368177",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "양자컴ETF '뜀박질'…\"금융사 PQC 도입 속도\"",
-   "press": "한국경제",
-   "time": "2026-12-21 17:50",
-   "url": "https://n.news.naver.com/mnews/article/015/0005368171?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "두산에너빌리티 들썩…美 텍사스 발전소 수혜 기대감",
-   "press": "한국경제",
-   "time": "2026-12-21 17:48",
-   "url": "https://n.news.naver.com/mnews/article/015/0005368169?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "AI에 주식 맡겨봤더니 '이럴 수가'…몇 주 만에 벌어진 일",
-   "press": "한국경제TV",
-   "time": "2026-12-21 17:46",
-   "url": "https://n.news.naver.com/mnews/article/215/0001276995",
-   "cats": [
-    "주요",
-    "많이 본"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "물 탈 돈 없어 하락일 매수 60% 줄고 … 또 떨어질라 상승일 매도 4.6배 늘어",
-   "press": "매일경제",
-   "time": "2026-12-21 17:44",
-   "url": "https://n.news.naver.com/mnews/article/009/0005780918",
-   "cats": [
-    "주요"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "\"코스피와 같이 몰락\" 집 판 돈 ETF 이찬진 '쓴맛'…10억 평가액 사라졌다",
-   "press": "한국경제TV",
-   "time": "2026-12-21 17:43",
-   "url": "https://n.news.naver.com/mnews/article/215/0001276994",
-   "cats": [
-    "많이 본"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "8조로 커진 ‘가공 쌀식품’ 시장…“성장 도울 입법 서둘러야”",
-   "press": "서울경제",
-   "time": "2026-12-21 17:36",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695140?sid=101258429",
-   "cats": [
-    "환율"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 21:49"
-  },
-  {
-   "title": "삼성증권, 발행어음형 CMA 이벤트…선착순 5000명에 3만 원 지급",
-   "press": "서울경제",
-   "time": "2026-12-21 17:34",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695135",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 17:36"
-  },
-  {
-   "title": "삼성증권, 발행어음형 CMA 이벤트…선착순 5000명에 3만 원 지급",
-   "press": "서울경제",
-   "time": "2026-12-21 17:34",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695135?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 17:36"
-  },
-  {
-   "title": "[마켓인]삼성증권, 실적 개선 속 최대 8000억 회사채 발행 추진",
-   "press": "이데일리",
-   "time": "2026-12-21 17:31",
-   "url": "https://n.news.naver.com/mnews/article/018/0006428828",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 17:36"
-  },
-  {
-   "title": "우리은행, AI로 기업대출 '10→6일'…\"3년 내 AI 네이티브 뱅크\"",
-   "press": "비즈워치",
-   "time": "2026-12-21 17:31",
-   "url": "https://n.news.naver.com/mnews/article/648/0000053700",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 17:36"
-  },
-  {
-   "title": "美 주식 올라도 내 계좌는 마이너스…환차손 '주의보'",
-   "press": "한국경제TV",
-   "time": "2026-12-21 17:30",
-   "url": "https://n.news.naver.com/mnews/article/215/0001276988",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 17:36"
-  },
-  {
-   "title": "캡스톤운용, 가산 데이터센터 7000억 인수 [시그널]",
-   "press": "서울경제",
-   "time": "2026-12-21 17:30",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695132",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 17:36"
-  },
-  {
-   "title": "AI 에이전트 매출 비중 50% 돌파…\"와이즈넛, 올해 누적 흑자 전환\" [클릭 e종목]",
-   "press": "아시아경제",
-   "time": "2026-12-21 17:30",
-   "url": "https://n.news.naver.com/mnews/article/277/0005859291",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 17:36"
-  },
-  {
-   "title": "캡스톤운용, 가산 데이터센터 7000억 인수 [시그널]",
-   "press": "서울경제",
-   "time": "2026-12-21 17:30",
-   "url": "https://n.news.naver.com/mnews/article/011/0004695132?sid=101258401",
-   "cats": [
-    "시황·전망"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 17:36"
-  },
-  {
-   "title": "K-자본시장포럼, 8차례 논의 마무리…내년 정책보고서 낸다",
-   "press": "머니투데이",
-   "time": "2026-12-21 17:28",
-   "url": "https://n.news.naver.com/mnews/article/008/0005458382",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 17:36"
-  },
-  {
-   "title": "보안 우려에 움츠러든 비트코인…양자컴 공격, 기우인가 현실인가[크립토 돋보기]",
-   "press": "매일경제",
-   "time": "2026-12-21 17:28",
-   "url": "https://n.news.naver.com/mnews/article/009/0005780871",
-   "cats": [
-    "속보"
-   ],
-   "stocks": [],
-   "ai": "",
-   "first_seen": "2026-12-21 17:36"
   }
  ],
  "errors": []
