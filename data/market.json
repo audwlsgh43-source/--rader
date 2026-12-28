@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-25 21:32",
+ "updated_at": "2026-12-28 10:57",
  "indices": [
   {
    "key": "ks11",
    "name": "코스피",
    "date": "2026-12-24",
-   "close": 5248.66,
-   "chg": 25.22,
-   "pct": 0.48,
-   "amount": 6889566094840.0,
+   "close": 5246.43,
+   "chg": 22.99,
+   "pct": 0.44,
+   "amount": 10979437601812.0,
    "spark": [
     5290.53,
     5100.5,
@@ -39,17 +39,17 @@
     5290.34,
     5173.41,
     5223.44,
-    5248.66
+    5246.43
    ]
   },
   {
    "key": "kq11",
    "name": "코스닥",
    "date": "2026-12-24",
-   "close": 736.07,
-   "chg": -4.46,
-   "pct": -0.6,
-   "amount": 5399686201458.0,
+   "close": 737.23,
+   "chg": -3.3,
+   "pct": -0.45,
+   "amount": 7542546055799.0,
    "spark": [
     699.66,
     665.65,
@@ -80,17 +80,17 @@
     759.19,
     744.27,
     740.53,
-    736.07
+    737.23
    ]
   },
   {
    "key": "ks200",
    "name": "코스피200",
    "date": "2026-12-24",
-   "close": 803.4,
-   "chg": 4.84,
-   "pct": 0.61,
-   "amount": 5997975438146.0,
+   "close": 803.61,
+   "chg": 5.05,
+   "pct": 0.63,
+   "amount": 9542242659416.0,
    "spark": [
     824.78,
     791.56,
@@ -121,72 +121,72 @@
     813.95,
     792.02,
     798.56,
-    803.4
+    803.61
    ]
   }
  ],
  "date": "2026-12-24",
  "breadth": {
   "코스피": {
-   "up": 416,
-   "down": 440,
-   "flat": 78,
+   "up": 368,
+   "down": 490,
+   "flat": 76,
    "limit_up": 0,
    "limit_down": 0
   },
   "코스닥": {
-   "up": 615,
-   "down": 989,
-   "flat": 169,
+   "up": 709,
+   "down": 892,
+   "flat": 172,
    "limit_up": 3,
    "limit_down": 0
   }
  },
  "top_amount": [
   {
+   "code": "005930",
+   "name": "삼성전자",
+   "mkt": "코스피",
+   "close": 183700.0,
+   "pct": 1.6,
+   "amount": 2242978098700.0,
+   "marcap": 1073961380289600.0
+  },
+  {
    "code": "000660",
    "name": "SK하이닉스",
    "mkt": "코스피",
    "close": 1178000.0,
    "pct": 0.08,
-   "amount": 1307932932500.0,
+   "amount": 2152324186000.0,
    "marcap": 832609331554000.0
-  },
-  {
-   "code": "005930",
-   "name": "삼성전자",
-   "mkt": "코스피",
-   "close": 183400.0,
-   "pct": 1.44,
-   "amount": 1236023311450.0,
-   "marcap": 1072207496707200.0
   },
   {
    "code": "0158J0",
    "name": "제논",
    "mkt": "코스닥",
-   "close": 26500.0,
-   "pct": 231.25,
-   "amount": 1081257933075.0,
-   "marcap": 368267850000.0
+   "close": 22850.0,
+   "pct": 185.63,
+   "amount": 1634237876885.0,
+   "marcap": 317544165000.0
   },
   {
    "code": "0091L0",
    "name": "엔키화이트햇",
    "mkt": "코스닥",
-   "close": 102700.0,
-   "pct": 6.2,
-   "amount": 664273003600.0,
-   "marcap": 1088457117800.0
+   "close": 100900.0,
+   "pct": 4.34,
+   "amount": 768042146750.0,
+   "marcap": 1069379972600.0
   },
   {
    "code": "005935",
    "name": "삼성전자우",
    "mkt": "코스피",
-   "close": 156300.0,
-   "pct": 0.97,
-   "amount": 456782665500.0,
-   "marcap": 125410619028900.0
+   "close": 157000.0,
+   "pct": 1.42,
+   "amount": 658881714400.0,
+   "marcap": 125972278871000.0
   },
   {
    "code": "005380",
@@ -194,44 +194,44 @@
    "mkt": "코스피",
    "close": 326500.0,
    "pct": 3.16,
-   "amount": 349016561000.0,
+   "amount": 423049431500.0,
    "marcap": 66431809638000.0
   },
   {
    "code": "027360",
    "name": "아주IB투자",
    "mkt": "코스닥",
-   "close": 5130.0,
-   "pct": 24.51,
-   "amount": 236771021795.0,
-   "marcap": 621475932780.0
+   "close": 5160.0,
+   "pct": 25.24,
+   "amount": 336262537280.0,
+   "marcap": 625110294960.0
   },
   {
    "code": "064400",
    "name": "LG씨엔에스",
    "mkt": "코스피",
-   "close": 104100.0,
-   "pct": 6.33,
-   "amount": 209605939850.0,
-   "marcap": 10085827186800.0
-  },
-  {
-   "code": "480200",
-   "name": "인터엑스",
-   "mkt": "코스닥",
-   "close": 12100.0,
-   "pct": 2.8,
-   "amount": 184620605750.0,
-   "marcap": 168900899200.0
+   "close": 104800.0,
+   "pct": 7.05,
+   "amount": 279538184150.0,
+   "marcap": 10153647350400.0
   },
   {
    "code": "009150",
    "name": "삼성전기",
    "mkt": "코스피",
-   "close": 936000.0,
-   "pct": 0.75,
-   "amount": 144423278000.0,
-   "marcap": 69913299456000.0
+   "close": 940000.0,
+   "pct": 1.18,
+   "amount": 227693072500.0,
+   "marcap": 70212074240000.0
+  },
+  {
+   "code": "018260",
+   "name": "삼성에스디에스",
+   "mkt": "코스피",
+   "close": 306000.0,
+   "pct": 5.52,
+   "amount": 219025133750.0,
+   "marcap": 23669156916000.0
   }
  ],
  "gainers": [
@@ -239,64 +239,64 @@
    "code": "0158J0",
    "name": "제논",
    "mkt": "코스닥",
-   "close": 26500.0,
-   "pct": 231.25,
-   "amount": 1081257933075.0,
-   "marcap": 368267850000.0
+   "close": 22850.0,
+   "pct": 185.63,
+   "amount": 1634237876885.0,
+   "marcap": 317544165000.0
   },
   {
    "code": "027360",
    "name": "아주IB투자",
    "mkt": "코스닥",
-   "close": 5130.0,
-   "pct": 24.51,
-   "amount": 236771021795.0,
-   "marcap": 621475932780.0
+   "close": 5160.0,
+   "pct": 25.24,
+   "amount": 336262537280.0,
+   "marcap": 625110294960.0
   },
   {
    "code": "090460",
    "name": "비에이치",
    "mkt": "코스피",
-   "close": 20050.0,
-   "pct": 23.69,
-   "amount": 95750700455.0,
-   "marcap": 675916336900.0
-  },
-  {
-   "code": "0015G0",
-   "name": "그린광학",
-   "mkt": "코스닥",
-   "close": 15790.0,
-   "pct": 21.74,
-   "amount": 34759449710.0,
-   "marcap": 184783122390.0
-  },
-  {
-   "code": "098070",
-   "name": "한텍",
-   "mkt": "코스닥",
-   "close": 18600.0,
-   "pct": 14.18,
-   "amount": 7856565675.0,
-   "marcap": 206853222600.0
+   "close": 19900.0,
+   "pct": 22.76,
+   "amount": 124940700445.0,
+   "marcap": 670859606200.0
   },
   {
    "code": "212560",
    "name": "네오오토",
    "mkt": "코스닥",
-   "close": 16380.0,
-   "pct": 13.59,
-   "amount": 14310094355.0,
-   "marcap": 220906380240.0
+   "close": 16450.0,
+   "pct": 14.08,
+   "amount": 17578273430.0,
+   "marcap": 221850424600.0
   },
   {
-   "code": "067920",
-   "name": "이글루",
+   "code": "263860",
+   "name": "지니언스",
    "mkt": "코스닥",
-   "close": 13370.0,
-   "pct": 12.54,
-   "amount": 37092344225.0,
-   "marcap": 147018111030.0
+   "close": 75000.0,
+   "pct": 13.98,
+   "amount": 188432076550.0,
+   "marcap": 680970000000.0
+  },
+  {
+   "code": "0015G0",
+   "name": "그린광학",
+   "mkt": "코스닥",
+   "close": 14690.0,
+   "pct": 13.26,
+   "amount": 45499732535.0,
+   "marcap": 171910327290.0
+  },
+  {
+   "code": "098070",
+   "name": "한텍",
+   "mkt": "코스닥",
+   "close": 18400.0,
+   "pct": 12.95,
+   "amount": 10044929195.0,
+   "marcap": 204628994400.0
   }
  ],
  "losers": [
@@ -304,55 +304,46 @@
    "code": "328130",
    "name": "루닛",
    "mkt": "코스닥",
-   "close": 14010.0,
-   "pct": -23.06,
-   "amount": 56853875110.0,
-   "marcap": 1043159101800.0
+   "close": 13800.0,
+   "pct": -24.22,
+   "amount": 70916137815.0,
+   "marcap": 1027522884000.0
+  },
+  {
+   "code": "0012G0",
+   "name": "다비오",
+   "mkt": "코스닥",
+   "close": 13460.0,
+   "pct": -24.08,
+   "amount": 73676241280.0,
+   "marcap": 113078415660.0
   },
   {
    "code": "393890",
    "name": "더블유씨피",
    "mkt": "코스닥",
-   "close": 3630.0,
-   "pct": -15.58,
-   "amount": 7473807288.0,
-   "marcap": 124482530040.0
-  },
-  {
-   "code": "229640",
-   "name": "LS에코에너지",
-   "mkt": "코스피",
-   "close": 44700.0,
-   "pct": -13.04,
-   "amount": 32945337525.0,
-   "marcap": 1368932091300.0
+   "close": 3565.0,
+   "pct": -17.09,
+   "amount": 9652778450.0,
+   "marcap": 122253504020.0
   },
   {
    "code": "127120",
    "name": "제이에스링크",
    "mkt": "코스닥",
-   "close": 24100.0,
-   "pct": -12.36,
-   "amount": 15650954475.0,
-   "marcap": 903244960400.0
+   "close": 24050.0,
+   "pct": -12.55,
+   "amount": 23804265750.0,
+   "marcap": 901371008200.0
   },
   {
-   "code": "0039P0",
-   "name": "매드업",
-   "mkt": "코스닥",
-   "close": 12770.0,
-   "pct": -10.57,
-   "amount": 11488974715.0,
-   "marcap": 240755364000.0
-  },
-  {
-   "code": "376900",
-   "name": "로킷헬스케어",
-   "mkt": "코스닥",
-   "close": 21300.0,
-   "pct": -10.5,
-   "amount": 5318763075.0,
-   "marcap": 372606501900.0
+   "code": "229640",
+   "name": "LS에코에너지",
+   "mkt": "코스피",
+   "close": 45000.0,
+   "pct": -12.45,
+   "amount": 41391868025.0,
+   "marcap": 1378119555000.0
   },
   {
    "code": "483650",
@@ -360,8 +351,17 @@
    "mkt": "코스피",
    "close": 126800.0,
    "pct": -10.26,
-   "amount": 22151817600.0,
+   "amount": 27471802800.0,
    "marcap": 1589839322000.0
+  },
+  {
+   "code": "085620",
+   "name": "미래에셋생명",
+   "mkt": "코스피",
+   "close": 19250.0,
+   "pct": -9.84,
+   "amount": 5770696975.0,
+   "marcap": 2602215000000.0
   }
  ],
  "marcap_top": [
@@ -369,10 +369,10 @@
    "code": "005930",
    "name": "삼성전자",
    "mkt": "코스피",
-   "close": 183400.0,
-   "pct": 1.44,
-   "amount": 1236023311450.0,
-   "marcap": 1072207496707200.0
+   "close": 183700.0,
+   "pct": 1.6,
+   "amount": 2242978098700.0,
+   "marcap": 1073961380289600.0
   },
   {
    "code": "000660",
@@ -380,53 +380,53 @@
    "mkt": "코스피",
    "close": 1178000.0,
    "pct": 0.08,
-   "amount": 1307932932500.0,
+   "amount": 2152324186000.0,
    "marcap": 832609331554000.0
   },
   {
    "code": "005935",
    "name": "삼성전자우",
    "mkt": "코스피",
-   "close": 156300.0,
-   "pct": 0.97,
-   "amount": 456782665500.0,
-   "marcap": 125410619028900.0
+   "close": 157000.0,
+   "pct": 1.42,
+   "amount": 658881714400.0,
+   "marcap": 125972278871000.0
   },
   {
    "code": "402340",
    "name": "SK스퀘어",
    "mkt": "코스피",
-   "close": 709000.0,
-   "pct": 2.16,
-   "amount": 108807505500.0,
-   "marcap": 93534114582000.0
+   "close": 714000.0,
+   "pct": 2.88,
+   "amount": 201936054000.0,
+   "marcap": 94193734572000.0
   },
   {
    "code": "373220",
    "name": "LG에너지솔루션",
    "mkt": "코스피",
-   "close": 341000.0,
-   "pct": -2.43,
-   "amount": 30274939750.0,
-   "marcap": 79794000000000.0
+   "close": 338500.0,
+   "pct": -3.15,
+   "amount": 79067237500.0,
+   "marcap": 79209000000000.0
   },
   {
    "code": "009150",
    "name": "삼성전기",
    "mkt": "코스피",
-   "close": 936000.0,
-   "pct": 0.75,
-   "amount": 144423278000.0,
-   "marcap": 69913299456000.0
+   "close": 940000.0,
+   "pct": 1.18,
+   "amount": 227693072500.0,
+   "marcap": 70212074240000.0
   },
   {
    "code": "207940",
    "name": "삼성바이오로직스",
    "mkt": "코스피",
-   "close": 1431000.0,
-   "pct": -0.63,
-   "amount": 25553245500.0,
-   "marcap": 69490720881000.0
+   "close": 1426000.0,
+   "pct": -0.97,
+   "amount": 40559485000.0,
+   "marcap": 69247916126000.0
   },
   {
    "code": "005380",
@@ -434,7 +434,7 @@
    "mkt": "코스피",
    "close": 326500.0,
    "pct": 3.16,
-   "amount": 349016561000.0,
+   "amount": 423049431500.0,
    "marcap": 66431809638000.0
   },
   {
@@ -443,17 +443,17 @@
    "mkt": "코스피",
    "close": 278000.0,
    "pct": -0.89,
-   "amount": 30575777000.0,
+   "amount": 49312647250.0,
    "marcap": 55600000000000.0
   },
   {
    "code": "028260",
    "name": "삼성물산",
    "mkt": "코스피",
-   "close": 319500.0,
-   "pct": 0.31,
-   "amount": 33328116250.0,
-   "marcap": 51812542129500.0
+   "close": 321000.0,
+   "pct": 0.78,
+   "amount": 70410051000.0,
+   "marcap": 52055793501000.0
   }
  ],
  "global": [
@@ -461,10 +461,10 @@
    "key": "KRW=X",
    "name": "원/달러",
    "kind": "fx",
-   "close": 1342.13,
-   "chg": 5.88,
-   "pct": 0.44,
-   "date": "12.25 21:25",
+   "close": 1337.1801,
+   "chg": 0.9301,
+   "pct": 0.07,
+   "date": "12.28 10:57",
    "spark": [
     1333.25,
     1335.67,
@@ -495,19 +495,18 @@
     1331.51,
     1336.33,
     1336.25,
-    1342.13
+    1337.1801
    ]
   },
   {
    "key": "DX-Y.NYB",
    "name": "달러인덱스",
    "kind": "fx",
-   "close": 106.06,
-   "chg": -0.31,
-   "pct": -0.29,
-   "date": "12.25 08:04",
+   "close": 106.236,
+   "chg": 0.176,
+   "pct": 0.17,
+   "date": "12.28 10:47",
    "spark": [
-    103.17,
     103.41,
     103.55,
     103.49,
@@ -536,7 +535,8 @@
     106.16,
     106.11,
     106.37,
-    106.06
+    106.06,
+    106.236
    ]
   },
   {
@@ -666,12 +666,11 @@
    "key": "CL=F",
    "name": "WTI 유가",
    "kind": "cmdty",
-   "close": 80.93,
-   "chg": -0.36,
-   "pct": -0.44,
-   "date": "12.25 03:44",
+   "close": 80.55,
+   "chg": -0.38,
+   "pct": -0.47,
+   "date": "12.28 10:47",
    "spark": [
-    88.74,
     88.56,
     85.72,
     86.01,
@@ -700,19 +699,19 @@
     81.94,
     84.34,
     81.29,
-    80.93
+    80.93,
+    80.55
    ]
   },
   {
    "key": "GC=F",
    "name": "금",
    "kind": "cmdty",
-   "close": 3646.7,
-   "chg": 28.0999,
-   "pct": 0.78,
-   "date": "12.25 03:44",
+   "close": 3628.2,
+   "chg": -18.5,
+   "pct": -0.51,
+   "date": "12.28 10:47",
    "spark": [
-    3885.3,
     3886.3,
     3853.0,
     3864.2,
@@ -741,20 +740,19 @@
     3635.8999,
     3607.3,
     3618.6001,
-    3646.7
+    3646.7,
+    3628.2
    ]
   },
   {
    "key": "BTC-USD",
    "name": "비트코인",
    "kind": "crypto",
-   "close": 50383.4883,
-   "chg": 1195.9922,
-   "pct": 2.43,
-   "date": "12.25 21:32",
+   "close": 48800.3398,
+   "chg": -497.3047,
+   "pct": -1.01,
+   "date": "12.28 10:57",
    "spark": [
-    60494.7109,
-    59866.3711,
     59321.4219,
     59959.4844,
     59535.6602,
@@ -782,7 +780,9 @@
     47983.5195,
     46998.7852,
     49187.4961,
-    50383.4883
+    49856.1289,
+    49297.6445,
+    48800.3398
    ]
   }
  ],
@@ -1204,8 +1204,715 @@
   "date": "2026-12-24",
   "closed": true
  },
- "yahoo_at": "2026-12-25 21:32",
+ "yahoo_at": "2026-12-28 10:57",
  "reports": [
+  {
+   "cat": "기업",
+   "title": "부체계로의 명확한 중장기 방향성",
+   "broker": "교보증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/company/98931",
+   "pdf": "https://stock.pstatic.net/stock-research/company/62/20261228_company_598419000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98931",
+   "stock": "RF시스템즈",
+   "code": "474610",
+   "opinion": "",
+   "method": "",
+   "why": "",
+   "sum": [
+    "방산 레이다·안테나 부품을 공급하며 3Q26 누적 수주잔고는 1,036억원으로 전년 대비 약 1.5배",
+    "교보증권는 안테나 단품에서 모듈·부체계로 사업이 커지면 공급 단가가 크게 오를 것으로 봄",
+    "2027년 매출 706억원(+46.6%), 영업이익 117억원(+66.9%, OPM 16.6%)을 추정",
+    "중동 추가 수주와 대형 수주 예정으로 내년에도 수주 기반 성장이 이어질 것으로 기대"
+   ],
+   "val": []
+  },
+  {
+   "cat": "기업",
+   "title": "중장기 원전 정비 확대, 실적 턴어라운드 시작",
+   "broker": "대신증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/company/98930",
+   "pdf": "https://stock.pstatic.net/stock-research/company/15/20261228_company_783471000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98930",
+   "stock": "한전KPS",
+   "code": "051600",
+   "goal": "49000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "실적보단 밸류에이션 매력도 부각이 중요할 27년",
+   "broker": "한화투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/company/98929",
+   "pdf": "https://stock.pstatic.net/stock-research/company/16/20261228_company_893369000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98929",
+   "stock": "현대차",
+   "code": "005380",
+   "goal": "490000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "멀티플 반전 요소를 기다리는 27년",
+   "broker": "한화투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/company/98928",
+   "pdf": "https://stock.pstatic.net/stock-research/company/16/20261228_company_88867000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98928",
+   "stock": "기아",
+   "code": "000270",
+   "goal": "180000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "무난한 실적. 미중 갈등 예의주시 필요",
+   "broker": "하나증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/company/98927",
+   "pdf": "https://stock.pstatic.net/stock-research/company/57/20261228_company_900961000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98927",
+   "stock": "SK하이닉스",
+   "code": "000660",
+   "goal": "2800000",
+   "opinion": "",
+   "sum": [
+    "하나증권은 4Q26 매출 124조원, 영업이익 99조원을 전망하며 기존 전망치를 소폭 하향함",
+    "B2C 수요 부진과 연말 재고조정으로 DRAM·NAND 출하가 예상보다 낮을 것으로 봄",
+    "2027년 메모리 가격과 출하 가정은 유지하며 매출 556조원, 영업이익 449조원을 예상함",
+    "미중 반도체 갈등으로 중국 CSP 투자 제약이 있으나 자사주 매입 기대는 유효하다고 봄"
+   ],
+   "val": []
+  },
+  {
+   "cat": "기업",
+   "title": "4Q26 Pre: 호실적 예상, 주가는 낙폭 과대",
+   "broker": "하나증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/company/98926",
+   "pdf": "https://stock.pstatic.net/stock-research/company/57/20261228_company_560236000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98926",
+   "stock": "농심",
+   "code": "004370",
+   "goal": "540000",
+   "opinion": "",
+   "method": "",
+   "why": "",
+   "sum": [
+    "4분기 연결 매출 9,433억원(YoY 6.9%), 영업이익 454억원(YoY 36.0%)으로 시장 기대를 소폭 상회할 전망",
+    "국내 라면 판가 인상과 신제품 효과, 미주·중국의 물량 성장이 실적을 견인한 것으로 파악",
+    "녹산 신공장 가동으로 내년 수출 확대 기대, 특히 유럽 침투가 주요 변수",
+    "하나증권은 최근 주가 하락으로 밸류에이션 매력이 높아졌다고 보고 BUY 유지"
+   ],
+   "val": [
+    "현재주가 346,000원은 12개월 Fwd PER 10배 수준, 목표주가는 540,000원(상승여력 약 56%)",
+    "2026F·2027F PBR은 각각 0.70배·0.66배로 제시됨"
+   ]
+  },
+  {
+   "cat": "기업",
+   "title": "타이밍보다는 밸류에이션으로 접근",
+   "broker": "iM증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/company/98925",
+   "pdf": "https://stock.pstatic.net/stock-research/company/61/20261228_company_915608000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98925",
+   "stock": "삼성전자",
+   "code": "005930",
+   "goal": "290000",
+   "opinion": "",
+   "method": "PBR",
+   "why": "반도체는 업황 사이클에 따라 이익 변동이 커서 단기 이익보다 자산가치 기준 PBR이 안정적인 지표로 쓰인다고 봄 (일반적 설명)",
+   "sum": [
+    "iM증권은 목표주가를 29만원으로 낮추면서도 현 주가의 리스크 대비 리턴은 크다고 봄",
+    "반등 타이밍보다 이미 반영된 비관론의 정도와 밸류에이션에 주목해야 한다고 봄",
+    "DRAM 판가가 크게 떨어져도 영업이익률이 높아 실적 하단이 지지된다고 봄",
+    "28년 영업이익 전망은 599조원으로 낮췄으나 시장 기대치는 여전히 크게 상회한다고 봄"
+   ],
+   "val": [
+    "'27년 BPS 153,043원에 역사적 평균 PBR +1SD인 1.9배를 적용해 목표주가 29만원 산출",
+    "현 주가 183,700원 기준 상승여력 57.9%, 평균 PBR 1.5배 회귀만 가정해도 25%"
+   ]
+  },
+  {
+   "cat": "기업",
+   "title": "높아지는 이익, 낮아지는 눈높이",
+   "broker": "유진투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/company/98924",
+   "pdf": "https://stock.pstatic.net/stock-research/company/63/20261228_company_474014000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98924",
+   "stock": "티씨케이",
+   "code": "064760",
+   "goal": "250000",
+   "opinion": ""
+  },
+  {
+   "cat": "기업",
+   "title": "세 자릿수 이익 체력",
+   "broker": "신한투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/company/98923",
+   "pdf": "https://stock.pstatic.net/stock-research/company/21/20261228_company_962354000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98923",
+   "stock": "LIG아큐버",
+   "code": "073490",
+   "opinion": "",
+   "method": "",
+   "why": "",
+   "sum": [
+    "신한투자증권은 투자의견 없이(Not Rated) 2026년 영업이익 183억원 흑자전환을 전망함",
+    "빅데이터(LG유플러스 5G SA 투자)와 자회사 Auto 반도체 공급이 2027년까지 외형 성장을 이끌 것으로 봄",
+    "스페이스X 향 직납 기회는 추정치에 넣지 않았으며, 2027년 초 미팅 결과가 핵심 변수라고 봄",
+    "주가는 1개월 수익률 50%대로 스페이스X 내러티브가 주도하고 있다고 평가함"
+   ],
+   "val": [
+    "목표주가는 제시하지 않음. 현재주가 53,000원 기준 2026F PER 28.0배, 2027F PER 20.8배, PBR 2.2배·2.0배",
+    "2027년 PER 21배까지 상승했다고 보며, 5G 업황 개선이나 스페이스X 추가 매출 시 실적과 멀티플 상향 여지 언급"
+   ]
+  },
+  {
+   "cat": "기업",
+   "title": "AI 시험부정방지가 가세하는 2027년",
+   "broker": "신한투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/company/98922",
+   "pdf": "https://stock.pstatic.net/stock-research/company/21/20261228_company_649304000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98922",
+   "stock": "지슨",
+   "code": "446840",
+   "opinion": "",
+   "method": "",
+   "why": "",
+   "sum": [
+    "신한투자증권은 2027년을 본업 바닥 탈출과 시험부정방지 신규 매출이 더해지는 국면으로 봄",
+    "2027년 본업 매출은 전년 대비 91.8% 증가한 196억원으로 추정, 화장실 점검 의무화가 주요 요인",
+    "AI 시험부정 탐지 시장은 연 203억원 규모로 보고, 2027년 침투율 20%(매출 40억원) 가정",
+    "2027년 흑자전환(영업이익 46억원) 전망, 리포트 투자의견은 Not Rated"
+   ],
+   "val": [
+    "목표주가·상승여력은 제시되지 않음(Not Rated). 현재주가 3,055원(12/24) 기준 2027F PER 7.6배, 2028F 3.9배",
+    "2027F·2028F PBR 4.4배·2.1배, EV/EBITDA 7.4배·3.6배 수준"
+   ]
+  },
+  {
+   "cat": "기업",
+   "title": "신제품 출시에 따른 업그레이드 수요 기대",
+   "broker": "IBK투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/company/98921",
+   "pdf": "https://stock.pstatic.net/stock-research/company/40/20261228_company_111032000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98921",
+   "stock": "파라택시스이더리움",
+   "code": "290560",
+   "opinion": "",
+   "method": "",
+   "why": "",
+   "sum": [
+    "DB 접근제어·암호화 솔루션을 공급하는 2005년 설립 보안 기업으로, 공공·금융기관이 주요 고객임",
+    "IBK투자증권은 2026년 매출 153억원(+9%)을 예상하고, 2027년 20% 이상 성장을 목표로 한다고 봄",
+    "2027년 상반기 출시 예정인 'DB 접근제어 페트라 5'와 양자내성암호 탑재가 업그레이드 수요를 이끌 것으로 봄",
+    "투자의견은 Not Rated이며 목표주가는 0원으로, 이더리움 보유분의 수익화 시점과 규모는 미정임"
+   ],
+   "val": []
+  },
+  {
+   "cat": "기업",
+   "title": "개선되는 OPM과 본격화되는 리투오 증설",
+   "broker": "한국IR협의회",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/company/98920",
+   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261228_company_483459000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98920",
+   "stock": "엘앤씨바이오",
+   "code": "290650",
+   "opinion": "",
+   "method": "",
+   "why": "",
+   "sum": [
+    "리투오 매출 확대로 2026년 3분기 누적 OPM이 22.7%로 올라 2027년 목표치에 근접함",
+    "해외 매출 비중은 5.8%로 목표에 못 미쳐 2027년 15%, 2030년 38%로 목표를 낮춤",
+    "리투오 연간 생산능력은 성남공장 증설로 2027년 225만개로 늘어나며, 화성 신공장은 2029년 하반기 준공 예정",
+    "한국IR협의회는 리투오 중심의 수익성 개선이 기업가치 제고 목표 달성으로 이어질 것으로 봄"
+   ],
+   "val": [
+    "2022년 이후 PBR 밴드 1.3x~13.3x에서 형성됐고, 2026년 추정 기준 현재 PBR 2.4x로 밴드 하단에 위치",
+    "리포트에 목표주가와 그 산정 방식은 명시되지 않았으며, 2026F EV/EBITDA 22.9x, PSR 6.9x가 제시됨"
+   ]
+  },
+  {
+   "cat": "기업",
+   "title": "발전 부문 성장 본격화",
+   "broker": "IBK투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/company/98919",
+   "pdf": "https://stock.pstatic.net/stock-research/company/40/20261228_company_143650000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98919",
+   "stock": "삼미금속",
+   "code": "012210",
+   "opinion": "",
+   "method": "",
+   "why": "",
+   "sum": [
+    "3분기 매출·영업이익은 환율 하락과 2분기 기저 부담으로 전분기보다 감소",
+    "선박엔진 부문은 신규 커넥팅로드 판매와 부품 수주 증가로 견조한 흐름",
+    "발전 부문 수주잔고는 전년 말 대비 3.4배로 늘어 4분기 매출 본격화 전망",
+    "IBK투자증권은 신규 공장과 데이터센터 전력 시장 진출을 중장기 성장동력으로 봄"
+   ],
+   "val": [
+    "IBK투자증권은 Not Rated로 목표주가(0원)를 산정하지 않았음",
+    "2025년 PER 137.5배, PBR 2.5배, EV/EBITDA 35.2배로 2024년보다 높아짐"
+   ]
+  },
+  {
+   "cat": "산업",
+   "title": "Re-NEWable Weekly [12월 5주차]",
+   "broker": "교보증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47682",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/62/20261228_industry_958039000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47682",
+   "sector": "energy",
+   "method": "",
+   "why": "",
+   "sum": [
+    "테슬라가 12개월 내 태양광 양산 개시를 언급해, 미국 태양광 생산 시점이 당초보다 앞당겨질 전망",
+    "SpaceX 애리조나 데이터센터는 전력공급계약 승인 시점이 착공 일정의 변수로 떠오름",
+    "국내 4월 지역별 전력가격제(LMP) 도입을 두고 정부와 발전업계의 이견이 커지는 상황",
+    "발전업계는 법적 대응을 검토 중이며, 교보증권은 기존 발전사 경과조치 여부가 핵심 쟁점이라고 봄"
+   ],
+   "val": []
+  },
+  {
+   "cat": "산업",
+   "title": "연말 수주 성과 점검",
+   "broker": "대신증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47681",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/15/20261228_industry_670158000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47681",
+   "sector": "construction",
+   "method": "",
+   "why": "",
+   "sum": [
+    "2026년 상위 10대 건설사 도시정비사업 수주액이 69.2조 원으로 역대 최대치를 기록함",
+    "해외 LNG 본계약과 국내 AI 인프라·첨단산업 공사 수주로 성과가 가시화됨",
+    "수주는 서울·수도권에 집중됐고, 매출 반영까지는 시차가 있어 수익성 확인이 필요함",
+    "대신증권은 건설업종을 비중확대로 보고 2027년 실적 개선세가 이어질 것으로 봄"
+   ],
+   "val": []
+  },
+  {
+   "cat": "산업",
+   "title": "12차 전기본의 원전 증설 규 모 서프라이즈 기대",
+   "broker": "대신증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47680",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/15/20261228_industry_563832000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47680",
+   "sector": "utilities",
+   "method": "",
+   "why": "",
+   "sum": [
+    "정부 공론화위, 2040년 원전 비중 30~50% 권고… 12차 전기본 실무안은 2027년 1월 발표 예정",
+    "AIDC 조정 후에도 2040년 전력수요 820TWh로, 원전 비중 35.2% 시 12차 신규 원전 약 9.8GW 필요",
+    "대신증권은 12차 전기본에서 기존 예상(3.5GW)을 넘는 원전 증설 발표 가능성이 있다고 봄",
+    "대신증권은 원전 Top picks로 두산에너빌리티, 한전기술을 유지하고 웨스팅하우스 발주 본격화를 기대"
+   ],
+   "val": []
+  },
+  {
+   "cat": "산업",
+   "title": "디지털 자산Daily",
+   "broker": "유안타증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47679",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/18/20261228_industry_59501000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47679",
+   "sector": "etc",
+   "method": "",
+   "why": "",
+   "sum": [
+    "비트코인이 연휴 후 $49,463으로 약 4.7% 반등했으나 월초 대비로는 여전히 하락",
+    "현물 ETF 12/24 순유입 전환과 CME 베이시스 정상화로 수요 일부가 확인됨",
+    "온체인 밸류는 정상화됐지만 장기 보유 물량 출회와 긴축 기조는 변수로 남음",
+    "유안타증권은 단기·중기 중립, 장기 강세를 유지하며 3월 FOMC 전 추가 확인 필요로 봄"
+   ],
+   "val": []
+  },
+  {
+   "cat": "산업",
+   "title": "신한 운송 Weekly T.M.I; CJ대한통운 CID 후기, 물류 자동화의 경제성에 주목",
+   "broker": "신한투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47678",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47678",
+   "sector": "airTransportation"
+  },
+  {
+   "cat": "산업",
+   "title": "뉴럴링크 허가용 임상 첫 환자 이식 완료",
+   "broker": "유진투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47677",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/63/20261228_industry_344463000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47677",
+   "sector": "etc",
+   "method": "",
+   "why": "",
+   "sum": [
+    "뉴럴링크가 생각만으로 기기를 조작하는 BCI 텔레파시의 허가용 임상 첫 환자 이식을 완료함",
+    "루게릭병 환자 20명 대상 확증 임상으로 2028년 12월 1차 평가, 2029년 12월 전체 종료 예정",
+    "유진투자증권은 2029년 텔레파시 허가 목표를 실현 가능한 수준으로 봄",
+    "시각 복원 기기 블라인드사이트도 첫 인체 이식 준비를 마치고 FDA 임상 개시 승인을 기다리는 중"
+   ],
+   "val": []
+  },
+  {
+   "cat": "산업",
+   "title": "27년 완성차 주가는 실적보다 멀티플이 중요",
+   "broker": "한화투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47676",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261228_industry_729418000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47676",
+   "sector": "automobile",
+   "method": "",
+   "why": "",
+   "sum": [
+    "한화투자증권은 4Q26 현대차·기아 합산 영업이익이 시장 기대치를 밑돌 것으로 봄",
+    "고원가 원자재 투입과 원화 강세에 따른 환율 영향이 4분기 수익성을 압박할 것으로 봄",
+    "'27년 상반기까지 수익성 저점이 이어지고 하반기부터 점진적으로 회복될 것으로 봄",
+    "'27년 주가는 실적보다 SDV·로봇 등 미래 사업 모멘텀에 따라 움직일 것으로 봄"
+   ],
+   "val": []
+  },
+  {
+   "cat": "산업",
+   "title": "천천히 강렬하게",
+   "broker": "한화투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47675",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261228_industry_467434000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47675",
+   "sector": "etc",
+   "method": "",
+   "why": "",
+   "sum": [
+    "한화투자증권은 2027년 Big4 신인 6팀의 데뷔 집중이 업종 재평가로 이어질 것으로 봄",
+    "코르티스와 캣츠아이의 성과는 운보다 육성·흥행·수익화를 잇는 시스템의 결과라고 봄",
+    "중소형사는 소수 IP에 의존해 비용 구조가 취약하고 실적 지속성이 떨어진다고 봄",
+    "개별 히트를 반복 이익과 다음 신인 투자로 잇는 시스템에 프리미엄이 붙어야 한다고 봄"
+   ],
+   "val": []
+  },
+  {
+   "cat": "산업",
+   "title": "네이버-두나무, 꼬여버린 승부수",
+   "broker": "유진투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47674",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/63/20261228_industry_663860000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47674",
+   "sector": "internetPortal",
+   "method": "",
+   "why": "",
+   "sum": [
+    "거래종결이 2027년 3월로 약 9개월 밀렸고, 공정위 결론은 네 차례 보류됨",
+    "선행조건 중 완료된 것은 없고, 주총은 2027년 2분기 이후로 미뤄질 전망이라고 유진투자증권은 봄",
+    "두나무 장외가는 교환가보다 69% 낮아 지배구조와 사업 제약에 대한 불확실성이 반영된 것으로 봄",
+    "거래소와 결제사의 사업 경계는 기업결합 성사와 무관하게 계속 허물어질 것으로 예상"
+   ],
+   "val": []
+  },
+  {
+   "cat": "산업",
+   "title": "[디지털자산] 디지털자산 Weekly 2026.12.24",
+   "broker": "한화투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47673",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261228_industry_254616000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47673",
+   "sector": "etc",
+   "method": "",
+   "why": "",
+   "sum": [
+    "Kraken 모회사 Payward가 비상장주식 토큰 xPO의 첫 발행사로 Virgo와 Abra를 선정함",
+    "美 재무부가 지니어스법상 주정부 스테이블코인 감독의 연방 동등성 기준을 확정함",
+    "정부는 2027년 디지털자산법 제정과 국경 간 스테이블코인 송금을 위한 외국환거래법 개정을 추진함",
+    "한화투자증권은 비상장주식 토큰화로 투자 접근성이 좋아지나 투자자 보호와 규제 정비가 과제라고 봄"
+   ],
+   "val": []
+  },
+  {
+   "cat": "산업",
+   "title": "신한 플랫폼팀 Weekly; 돈이 되는 오지랖(12월 4주차)",
+   "broker": "신한투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47672",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47672",
+   "sector": "media"
+  },
+  {
+   "cat": "산업",
+   "title": "연초 수급 상황에 대한 기대",
+   "broker": "하나증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47671",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261228_industry_88557000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47671",
+   "sector": "semiconductor",
+   "method": "",
+   "why": "",
+   "sum": [
+    "하나증권은 12월 20일까지 메모리 수출이 전년 대비 333% 증가해 견조하다고 봄",
+    "하나증권은 B2C 수요 약세는 예견된 것이라 업황 전망을 바꿀 필요는 없다고 봄",
+    "하나증권은 중국 CSP 주문 둔화를 주시하되 악재는 주가에 상당 부분 반영됐다고 봄",
+    "하나증권은 연초 글로벌 펀드 설정과 주주환원 기대 속 저가 매집 전략이 유효하다고 봄"
+   ],
+   "val": []
+  },
+  {
+   "cat": "산업",
+   "title": "안녕하세요 위클리에요(로봇/방산/조선/항공/해운) - 2026/12/21~2026/12/27",
+   "broker": "유진투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47670",
+   "pdf": "https://stock.pstatic.net/stock-research/industry/63/20261228_industry_226786000.pdf",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47670",
+   "sector": "etc",
+   "method": "",
+   "why": "",
+   "sum": [
+    "로봇: CES 2027을 앞두고 삼성·LG·현대차그룹이 휴머노이드 등 신제품을 공개할 예정",
+    "방산: 12월 국내 양산·개발 계약 약 2조원, 유진투자증권은 내수가 수출 공백을 메우는 구간으로 봄",
+    "조선: 2026년 조선 3사 누적 수주 479억달러, 한화오션은 2년 연속 100억달러 돌파",
+    "항공·해운: 인천공항 국제선 세계 2위 전망, SCFI는 5주 연속 상승해 3,800선 돌파"
+   ],
+   "val": []
+  },
+  {
+   "cat": "산업",
+   "title": "한국 철강 수출, 대미 호조에도 내년 환경 녹록지 않아",
+   "broker": "하나증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47669",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47669",
+   "sector": "steelMetal"
+  },
+  {
+   "cat": "산업",
+   "title": "2027년 고무 부족 가능성에 대비",
+   "broker": "하나증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/industry/47668",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47668",
+   "sector": "energy"
+  },
+  {
+   "cat": "시황",
+   "title": "급등 후 조정, 저점은 상승",
+   "broker": "대신증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/daily/38633",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38633"
+  },
+  {
+   "cat": "시황",
+   "title": "지수와의 격차를 다시 좁히는 중",
+   "broker": "대신증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/daily/38632",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38632"
+  },
+  {
+   "cat": "시황",
+   "title": "유안타 AI 미국 주식시장 주간 시황 (26.12.28)",
+   "broker": "유안타증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/daily/38631",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38631"
+  },
+  {
+   "cat": "시황",
+   "title": "국내주식 마감 시황 (26.12.24) - 대외 불확실성 완화, 기관 매수가 KOSPI 지지",
+   "broker": "유안타증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/daily/38630",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38630"
+  },
+  {
+   "cat": "시황",
+   "title": "[IBKS Daily] Morning Brief(261228)",
+   "broker": "IBK투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/daily/38629",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38629"
+  },
+  {
+   "cat": "시황",
+   "title": "Daily Market Digest (12월 28일)",
+   "broker": "신한투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/daily/38628",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38628"
+  },
+  {
+   "cat": "시황",
+   "title": "Daily 신한생각 (12월 28일)",
+   "broker": "신한투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/daily/38627",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38627"
+  },
+  {
+   "cat": "시황",
+   "title": "SK증권 아침에 슥_2026.12.28",
+   "broker": "SK증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/daily/38626",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38626"
+  },
+  {
+   "cat": "시황",
+   "title": "12/28 KB 리서치 모닝코멘트",
+   "broker": "KB증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/daily/38625",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38625"
+  },
+  {
+   "cat": "시황",
+   "title": "주간 증시 브리핑",
+   "broker": "유진투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/daily/38624",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38624"
+  },
+  {
+   "cat": "시황",
+   "title": "국내 주식 마감 시황 - 조용히 맞이하는 연말(12월 24일)",
+   "broker": "신한투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/daily/38623",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38623"
+  },
+  {
+   "cat": "시황",
+   "title": "12/24 KB 리서치 장마감코멘트",
+   "broker": "KB증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/daily/38622",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38622"
+  },
+  {
+   "cat": "투자정보",
+   "title": "배당락은 숫자일 뿐, 순환매에 대비할 때",
+   "broker": "한국투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/invest/41259",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41259"
+  },
+  {
+   "cat": "투자정보",
+   "title": "투자 유망 주식/ETF/펀드",
+   "broker": "대신증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/invest/41258",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41258"
+  },
+  {
+   "cat": "투자정보",
+   "title": "[펀드 플로우 Weekly] 지수 정기변경 마무리 국면, 주식형 펀드 순유입 지속",
+   "broker": "유안타증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/invest/41257",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41257"
+  },
+  {
+   "cat": "투자정보",
+   "title": "미·중 무역갈등 완화와 제한적인 Macro 부담, KOSPI 반등 지속",
+   "broker": "대신증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/invest/41256",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41256"
+  },
+  {
+   "cat": "투자정보",
+   "title": "아듀 2026! 새해를 준비할 마지막 3거래일 배당락은 매수 기회일까?",
+   "broker": "대신증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/invest/41255",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41255"
+  },
+  {
+   "cat": "투자정보",
+   "title": "Kiwoom ETF Weekly (12/28)",
+   "broker": "키움증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/invest/41254",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41254"
+  },
+  {
+   "cat": "투자정보",
+   "title": "[IBKS Daily] Start with IBKS(2026.12.28) 산타 랠리 기대감 속 증시 강세",
+   "broker": "IBK투자증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/invest/41253",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41253"
+  },
+  {
+   "cat": "투자정보",
+   "title": "[Quant Comment] 국내외 주간 이익 동향 체크",
+   "broker": "하나증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/invest/41252",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41252"
+  },
+  {
+   "cat": "투자정보",
+   "title": "화수분전략",
+   "broker": "하나증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/invest/41251",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41251"
+  },
+  {
+   "cat": "투자정보",
+   "title": "[Hana China Weekly] 화웨이와 CXMT 공급 확대가 더 시급해진 상황",
+   "broker": "하나증권",
+   "date": "2026-12-28",
+   "url": "https://stock.naver.com/research/invest/41250",
+   "pdf": "",
+   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41250"
+  },
   {
    "cat": "기업",
    "title": "성장기반 확대 가능성 주목",
@@ -1590,266 +2297,6 @@
    "why": ""
   },
   {
-   "cat": "기업",
-   "title": "본격화되는 사업모델 전환",
-   "broker": "한국IR협의회",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/company/98901",
-   "pdf": "https://stock.pstatic.net/stock-research/company/74/20261224_company_317801000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98901",
-   "stock": "애니플러스",
-   "code": "310200",
-   "sum": [
-    "국내 일본 신작 애니 판권시장 점유율 약 70%의 IP 기업",
-    "라프텔 중심 B2C 수직계열화와 글로벌 IP 사업자 전환을 추진 중",
-    "한국IR협의회는 전환 전략이 매출 증가와 이익 개선으로 이어져야 리레이팅이 가능하다고 봄",
-    "2026년 매출 1,252억원(-16.7%), 영업이익 108억원(-52.5%) 전망"
-   ],
-   "val": [
-    "한국IR협의회는 2026년 예상 PBR 1.1배, PSR 1.0배가 역사적 하단이라고 봄",
-    "2026F PER 34.2배, EV/EBITDA 3.6배이며 목표주가와 상승여력은 제시되지 않음"
-   ],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "기업",
-   "title": "선제적 투자가 결실을 맺는 2028년",
-   "broker": "IBK투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/company/98900",
-   "pdf": "https://stock.pstatic.net/stock-research/company/40/20261224_company_548256000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98900",
-   "stock": "한중엔시에스",
-   "code": "107640",
-   "sum": [
-    "IBK투자증권는 고객사의 ESS 사업 확대로 구조적 외형 성장이 가능하다고 봄",
-    "AI 데이터센터용 UPS 랙 단위 시스템 공급으로 성장 동력 다변화를 기대함",
-    "미국 인디애나 공장은 2028년 2분기부터 본격 양산 매출이 발생할 전망임",
-    "초기 고정비 부담으로 수익성 개선은 제한적이나 2028년 연간 흑자 전환을 예상함"
-   ],
-   "val": [
-    "목표주가는 제시되지 않았으며 투자의견은 Not Rated임",
-    "표 기준 2025년 PER 61.3배, PBR 4.2배로 기재됨"
-   ],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "기업",
-   "title": "쿼츠의 성장판은 열려있다",
-   "broker": "IBK투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/company/98899",
-   "pdf": "https://stock.pstatic.net/stock-research/company/40/20261224_company_509730000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98899",
-   "stock": "원익QnC",
-   "code": "074600",
-   "sum": [
-    "IBK투자증권는 원익QnC를 쿼츠웨어 글로벌 1위 업체로 보고 신규 매수 의견을 냄",
-    "HBM 고사양화와 TSV 증가로 식각·증착 공정의 소모성 쿼츠웨어 수요가 늘어날 것으로 봄",
-    "식각용 설비 증설로 2027년 매출 1조 2,071억원, 영업이익 1,740억원을 전망",
-    "세라믹·세정 등 전 사업부의 증설로 중장기 외형 성장이 기대된다고 봄"
-   ],
-   "goal": "34000",
-   "val": [
-    "목표주가 34,000원으로 현재가 24,000원 대비 약 42% 상승여력. 산정 방식은 발췌문에 없음",
-    "현재가 기준 PER은 2026F 8.4배, 2027F 6.6배, PBR은 2026F 1.2배 수준"
-   ],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "기업",
-   "title": "기술력에 수익을 더해야 할 시간",
-   "broker": "미래에셋증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/company/98898",
-   "pdf": "https://stock.pstatic.net/stock-research/company/56/20261224_company_367767000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98898",
-   "stock": "리가켐바이오",
-   "code": "141080",
-   "goal": "170000",
-   "opinion": ""
-  },
-  {
-   "cat": "산업",
-   "title": "항상 엔진을 켜둘게",
-   "broker": "대신증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/industry/47656",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/15/20261224_industry_255086000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47656",
-   "sector": "etc",
-   "sum": [
-    "2026년 1~11월 글로벌 신조 발주가 척수와 GT 모두 늘고 선박이 대형화되어 엔진 수요가 확대될 것으로 대신증권은 봄",
-    "환경규제로 LNG 등 DF 엔진 채택이 늘어 엔진사의 판가와 수익성 개선이 기대된다고 봄",
-    "AI 데이터센터의 자체 발전 수요가 중속 가스엔진의 새로운 성장동력이 될 것으로 봄",
-    "중국향 수주 확대와 저속엔진 증설을 바탕으로 한화엔진을 Top-Pick으로 제시"
-   ],
-   "val": [
-    "한화엔진 목표주가 46,000원(Buy)을 제시하며, 리포트는 HD현대마린엔진 60,000원, STX엔진 24,000원도 제시",
-    "엔진 3사 합산 기준 2026F PER 10.5배·PBR 2.1배, 2027F PER 7.6배로 추정(원문 수치)"
-   ],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "산업",
-   "title": "[IBKS Daily] 인터넷/게임",
-   "broker": "IBK투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/industry/47655",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/40/20261224_industry_63447000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47655",
-   "sector": "internetPortal",
-   "sum": [
-    "코스피는 1.0%, 코스닥은 0.5% 하락해 1일 기준 엇갈린 흐름을 보였습니다.",
-    "게임주는 시프트업(+5.8%), 넷마블(+2.9%), NC(+2.8%) 등이 상대적으로 강세였습니다.",
-    "카카오엔터는 웹툰·웹소설 사업을 물적분할해 카카오픽코마에 넘기고, 3월 1일 분할할 예정입니다.",
-    "AI 에이전트 스타트업 피클은 약 1,000억 원을 추가 투자 유치했고, 국내 MAU가 100만 명에 달합니다."
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "산업",
-   "title": "해약환급금준비금, 구조적 할인 요인 완화 기대",
-   "broker": "하나증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/industry/47654",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261224_industry_163864000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47654",
-   "sector": "insurance",
-   "sum": [
-    "금융당국이 12/28 해약환급금준비금 제도 개선안 발표를 검토 중이라는 언론 보도가 있음",
-    "음(-)의 보험부채를 0으로 보고 변액보험을 제외하면 준비금 부담이 크게 줄어듦",
-    "하나증권은 배당 여력 확대로 업종 밸류에이션 할인이 해소될 것으로 보고 긍정적으로 평가함",
-    "무배당 보험사의 배당 재개 시점은 당초 예상보다 앞당겨질 것으로 전망함"
-   ],
-   "val": [
-    "하나증권은 현대해상(TP 57,000원), 한화손보(10,500원), 한화생명(6,000원)을 BUY로 제시함",
-    "12/23 기준 KRX 보험 P/B 0.48배, 한화생명 P/B 0.21배로 낮은 수준임"
-   ],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "산업",
-   "title": "요금인하 2.5조원은 여전히 크다",
-   "broker": "하나증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/industry/47653",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/57/20261224_industry_86591000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47653",
-   "sector": "utilities",
-   "sum": [
-    "정부가 2027년 4월부터 비수도권 산업용 전기요금을 평균 9원/kWh 인하하는 방안을 추진하며, 한전 매출은 약 2.5조원 줄어들 전망",
-    "하나증권은 2027년 한전 실적 추정에 매출 감소가 아직 덜 반영돼 컨센서스가 순차적으로 하향될 것으로 봄",
-    "연료비조정단가 상·하한을 ±10원으로 넓히면 연 2.5조원의 이익 개선이 가능하지만, 인하와 인상이 동시에 진행될 가능성은 낮다고 봄",
-    "육상풍력 입찰 상한가격 하락과 해상풍력 발전사업허가 급감으로 신재생 사업성 악화가 이어지는 중"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "산업",
-   "title": "안녕하세요 데일리에요(로봇/방산/조선)",
-   "broker": "유진투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/industry/47652",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/63/20261224_industry_601266000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47652",
-   "sector": "etc",
-   "sum": [
-    "레인보우로보틱스 RB-Y1, 미국 FCC 조건부 승인으로 대미 수출 정상화 기대",
-    "한화시스템 필리조선소 지분 60% 매각가를 3,251억→2,221억원(-31.7%)으로 하향",
-    "유진투자증권은 매각가 하향에도 연결 제외에 따른 2027년 수익성 개선 방향은 유효하다고 봄",
-    "한국선급, HD현대와 120MW 부유식 원자력발전설비(FNPP)에 개념승인(AiP) 부여"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "산업",
-   "title": "FDA 허가에서 보험급여까지 RAPID 하게",
-   "broker": "유진투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/industry/47651",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/63/20261224_industry_471255000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47651",
-   "sector": "etc",
-   "sum": [
-    "미국 상원, 혁신의료기기 메디케어 급여 신속화(RAPID) 법안 통과",
-    "FDA 허가와 급여 사이 공백을 줄여 상업화 불확실성을 일부 낮출 전망",
-    "임상 설계 단계부터 FDA·CMS가 평가변수를 합의, 허가 후 60~90일 내 급여 결정 목표",
-    "국내 기업은 단기 영향이 제한적이나 개발 초기부터 미국 급여 전략이 필요하다고 봄"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "산업",
-   "title": "스페이스 X, 스타십 1·2단 완전 회수 성공",
-   "broker": "유진투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/industry/47650",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/63/20261224_industry_75064000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47650",
-   "sector": "etc",
-   "sum": [
-    "스페이스X 스타쉽 16차 비행에서 1단 부스터와 2단 기체를 모두 발사 타워로 회수함",
-    "궤도급 발사체로는 처음으로 1·2단 완전 회수에 성공한 사례임",
-    "2단은 스타링크 V3 위성 24기를 사출한 뒤 약 22시간 30분 만에 타워에 캐치됨",
-    "유진투자증권은 재비행 주기와 정비 비용이 상용화 속도를 결정한다고 봄"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "산업",
-   "title": "[Europe Tracker] 유럽 11월 BEV YoY +61.9%, YTD 점유율 24.2%까지 확대",
-   "broker": "IBK투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/industry/47649",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/40/20261224_industry_749958000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47649",
-   "sector": "automobile",
-   "sum": [
-    "11월 EU 신차 등록은 95.7만 대(YoY +7.8%)였고, BEV 30.6만 대(+61.9%)가 성장을 주도함",
-    "1~11월 BEV 점유율은 24.2%로 전년 대비 +7.3%p 올라 가솔린(20.3%)과의 격차가 커짐",
-    "프랑스·스페인·독일 BEV는 크게 늘었고, 이탈리아는 전년 보조금 기저 영향으로 감소함",
-    "IBK투자증권은 보조금 기반 BEV 수요 확대 속 기존 OEM과 중국 업체 간 점유율 경쟁이 심화될 것으로 봄"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "산업",
-   "title": "[Europe Tracker] 유럽 자동차 10월: BEV YoY +61.4%, YTD 점유율 23.4%로 확대",
-   "broker": "IBK투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/industry/47648",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/40/20261224_industry_179169000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47648",
-   "sector": "automobile",
-   "sum": [
-    "10월 EU 신차 등록은 93.9만대로 전년比 +2.6%, 1~10월 누적은 +5.4%",
-    "10월 BEV가 +61.4%로 시장 성장을 주도하며 판매 감소분을 상쇄함",
-    "1~10월 BEV 점유율 23.4%로 전년比 +7.0%p, 가솔린(20.8%)과의 격차 확대",
-    "IBK투자증권는 기존 유럽 OEM 점유율 축소와 중국 OEM 성장 속에서 가격 경쟁력과 전동화 신차 출시가 업체별 차별화를 가를 것으로 봄"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
    "cat": "시황",
    "title": "마켓레이더 - 연휴 앞두고 제한적 움직임(12월 24일)",
    "broker": "신한투자증권",
@@ -1898,727 +2345,6 @@
     "기관 1조원 순매수와 미래대응기금 여유자금 유입이 지수 반등과 수급 지지를 이끎",
     "건설·기계·금속 등 비반도체 업종 순환매가 이어지며 KOSPI 1.0% 상승 마감",
     "11월 PCE, 연말 배당락, 수출통제 법안 대통령 서명 여부가 주요 변수로 꼽힘"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "시황",
-   "title": "[IBKS Daily] Morning Brief(261224)",
-   "broker": "IBK투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/daily/38617",
-   "pdf": "https://stock.pstatic.net/stock-research/market/40/20261224_market_798795000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38617",
-   "sum": [
-    "코스피는 1.0% 상승한 5,223.4P, 코스닥은 0.5% 하락한 740.5P로 마감",
-    "전날 급락에 대한 반발 매수와 EU의 체코 원전 보조금 승인이 코스피 상승을 이끔",
-    "중국의 희토류 수출 통제 우려로 비중국 희토류 관련주에 매수세가 유입됨",
-    "원/달러 환율은 1,338.9원으로 소폭 하락 마감"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "시황",
-   "title": "Eugene Daily Snapshot - 밤사이 반도체에 도착한 크리스마스 선물",
-   "broker": "유진투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/daily/38616",
-   "pdf": "https://stock.pstatic.net/stock-research/market/63/20261224_market_268290000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38616",
-   "sum": [
-    "간밤 미국 증시는 반도체 반등과 미중 무역휴전 연장에 힘입어 다우·S&P500·나스닥이 동반 상승",
-    "11월 근원 PCE는 전년비 3.4%로 2023년 11월 이후 최고, 1월 금리 인상 확률은 85%로 상승",
-    "국내 코스피는 1.0% 올랐으나 체코 원전 승인 수혜주 외 반도체·2차전지는 약세",
-    "12월 들어 중소형주가 대형주보다 강세, 대중 반도체 수출통제법 서명 여부가 주요 분기점"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "시황",
-   "title": "Daily Market Digest (12월 24일)",
-   "broker": "신한투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/daily/38615",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261224_market_37880000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38615",
-   "sum": [
-    "미국은 물가 지표가 예상보다 높았지만 반도체 중심 매수로 지수가 올랐음",
-    "한국은 반도체가 혼조였으나 비반도체 종목이 받쳐 KOSPI가 1.0% 반등함",
-    "미중 무역 휴전이 내년 7월 10일까지 연장되고 이란 공격 계획 부인에 유가가 하락함",
-    "중국의 수출통제법 반발과 엔비디아 신용등급 강등 우려는 변동성 요인으로 남음"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "시황",
-   "title": "Daily 신한생각 (12월 24일)",
-   "broker": "신한투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/daily/38614",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261224_market_699714000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38614",
-   "sum": [
-    "중국 CSP가 엔비디아 AI 칩 조달 차질로 메모리 구매를 줄이며 eSSD 수요 전망이 하향됨",
-    "중국발 수요 불확실성으로 NAND 현물가가 10월 말 이후 46.8% 급락하며 관련주 변동성 확대",
-    "신한투자증권은 중국 AI Capex의 추세적 둔화보다 반도체 조달 구조의 변화로 봄",
-    "미국 ECMA(MATCH Act) 통과로 병목 장비 규제가 강화되나 단기 생산능력 위축은 제한적으로 봄"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "시황",
-   "title": "[Market Time] 미-중 무역 휴전 연장, 대중국 무역 통제 경계감은 지속",
-   "broker": "iM증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/daily/38613",
-   "pdf": "https://stock.pstatic.net/stock-research/market/61/20261224_market_727698000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38613",
-   "sum": [
-    "미·중 무역 휴전이 2027년 7월 10일까지 6개월 연장되어 당장의 관세·희토류 충돌 위험은 낮아졌다고 iM증권는 봄",
-    "대중국 반도체 수출통제 법안은 거부권 가능성이 거론되어 반도체 업종의 불확실성은 별도로 남아 있다고 봄",
-    "희토류 관련주는 중국 수출 제한 기대로 급등한 뒤 휴전 연장으로 차익실현 압력이 커질 수 있다고 봄",
-    "전일 코스피는 기관 매수로 5,200선을 회복했으나 반도체 반등은 제한되어 투자심리 회복에 시간이 필요하다고 봄"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "시황",
-   "title": "SK증권 아침에 슥_2026.12.24",
-   "broker": "SK증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/daily/38612",
-   "pdf": "https://stock.pstatic.net/stock-research/market/64/20261224_market_301660000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38612",
-   "sum": [
-    "코스피는 1.0% 상승하며 기관 매수세가 주도했고, 코스닥은 0.5% 하락 마감",
-    "미 의회의 AI 반도체·제조장비 수출 제한 법안 통과에 해외 반도체주 흐름이 엇갈림",
-    "이란 긴장 완화로 유가가 하락했고, 중국은 희토류 수출 제한 가능성이 부각됨",
-    "국내 업종은 원전·건설·금융이 강세였고 반도체 대형주는 혼조세를 보임"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "시황",
-   "title": "12/24 KB 리서치 모닝코멘트",
-   "broker": "KB증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/daily/38611",
-   "pdf": "https://stock.pstatic.net/stock-research/market/58/20261224_market_356055000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38611",
-   "sum": [
-    "트럼프 대통령이 대중 반도체 수출 규제 강화 법안에 부정적 입장을 밝히며 투자심리가 회복됨",
-    "규제 대상을 엔비디아 블랙웰 등 최첨단 칩으로 좁히고 나머지는 중국 판매를 허용해야 한다고 주장",
-    "3분기 GDP는 예상 수준이었으나 11월 근원 PCE 물가는 3년 만의 최고 수준으로 나타남",
-    "미중 무역휴전 6개월 연장 발표가 예정됐으며, KB증권은 인플레 우려의 증시 영향이 제한적이라고 봄"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "시황",
-   "title": "SK증권 Global Carbon Market Daily_261224",
-   "broker": "SK증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/daily/38610",
-   "pdf": "https://stock.pstatic.net/stock-research/market/64/20261224_market_935113000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38610",
-   "sum": [
-    "유럽 배출권(EUA)은 톤당 80유로로 보합이며 3개월간 8% 하락",
-    "국내 배출권 KAU는 1주간 8.2% 오른 톤당 32,400원",
-    "미국 RGGI는 1개월 22.1% 급락, 국제유가는 3%대 하락",
-    "유럽 천연가스(TTF)는 하루 새 5.1% 하락한 66.5유로/MWh"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "시황",
-   "title": "국내 주식 마감 시황 - 겹악재에 반도체 지지부진(12월 23일)",
-   "broker": "신한투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/daily/38609",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261224_market_756075000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38609",
-   "sum": [
-    "KOSPI는 1% 가까이 반등했지만 5,300p 부근 저항 매물에 막히며 50일선 돌파에 실패함",
-    "수출통제와 Nvidia 신용등급 강등 우려로 반도체는 혼조였고 외국인은 14일 연속 순매도함",
-    "삼성전자·SK하이닉스 시총 비중이 6월 58.9%에서 45.7%로 낮아져 반도체 주도력이 약화됨",
-    "신한투자증권은 비반도체 중심의 지지 속에서도 상승 추세 전환에는 반도체 주도력 회복이 중요하다고 봄"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "시황",
-   "title": "12/23 KB 리서치 장마감코멘트",
-   "broker": "KB증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/daily/38608",
-   "pdf": "https://stock.pstatic.net/stock-research/market/58/20261224_market_495884000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38608",
-   "sum": [
-    "코스피는 기관 순매수에 힘입어 0.97% 오른 5,223pt로 마감, 코스닥은 0.50% 하락",
-    "미 반도체 수출통제법 통과 등으로 미 증시는 하락했으나 국내 증시는 반등",
-    "외국인은 14거래일 만에 순매수로 전환했지만 매수 규모는 2,000억원대로 제한적",
-    "원전주 강세 속 유가 상승과 미 PCE 물가지수 발표가 주요 변수로 부각"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "투자정보",
-   "title": "[주간 파생시황] 2026년 12월 21일~23일",
-   "broker": "한화투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/invest/41245",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/16/20261224_invest_890031000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41245",
-   "sum": [
-    "KOSPI200 최근월물은 주간 0.98% 상승한 790.20pt로 마감, 월요일 급등 뒤 화요일 하락, 수요일 반등",
-    "현물은 기관 순매수가 지수 하방을 지지했고, 외국인과 개인은 주간 순매도, 선물은 외국인 매수 우위",
-    "베이시스 백워데이션이 이어졌고, 비차익 매도는 외국인 매도를 기관이 흡수",
-    "한화투자증권는 외국인 매도 완화와 이익수정비율 개선으로 펀더멘털 회복세가 이어진다고 봄. 다만 대외 변동성과 연말 유동성 축소를 경계하며, 785pt 지지와 81"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "투자정보",
-   "title": "금리 5%위의 산타랠리. 이익이 금리를 이길 수 있을까?",
-   "broker": "대신증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/invest/41244",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/15/20261224_invest_972618000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41244",
-   "sum": [
-    "12.16일 이후 미국 증시는 주가와 금리가 함께 오르는 반등 성격이며, 시장 내부 상승 모멘텀은 아직 약하다고 대신증권은 봄",
-    "S&P500 선행 이익수익률 5.81%가 10년물 금리 5.01%를 웃돌아, 이익이 금리 부담을 버티는 국면으로 봄",
-    "11월 PCE가 컨센서스에 부합해 금리 하락 기대가 생겼고, 미국 증시의 연말 상승 시도가 예상된다고 봄",
-    "과거 12월 상반월 3% 이상 하락 후 11번 중 10번 산타랠리가 나타났다는 통계를 근거로 듦. 12/31 FOMC 의사록이 변수"
-   ],
-   "val": []
-  },
-  {
-   "cat": "투자정보",
-   "title": "반등 시도하는 금, 그러나 여전히 제한적일 상단",
-   "broker": "대신증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/invest/41243",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/15/20261224_invest_273719000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41243",
-   "sum": [
-    "대신증권은 FED가 정책금리를 인상했고 2027년 추가 인상 가능성까지 거론된다고 봄",
-    "대신증권은 긴축 환경에도 워시 의장의 중립적 발언 덕에 금 가격이 반등을 시도한다고 평가",
-    "대신증권은 실제 정책 전환은 당장 어려워 금 가격 반등은 박스권 안에 머물 것으로 봄",
-    "대신증권은 내년 금 가격이 반등은 하되 전고점을 넘기는 어려울 것이라는 기존 견해를 유지함"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "투자정보",
-   "title": "AI 투자심리 위축 지속, 비반도체 순환매가 견인하는 KOSPI 반등",
-   "broker": "대신증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/invest/41242",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/15/20261224_invest_854373000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41242",
-   "sum": [
-    "전일 급락 뒤 반발 매수와 기관 순매수로 KOSPI는 강보합, KOSDAQ은 반도체 소부장 약세로 하락",
-    "원전·건설·희토류·금융 중심으로 비반도체 순환매가 유입되며 지수를 떠받침",
-    "외국인 매도 강도는 완화됐으나, 미국 PCE 물가 결과에 따라 박스 상단 돌파나 조정이 갈릴 전망",
-    "대신증권은 AI 투자심리 위축이 지속되는 가운데 비반도체 순환매 중심의 반등으로 봄"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "투자정보",
-   "title": "12월 기말 배당, 삼성전자 주주환원 추정 - 밸류업은 할 수 있는, 하고 싶은 기업이 할 수 있는 것",
-   "broker": "유안타증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/invest/41241",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/18/20261224_invest_320480000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41241",
-   "sum": [
-    "유안타증권은 12/31 배당 종목 중 20개가 기준일을 내년으로 옮길 것으로 봄",
-    "유안타증권은 삼성전자 기말 DPS 5,800원, 자사주 매입·소각 22.8조원을 예상",
-    "유안타증권은 24~26년 잔여 주주환원 재원을 60.3조원으로 추정",
-    "유안타증권은 삼성전자 추가배당으로 지수 기말 배당락 폭이 커질 것으로 봄"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "투자정보",
-   "title": "[EPS LIVE #242] 최근 한 달간 주가 소외 업종은 반도체, 은행, 화장품, 음식료 등",
-   "broker": "한화투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/invest/41240",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/16/20261224_invest_738995000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41240",
-   "sum": [
-    "신흥국은 SK·현대모비스 EPS 상향, 한화에어로스페이스·삼성바이오로직스 하향 등 종목별 차별화",
-    "선진국은 마이크론·도쿄일렉트론·ASML 상향, 알리안츠·액센츄어 등 보험·IT서비스 하향",
-    "국내 MSCI Korea 12MF EPS 성장률 47.3%(0.3%p 하락), PER 3.2배, KOSPI 3개월 -25.9%",
-    "4분기 영업이익 추정치 상·하향 종목과 2027년 진짜 모멘텀 보유 종목을 정리한 업종·종목 스크리닝 자료"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "투자정보",
-   "title": "[IBKS Daily] Start with IBKS(2026.12.24) 코스피, 외국인과 기관 동반 순매수에 반등",
-   "broker": "IBK투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/invest/41239",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/40/20261224_invest_387596000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41239",
-   "sum": [
-    "코스피는 전일 대비 0.97% 상승한 5,223.44P로 마감함",
-    "미래대응기금 위탁운용 개시 등 수급 개선으로 기관이 약 1조원 순매수함",
-    "공공기관 지방이전 계획에 현대건설 등 건설주가 강세를 보임",
-    "코스닥은 외국인·기관 동반 순매도로 0.50% 하락한 740.53P로 마감함"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "투자정보",
-   "title": "BDC 인사이트 vol.4",
-   "broker": "신한투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/invest/41238",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/21/20261224_invest_485033000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41238",
-   "sum": [
-    "12월 2일 국회 통과 개정 조특법으로 전용계좌 BDC 배당소득에 2029년 말까지 9% 분리과세 적용",
-    "생산적금융 ISA 투자대상에도 BDC가 포함되어 2027년 1월 1일 이후 가입분부터 혜택 적용",
-    "현재 개인이 살 수 있는 공모 BDC는 없으며, 신한투자증권은 2027년 상반기 출시를 예상함",
-    "신한투자증권은 퀀트 지표와 바텀업 분석을 결합해 4분기 BDC 투자 유망 기업 10곳을 제시함"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "투자정보",
-   "title": "중국발 반도체 노이즈의 이면",
-   "broker": "신한투자증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/invest/41237",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/21/20261224_invest_287872000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41237",
-   "sum": [
-    "중국 CSP가 엔비디아 AI 칩 조달 차질로 메모리 구매를 줄이며 장기공급계약 물량 축소를 요구했다는 보도가 나옴",
-    "신한투자증권은 이를 AI Capex의 추세적 둔화보다 반도체 조달 구조의 변화로 봄(12MF Capex 컨센서스 11월 이후 6.8% 상향)",
-    "미국 ECMA 통과로 중국의 병목 장비 확보가 제약되어 증설과 HBM·패키징에 부담이 될 전망이라고 봄",
-    "중국 전공정 장비 시장 증분의 80.4%가 로컬 장비사에 돌아갈 것으로 보고, 식각·증착 장비와 핵심 부품 선별 접근이 유효하다고 봄"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "투자정보",
-   "title": "12/24, 물가 부담에도 반도체주가 반등한 이유",
-   "broker": "키움증권",
-   "date": "2026-12-24",
-   "url": "https://stock.naver.com/research/invest/41236",
-   "pdf": "https://stock.pstatic.net/stock-research/invest/39/20261224_invest_702168000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/invest/41236",
-   "sum": [
-    "11월 PCE 물가가 예상보다 높았지만 국제유가 급락이 부담을 상쇄해 증시 영향은 제한적이었음",
-    "트럼프 대통령의 반도체 수출통제 법안 거부권 행사 기대와 미중 무역휴전 연장에 반도체주가 반등함",
-    "키움증권은 거부권 행사 여부가 불확실하고 반도체 규제 우려도 해소되지 않았다고 봄",
-    "국내 증시는 외국인 매도세 진정 속 상승 출발이 전망되나 외국인의 반도체 매수 여부가 관건임"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "기업",
-   "title": "수확의 해",
-   "broker": "대신증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/company/98897",
-   "pdf": "https://stock.pstatic.net/stock-research/company/15/20261223_company_463067000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98897",
-   "stock": "포스코인터내셔널",
-   "code": "047050",
-   "sum": [
-    "대신증권은 투자의견 매수, 6개월 목표주가 8만원으로 신규 커버리지를 개시함",
-    "호주 세넥스 증산, 미국 셰일가스, 광양 제2터미널, 인니 팜 공장이 2H26에 완공되어 2027년 처음 온기 반영될 것으로 봄",
-    "27년 영업이익 1.60조원(YoY +12%)으로, 에너지 부문이 전사 영업이익의 57%를 차지할 전망으로 봄",
-    "주주환원율 50% 이상 정책으로 DPS가 25년 1,850원에서 27년 3,200원으로 늘고, 27년 3월 자사주 처분과 최대주주 지분 매각이 재평가 촉매가 될 "
-   ],
-   "goal": "80000",
-   "val": [
-    "27E BPS 45,569원에 Target P/B 1.75배를 적용해 목표주가 8만원을 산출, 일본 종합상사 5개사 27E 평균 P/B 수준",
-    "현재 주가 기준 27E P/B 1.1배, PER 8.6배로 일본 종합상사 대비 35% 할인된 수준"
-   ],
-   "method": "PBR",
-   "why": "ROE가 25년 9.3%에서 27년 13.2%로 올라 피어 평균(13.4%)과 비슷해졌으므로, 일본 종합상사 수준의 P/B를 적용하는 것이 타당하다고 봄"
-  },
-  {
-   "cat": "기업",
-   "title": "트럼프가 샤라웃한 주식",
-   "broker": "대신증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/company/98896",
-   "pdf": "https://stock.pstatic.net/stock-research/company/15/20261223_company_454494000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98896",
-   "stock": "고려아연",
-   "code": "010130",
-   "sum": [
-    "대신증권은 희소금속이 비중국 공급망의 핵심 이익원이라고 봄",
-    "가격 조정기인 2026년에도 희소금속 GPM 70%대를 유지한 점이 강점",
-    "미국 Project Crucible은 핵심광물 공급망의 현실적 대안으로 평가",
-    "4Q26을 저점으로 2027년부터 분기별 이익이 회복될 것으로 전망"
-   ],
-   "goal": "1200000",
-   "val": [
-    "SOTP로 제련 18.4조, 희소금속 4.6조, Crucible 12.0조를 합산해 목표주가 120만원 산출",
-    "현재주가 98.2만원 기준 2027F PER 22.2배, PBR 1.7배이며 목표가 대비 상승여력 약 22%"
-   ],
-   "method": "SOTP",
-   "why": "단순 제련사가 아니라 희소금속, 미국 신규 제련소 등 성격이 다른 사업이 섞여 있어 사업부문별 특성을 반영할 수 있기 때문"
-  },
-  {
-   "cat": "기업",
-   "title": "금 기반 스테이블 코인의 꿈",
-   "broker": "대신증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/company/98895",
-   "pdf": "https://stock.pstatic.net/stock-research/company/15/20261223_company_173101000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98895",
-   "stock": "아이티센글로벌",
-   "code": "124500",
-   "sum": [
-    "웹3.0 금 유통이 매출의 90%를 차지해 금값과 거래량이 실적을 좌우함",
-    "KGLD 시범 발행·상환을 마치고 해외 거래소 상장을 우선 추진 중",
-    "27년 지배주주순이익은 265억원(-44.2%) 감소, 28년 회복을 가정함",
-    "대신증권은 KGLD 해외 상장과 실제 이익 기여 여부를 지켜봐야 한다고 봄"
-   ],
-   "val": [
-    "현재 주가 20,750원(26.12.22) 기준 PER은 26F 10.1배, 27F 18.2배, PBR은 26F 2.8배, 27F 2.4배임",
-    "투자의견과 목표주가는 N.R(미제시)이라 목표주가 산정 방식은 확인되지 않음"
-   ],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "기업",
-   "title": "AIDC를 위한 실탄은 충분",
-   "broker": "대신증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/company/98894",
-   "pdf": "https://stock.pstatic.net/stock-research/company/15/20261223_company_920910000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98894",
-   "stock": "SK텔레콤",
-   "code": "017670",
-   "sum": [
-    "대신증권은 4Q26 영업적자를 희망퇴직 비용 5.8천억원 반영에 따른 일시적 현상으로 봄",
-    "일회성 인건비를 제외하면 4Q26 영업이익은 흑자 전환할 것으로 추정",
-    "호라이즌 PE 투자와 Anthropic 지분 매각으로 약 8.4조원 현금을 확보해 AIDC 투자 여력이 커진다고 봄",
-    "26E·27E 영업이익은 1.4조원·2.4조원으로 회복되고, 배당 중심 주주환원은 유지될 전망"
-   ],
-   "goal": "110000",
-   "val": [
-    "목표주가 11만원은 26E EPS 6,940원(4Q26 일회성 인건비 제외)에 PER 13배를 적용하고 Anthropic 지분가치 5.3조원을 더해 산정",
-    "PER 13배는 최근 5년 통신업(KT, LGU+) 평균 10배 대비 30% 할증한 수준이며, 현재주가는 73,000원"
-   ],
-   "method": "PER",
-   "why": "리포트에 명시된 이유는 없음. 통신업은 이익과 배당이 안정적이어서 PER 적용이 일반적임 (일반적 설명)"
-  },
-  {
-   "cat": "기업",
-   "title": "더멘털 강화와 주주 환원 확대",
-   "broker": "DS투자증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/company/98893",
-   "pdf": "https://stock.pstatic.net/stock-research/company/66/20261223_company_938030000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98893",
-   "stock": "오리온",
-   "code": "271560",
-   "sum": [
-    "DS투자증권는 26년 10~11월 실적이 환율과 유가, 판관비 부담으로 둔화됐다고 봄",
-    "27년은 매출 3.76조원(+2%), 영업이익 6,300억원(+3%)으로 성장이 이어질 것으로 전망",
-    "CAPA 확대와 성장 채널 확장으로 외형 성장은 지속될 것으로 봄",
-    "신규 배당정책 기대, 9천억원 순현금, CAPEX 마무리로 주주환원 여력이 커진다고 봄"
-   ],
-   "goal": "180000",
-   "val": [
-    "27년 EPS 11,695원에 목표 PER 15배를 적용해 목표주가 180,000원 산출, 상승여력 55.4%",
-    "현재 주가는 27년 예상 EPS 기준 PER 9.8배로, 과거 PER(21~25년) 평균 11배와 음식료 평균 목표 배수 12배보다 낮음"
-   ],
-   "method": "PER",
-   "why": "음식료는 실적이 비교적 안정적이고 과거 PER 밴드와 업종 배수 비교가 쉬워 PER 적용이 일반적 (일반적 설명)"
-  },
-  {
-   "cat": "기업",
-   "title": "4Q26 Pre: 내년을 기대하세요",
-   "broker": "하나증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/company/98892",
-   "pdf": "https://stock.pstatic.net/stock-research/company/57/20261223_company_313571000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98892",
-   "stock": "대한항공",
-   "code": "003490",
-   "sum": [
-    "하나증권은 4분기 별도 영업이익이 3,500억원으로 전년 대비 15% 감소할 것으로 봄",
-    "2027년 통합 항공사 영업이익은 2조 3,750억원으로 53% 늘어날 것으로 봄",
-    "유가 하락과 여객 턴어라운드, 합병 시너지가 2027년 실적을 끌어올릴 것으로 봄",
-    "목표주가 45,000원(상향)과 BUY, 운송업종 Top Pick 의견을 유지함"
-   ],
-   "goal": "45000",
-   "val": [
-    "2027년 별도 실적에 P/E 14배, P/B 1.2배를 적용해 목표주가 45,000원을 산정",
-    "현재주가 29,800원 대비 상승여력 약 51%이며, 2027F 기준 PER 7.0배·PBR 0.9배 수준"
-   ],
-   "method": "PER",
-   "why": "항공사는 업황과 유가에 따라 이익 변동이 커서, 실적 회복기의 이익 체력을 반영하기 위해 이익 기준 PER을 쓰는 것이 일반적 (일반적 설명)"
-  },
-  {
-   "cat": "기업",
-   "title": "4Q26 Pre: 국내 제과 선방, 해외는 부정적 환율 부담",
-   "broker": "하나증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/company/98891",
-   "pdf": "https://stock.pstatic.net/stock-research/company/57/20261223_company_235381000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98891",
-   "stock": "롯데웰푸드",
-   "code": "280360",
-   "sum": [
-    "국내 제과는 신제품 호조로 견조한 성장이 이어질 것으로 하나증권은 봄",
-    "해외 제과는 역기저와 환율 부담으로 QoQ 둔화가 불가피할 것으로 봄",
-    "올해 연간 손익이 개선되고 2027년에도 영업이익 증가를 예상, 시장 눈높이는 다소 높아 보임",
-    "현 주가는 12개월 Fwd PER 9배로 부담이 제한적, 조정 시 매수 관점이 유효하다고 봄"
-   ],
-   "goal": "200000",
-   "val": [
-    "목표주가 20만원(BUY 유지)은 현재주가 13만7,200원 대비 높은 수준이나, 산정 방식은 원문에 명시되지 않음",
-    "현재 주가 기준 PER은 2026F 10.66배, 2027F 9.65배이며 12개월 Fwd PER은 9배 수준"
-   ],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "기업",
-   "title": "기대감 팽창 국면, 높은 PBR 형성 전망",
-   "broker": "하나증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/company/98890",
-   "pdf": "https://stock.pstatic.net/stock-research/company/57/20261223_company_698924000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98890",
-   "stock": "RFHIC",
-   "code": "218410",
-   "sum": [
-    "하나증권은 2027~2028년 미국 대규모 고주파수 경매가 사실상 확정적이라고 봄",
-    "버라이즌·스페이스X의 주파수 확대와 삼성의 RFHIC 부품 채택 가능성을 긍정적으로 봄",
-    "중국 장비 규제와 통신부품 쇼티지로 높은 멀티플 형성 가능성을 봄",
-    "투자의견 매수와 목표주가 15만원을 유지하고 주가 상승 전 선매수를 권함"
-   ],
-   "goal": "150000",
-   "val": [
-    "목표주가 15만원은 현재주가 81,100원 대비 약 85% 상승여력이나, 산정 방식과 적용 배수는 원문에 명시되지 않음",
-    "현재가 기준 PBR 2026F 5.51배·2027F 4.97배, PER 2026F 48.11배·2027F 41.01배"
-   ],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "기업",
-   "title": "Analyst Day: 성장과 주주 환원을 모두 잡는다",
-   "broker": "미래에셋증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/company/98889",
-   "pdf": "https://stock.pstatic.net/stock-research/company/56/20261223_company_469995000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/company/98889",
-   "stock": "CJ대한통운",
-   "code": "000120",
-   "sum": [
-    "2027년 영업이익 목표 5,400억원, 2026~2029년 매출·영업이익 연평균 10~15% 성장 제시",
-    "배당 기준을 연결 순이익으로 바꾸고 최소 DPS 1,000원을 둬 주주환원 예측성이 높아짐",
-    "미래에셋증권은 시산 기준 2027년 이익은 목표보다 낮지만 2029년은 가이던스 상단과 비슷하다고 봄",
-    "미래에셋증권은 기존 추정과 매수 의견을 유지하며, 택배 단가 하락과 글로벌 수익성 회복 속도를 리스크로 봄"
-   ],
-   "goal": "120000",
-   "val": [
-    "미래에셋증권은 목표주가 120,000원과 매수 의견 유지, 현재주가 68,100원 대비 상승여력 76.2%로 봄",
-    "원문에 목표주가 산정 배수는 없음. 현재주가 기준 P/E 26F 8.2배·27F 6.4배, P/B 26F 0.4배이며 시장 P/E 26F 5.0배보다 높음"
-   ],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "산업",
-   "title": "리튬: 우려는 앞섰고 남은 건 회복",
-   "broker": "한화투자증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/industry/47647",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261223_industry_646521000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47647",
-   "sector": "steelMetal",
-   "sum": [
-    "한화투자증권은 2027년 리튬 대규모 공급 과잉 우려가 과도하다고 봄",
-    "2027년 과잉 규모는 수요의 1~3%(3.2만~7.2만 톤)로 시장 전망보다 제한적이라고 추정",
-    "가격은 1분기에 약세를 보이다가 상반기 수요 회복을 확인하며 하반기로 갈수록 오를 것으로 봄",
-    "리튬 기업 주가가 28% 하락해 우려가 상당 부분 반영됐다고 보고, 비중 확대 전략이 유효하다고 봄"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "산업",
-   "title": "CES 2027에서 로봇과 함께 부각될 '자율주행'",
-   "broker": "한화투자증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/industry/47646",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/65/20261223_industry_686720000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47646",
-   "sector": "automobile",
-   "sum": [
-    "한화투자증권은 2027년 자동차 핵심 키워드로 '자율주행 상용화'를 꼽음",
-    "CES 2027 모빌리티 기조연설은 웨이모 단독으로, 스텔란티스는 재무 악화로 불참",
-    "웨이모 fleet은 2024년 2월 444대에서 2026년 6월 3,871대로 늘고 주간 호출도 2년간 10배 성장",
-    "현대차그룹은 로보택시 사업을 시작했으나 확장 계획이 불투명해 2027년이 경쟁력 판가름 시점이라고 봄"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "산업",
-   "title": "[ESG] 出애굽記 못지않은 脫저PBR記: ②환인제약",
-   "broker": "한화투자증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/industry/47645",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/16/20261223_industry_158806000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47645",
-   "sector": "etc",
-   "sum": [
-    "환인제약은 2026년 11월 저PBR 151개사에 포함됐지만 사실상 무차입 재무구조를 갖춤",
-    "정신질환 치료제 중심으로 구조적 성장이 기대되고 해외 매출도 빠르게 늘어나는 중",
-    "2026년 들어 영업이익률이 회복세이며, 한화투자증권은 수익성 개선이 뚜렷하다고 봄",
-    "잔여 지분 승계가 2027년 중 끝나면 주주환원 확대와 주가 정상화가 기대된다고 봄"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "산업",
-   "title": "디지털 자산Daily",
-   "broker": "유안타증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/industry/47644",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/18/20261223_industry_996355000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47644",
-   "sector": "etc",
-   "sum": [
-    "비트코인 하루 8% 반등은 양자내성 연구 노트 공개와 숏 청산이 겹친 결과",
-    "유안타증권은 심리는 개선됐으나 수급·펀더멘털 확인이 부족해 단기·중기 중립으로 봄",
-    "12월 현물 ETF 순유출이 이어져 실수요 복귀는 아직 확인되지 않은 상태",
-    "장기 전망은 강세로 보며, 단기로는 PCE 발표와 ETF 순유입 전환을 지켜볼 필요"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "산업",
-   "title": "통신 Weekly - SKB 인적분할 조건부 승인. SKT AIDC 사업가치 부각",
-   "broker": "유안타증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/industry/47643",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/18/20261223_industry_127939000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47643",
-   "sector": "telecommunications",
-   "sum": [
-    "지난주 통신업종은 -0.4%로 KOSPI(+3.3%)를 하회, 차익실현 매물 영향",
-    "SK브로드밴드 인적분할 조건부 승인, AIDC·해저케이블 사업은 신설 SK호라이즌으로 이관",
-    "외부 투자 3.1조 중 1.9조는 SKT 구주매각 대금, 1.2조는 데이터센터 증설 재원",
-    "유안타증권은 SKT의 AIDC·해저케이블 사업가치 재평가에 주목할 것으로 봄"
-   ],
-   "val": []
-  },
-  {
-   "cat": "산업",
-   "title": "Weekly Amazon Beauty Check",
-   "broker": "SK증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/industry/47642",
-   "pdf": "https://stock.pstatic.net/stock-research/industry/64/20261223_industry_526452000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/industry/47642",
-   "sector": "cosmetics",
-   "sum": [
-    "K뷰티 브랜드의 아마존 BSR 총점은 이번 주 2,234pt로 전주보다 269pt 올라감",
-    "medicube가 961pt(+74pt)로 주간 평균 점수 1위와 상승폭 1위를 함께 차지함",
-    "COSRX(+57pt)와 ANUA(+50pt)도 점수가 크게 올라 상승 상위권에 들어감",
-    "반면 CeraVe는 372pt로 94pt 떨어져 상위 리더 중 하락폭이 가장 큼"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "시황",
-   "title": "마켓레이더 - 반도체 노이즈에도 개선된 수급(12월 23일)",
-   "broker": "신한투자증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/daily/38607",
-   "pdf": "https://stock.pstatic.net/stock-research/market/21/20261223_market_983736000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38607",
-   "sum": [
-    "코스피는 0.7% 오른 5,209.5p로 마감, 엔비디아 신용 이슈에도 수출통제법 불확실성 속 반등",
-    "미국 신용등급 강등 우려와 중국의 반발로 반도체주는 약세, 삼성전자는 소폭 회복",
-    "외국인이 14일 만에 현물 순매수로 돌아섰고 금융투자·연기금도 지지해 수급이 개선",
-    "코스닥은 1.1% 내린 736.5p, 대형주 쏠림 속 희토류·K뷰티 등 일부 업종 순환매"
-   ],
-   "val": [],
-   "method": "",
-   "why": ""
-  },
-  {
-   "cat": "시황",
-   "title": "유안타 AI 미국 주식시장 마감 시황 (26.12.23)",
-   "broker": "유안타증권",
-   "date": "2026-12-23",
-   "url": "https://stock.naver.com/research/daily/38606",
-   "pdf": "https://stock.pstatic.net/stock-research/market/18/20261223_market_284452000.pdf",
-   "api": "https://stock.naver.com/api/stockSecurity/researches/v2/market/38606",
-   "sum": [
-    "기술주 매물로 나스닥이 -1.08%로 가장 크게 내리며 4대 지수가 동반 약세를 보임",
-    "S&P가 엔비디아 신용등급을 한 노치 낮췄고, 수출통제 위반 가능성과 조사 진행이 이유로 꼽힘",
-    "미 의회가 반도체 수출통제 강화법을 통과시켜 AMD 등 반도체주가 약세를 보임",
-    "호르무즈 해협 긴장으로 WTI가 3% 넘게 오르며 에너지 섹터가 가장 강했음"
    ],
    "val": [],
    "method": "",
