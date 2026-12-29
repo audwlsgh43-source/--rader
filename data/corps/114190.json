@@ -5,6 +5,36 @@
  "corp_code": "00100601",
  "disclosures": [
   {
+   "rcept_no": "20261229901125",
+   "date": "2026-12-29",
+   "title": "주권매매거래정지해제              (우회상장 미해당)",
+   "type": "etc",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901125",
+   "seen": ""
+  },
+  {
+   "rcept_no": "20261229901019",
+   "date": "2026-12-29",
+   "title": "주주총회소집결의              (임시주주총회)",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901019",
+   "seen": ""
+  },
+  {
+   "rcept_no": "20261229901013",
+   "date": "2026-12-29",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229901013",
+   "seen": ""
+  },
+  {
    "rcept_no": "20261229900831",
    "date": "2026-12-29",
    "title": "주권매매거래정지              (우회상장여부 및 요건충족확인)",
