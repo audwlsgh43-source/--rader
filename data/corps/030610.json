@@ -5,6 +5,16 @@
  "corp_code": "00113359",
  "disclosures": [
   {
+   "rcept_no": "20261229000580",
+   "date": "2026-12-29",
+   "title": "증권발행실적보고서",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000580",
+   "seen": "17:15"
+  },
+  {
    "rcept_no": "20261229000440",
    "date": "2026-12-29",
    "title": "증권발행실적보고서",
@@ -1193,16 +1203,6 @@
    "ai": "",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000280",
    "seen": "16:08"
-  },
-  {
-   "rcept_no": "20261028000266",
-   "date": "2026-10-28",
-   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-   "type": "etc",
-   "imp": "low",
-   "ai": "교보증권이 4개 회차(총 397.6억원) 주가연계파생결합사채를 공모하며, 원금은 예금자보호 대상이 아니고 발행사 지급여력에 따라 상환됩니다.",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028000266",
-   "seen": "15:11"
   }
  ]
 }

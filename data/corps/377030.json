@@ -5,6 +5,46 @@
  "corp_code": "01409095",
  "disclosures": [
   {
+   "rcept_no": "20261229900732",
+   "date": "2026-12-29",
+   "title": "기타시장안내(최대주주의의무보유관련)",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900732",
+   "seen": "17:15"
+  },
+  {
+   "rcept_no": "20261229900685",
+   "date": "2026-12-29",
+   "title": "증권발행결과(자율공시)              (제3자배정-현물출자)",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900685",
+   "seen": "17:15"
+  },
+  {
+   "rcept_no": "20261229900679",
+   "date": "2026-12-29",
+   "title": "최대주주변경",
+   "type": "stake",
+   "imp": "high",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900679",
+   "seen": "17:15"
+  },
+  {
+   "rcept_no": "20261229900676",
+   "date": "2026-12-29",
+   "title": "증권발행결과(자율공시)              (제3자배정 유상증자)",
+   "type": "capital",
+   "imp": "high",
+   "ai": "비트맥스가 제3자배정 방식으로 기명식 보통주 48,677,248주(45,999,999,360원)를 발행하며, 납입일은 2026년 12월 29일이고 2027년 1월 18일 상장 예정이다.",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229900676",
+   "seen": "17:15"
+  },
+  {
    "rcept_no": "20261223000566",
    "date": "2026-12-23",
    "title": "합병등종료보고서(자산양수도)",

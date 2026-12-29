@@ -5,6 +5,26 @@
  "corp_code": "01234507",
  "disclosures": [
   {
+   "rcept_no": "20261229000615",
+   "date": "2026-12-29",
+   "title": "자기주식처분결과보고서",
+   "type": "buyback",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000615",
+   "seen": "17:15"
+  },
+  {
+   "rcept_no": "20261229000555",
+   "date": "2026-12-29",
+   "title": "[기재정정]자기주식처분결과보고서",
+   "type": "etc",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261229000555",
+   "seen": "17:15"
+  },
+  {
    "rcept_no": "20261218000313",
    "date": "2026-12-18",
    "title": "주요사항보고서(자기주식처분결정)",
