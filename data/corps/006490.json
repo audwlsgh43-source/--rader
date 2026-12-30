@@ -5,6 +5,46 @@
  "corp_code": "00122825",
  "disclosures": [
   {
+   "rcept_no": "20261230801317",
+   "date": "2026-12-30",
+   "title": "최대주주등소유주식변동신고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801317",
+   "seen": "22:13"
+  },
+  {
+   "rcept_no": "20261230801253",
+   "date": "2026-12-30",
+   "title": "유상증자또는주식관련사채등의발행결과(자율공시)",
+   "type": "capital",
+   "imp": "high",
+   "ai": "프리티가 제3자배정 방식으로 보통주 960,000주, 24억원 규모의 유상증자를 2026-12-30 납입 완료했다고 공시했습니다.",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801253",
+   "seen": "22:13"
+  },
+  {
+   "rcept_no": "20261230800985",
+   "date": "2026-12-30",
+   "title": "기타시장안내              (유가증권시장 상장규정 개정에 따른 안내)",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800985",
+   "seen": "22:13"
+  },
+  {
+   "rcept_no": "20261230000874",
+   "date": "2026-12-30",
+   "title": "[기재정정]주요사항보고서(유상증자결정)",
+   "type": "etc",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000874",
+   "seen": "22:13"
+  },
+  {
    "rcept_no": "20261229800939",
    "date": "2026-12-29",
    "title": "타법인주식및출자증권취득결정",

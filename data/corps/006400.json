@@ -5,6 +5,36 @@
  "corp_code": "00126362",
  "disclosures": [
   {
+   "rcept_no": "20261230801039",
+   "date": "2026-12-30",
+   "title": "타법인주식및출자증권취득결정",
+   "type": "ma",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801039",
+   "seen": "22:13"
+  },
+  {
+   "rcept_no": "20261230000922",
+   "date": "2026-12-30",
+   "title": "특수관계인과의내부거래",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000922",
+   "seen": "22:13"
+  },
+  {
+   "rcept_no": "20261230000917",
+   "date": "2026-12-30",
+   "title": "특수관계인과의보험거래",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000917",
+   "seen": "22:13"
+  },
+  {
    "rcept_no": "20261208800170",
    "date": "2026-12-08",
    "title": "최대주주등소유주식변동신고서",

@@ -5,6 +5,16 @@
  "corp_code": "00120182",
  "disclosures": [
   {
+   "rcept_no": "20261230000812",
+   "date": "2026-12-30",
+   "title": "증권발행실적보고서",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000812",
+   "seen": "22:13"
+  },
+  {
    "rcept_no": "20261230000221",
    "date": "2026-12-30",
    "title": "증권발행실적보고서",
@@ -1192,16 +1202,6 @@
    "imp": "low",
    "ai": "",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026000339",
-   "seen": ""
-  },
-  {
-   "rcept_no": "20261026000321",
-   "date": "2026-10-26",
-   "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
-   "type": "etc",
-   "imp": "low",
-   "ai": "NH투자증권 ELS 제481~489회(총 630억원)는 원금 100%까지 손실 가능한 고난도 상품이며, 만기는 2029년 11월 6일입니다.",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026000321",
    "seen": ""
   }
  ]

@@ -5,6 +5,46 @@
  "corp_code": "00573579",
  "disclosures": [
   {
+   "rcept_no": "20261230801062",
+   "date": "2026-12-30",
+   "title": "기타시장안내              (유가증권시장 상장규정 개정에 따른 안내)",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801062",
+   "seen": "22:13"
+  },
+  {
+   "rcept_no": "20261230800910",
+   "date": "2026-12-30",
+   "title": "최대주주등소유주식변동신고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800910",
+   "seen": "22:13"
+  },
+  {
+   "rcept_no": "20261230000839",
+   "date": "2026-12-30",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "type": "stake",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000839",
+   "seen": "22:13"
+  },
+  {
+   "rcept_no": "20261230000829",
+   "date": "2026-12-30",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "type": "stake",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230000829",
+   "seen": "22:13"
+  },
+  {
    "rcept_no": "20261224800562",
    "date": "2026-12-24",
    "title": "타인에대한담보제공결정",
