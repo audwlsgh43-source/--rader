@@ -5,6 +5,36 @@
  "corp_code": "00129509",
  "disclosures": [
   {
+   "rcept_no": "20261230800206",
+   "date": "2026-12-30",
+   "title": "[기재정정]최대주주변경",
+   "type": "etc",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800206",
+   "seen": "11:26"
+  },
+  {
+   "rcept_no": "20261230800132",
+   "date": "2026-12-30",
+   "title": "최대주주등소유주식변동신고서(최대주주변경시)",
+   "type": "stake",
+   "imp": "high",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800132",
+   "seen": "11:26"
+  },
+  {
+   "rcept_no": "20261230800083",
+   "date": "2026-12-30",
+   "title": "최대주주변경",
+   "type": "stake",
+   "imp": "high",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230800083",
+   "seen": "11:26"
+  },
+  {
    "rcept_no": "20261229000558",
    "date": "2026-12-29",
    "title": "자기주식처분결과보고서",
