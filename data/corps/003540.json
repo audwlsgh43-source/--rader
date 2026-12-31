@@ -5,6 +5,36 @@
  "corp_code": "00110893",
  "disclosures": [
   {
+   "rcept_no": "20261231000434",
+   "date": "2026-12-31",
+   "title": "증권발행실적보고서",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000434",
+   "seen": "22:31"
+  },
+  {
+   "rcept_no": "20261231000431",
+   "date": "2026-12-31",
+   "title": "증권발행실적보고서",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000431",
+   "seen": "22:31"
+  },
+  {
+   "rcept_no": "20261231000427",
+   "date": "2026-12-31",
+   "title": "증권발행실적보고서",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000427",
+   "seen": "22:31"
+  },
+  {
    "rcept_no": "20261230800401",
    "date": "2026-12-30",
    "title": "최대주주등소유주식변동신고서",
@@ -1173,36 +1203,6 @@
    "ai": "",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261106000406",
    "seen": "17:52"
-  },
-  {
-   "rcept_no": "20261106000404",
-   "date": "2026-11-06",
-   "title": "증권발행실적보고서",
-   "type": "etc",
-   "imp": "low",
-   "ai": "",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261106000404",
-   "seen": "17:52"
-  },
-  {
-   "rcept_no": "20261030000575",
-   "date": "2026-10-30",
-   "title": "증권발행실적보고서",
-   "type": "etc",
-   "imp": "low",
-   "ai": "대신증권 제1180회 주가연계파생결합사채(기초자산 삼성전자)는 모집금액 199.8억원 중 청약 99.7억원(49.9%)이 전액 배정되어 2026년 10월 30일 발행되었습니다.",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030000575",
-   "seen": "16:24"
-  },
-  {
-   "rcept_no": "20261028800579",
-   "date": "2026-10-28",
-   "title": "최대주주등소유주식변동신고서",
-   "type": "stake",
-   "imp": "low",
-   "ai": "최대주주 측 양홍석 및 특수관계인이 장내매수로 주식을 늘려, 합계 10,800,087주(12.74%)로 직전 보고 대비 7,140주 증가했습니다.",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261028800579",
-   "seen": "17:02"
   }
  ]
 }

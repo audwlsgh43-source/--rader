@@ -5,6 +5,16 @@
  "corp_code": "00120182",
  "disclosures": [
   {
+   "rcept_no": "20261231000503",
+   "date": "2026-12-31",
+   "title": "증권발행실적보고서",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000503",
+   "seen": "22:31"
+  },
+  {
    "rcept_no": "20261230000812",
    "date": "2026-12-30",
    "title": "증권발행실적보고서",
@@ -1192,16 +1202,6 @@
    "imp": "low",
    "ai": "Micron·Intel을 기초자산으로 하는 원금부분지급형 주가연계증권(50억원)으로, 퇴직연금 계좌로만 청약하며 예금자보호 대상이 아닙니다.",
    "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026000344",
-   "seen": ""
-  },
-  {
-   "rcept_no": "20261026000339",
-   "date": "2026-10-26",
-   "title": "투자설명서(일괄신고)",
-   "type": "etc",
-   "imp": "low",
-   "ai": "",
-   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026000339",
    "seen": ""
   }
  ]
