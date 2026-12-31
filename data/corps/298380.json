@@ -5,6 +5,26 @@
  "corp_code": "01256864",
  "disclosures": [
   {
+   "rcept_no": "20261231000328",
+   "date": "2026-12-31",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "type": "stake",
+   "imp": "mid",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000328",
+   "seen": "14:48"
+  },
+  {
+   "rcept_no": "20261231000324",
+   "date": "2026-12-31",
+   "title": "[기재정정]주식매수선택권부여에관한신고",
+   "type": "etc",
+   "imp": "low",
+   "ai": "",
+   "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261231000324",
+   "seen": "14:48"
+  },
+  {
    "rcept_no": "20261221900202",
    "date": "2026-12-21",
    "title": "투자판단관련주요경영사항              (ABL001(Tovecimig) 관련 마일스톤 기술료 수령)",
